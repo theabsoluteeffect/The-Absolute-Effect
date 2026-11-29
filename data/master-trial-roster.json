@@ -14442,7 +14442,7 @@
       "batch_branch": "atlas-batch/2026-11-27-am"
     }
   ],
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "batch_date": "2026-11-17",
   "permanent_trial_pages_count_definition": "Unique roster page paths after stripping anchor fragments; shared-anchor studies count as separate underlying trials but share one canonical page. Redirect-only ROSEL wrapper is excluded.",
   "active_batch": {
@@ -14627,6 +14627,19 @@
         "pr_opened": false,
         "merged": false,
         "deployment_verified": false
+      },
+      {
+        "date": "2026-11-29",
+        "cycle": "evening",
+        "candidates_screened": 6,
+        "new_unique": 6,
+        "duplicates": 0,
+        "eligible_for_next_batch": 2,
+        "deferred_contrary": 4,
+        "held": 0,
+        "uploaded": 0,
+        "branch_head_before": "4d134ccb4b21555252ee551fc7dab564699af63a",
+        "report": "data/daily-reports/2026-11-29-evening.json"
       }
     ],
     "batch_date": "2026-11-27",
@@ -14820,22 +14833,50 @@
     "clinical_source_verified_pages": 3,
     "source_verified_pages": 7,
     "held_for_full_source_verification_pages": 16,
-    "missing_dated_context_pages": 53
+    "missing_dated_context_pages": 53,
+    "last_reviewed_on": "2026-11-29",
+    "last_review_cycle": "evening",
+    "last_review_note": "30/30 active-batch page files structurally re-read; 7 source-verified, 16 full-extraction holds, 7 partial; no release-ready pages. Local validator/browser-rendered QA remain unavailable. Two primary-source-verified new unique candidates are carried forward: POD1UM-304 and DESTINY-Breast09.",
+    "next_batch_candidates": [
+      {
+        "trial_id": "pod1um-304",
+        "primary_doi": "10.1016/S2213-2600(25)00209-7",
+        "registry_id": "NCT04205812",
+        "status": "eligible_for_next_batch",
+        "nccn_provenance": "not verified — source inaccessible",
+        "asco_reference": "ASCO 2026.3.1 ref 5"
+      },
+      {
+        "trial_id": "destiny-breast09",
+        "primary_doi": "10.1056/NEJMoa2508668",
+        "registry_id": "NCT04784715",
+        "status": "eligible_for_next_batch",
+        "nccn_provenance": "not verified — source inaccessible"
+      }
+    ]
   },
-  "last_run_date": "2026-11-28",
-  "last_run_cycle": "morning",
+  "last_run_date": "2026-11-29",
+  "last_run_cycle": "evening",
   "last_run_branch": "atlas-batch/2026-11-27-am",
-  "last_run_status": "INCOMPLETE — 0/30 uploaded; 30-page structural release validator passed on 265902 with 0 errors, but 16 source-review holds, 53 dated-context gaps, local validator and browser-rendered QA remain open.",
+  "last_run_status": "INCOMPLETE — 0/30 uploaded; 6 new unique candidates screened, 2 eligible for the next batch and 4 deferred; active 30-page batch remains unmerged with 16 full-extraction holds and 7 partial reviews; no PR, CI or deployment verification.",
   "quality_check_date": "2026-11-28",
   "quality_check_scope": "Partial: four existing canonical pages manually re-read and one staged page repaired; not a full audit of all 459 canonical trial pages.",
-  "last_run_report": "data/daily-reports/2026-11-28-morning.json",
-  "last_daily_evidence": "data/daily-evidence-2026-11-28-morning.json",
-  "updated_at": "2026-11-28T08:04:24+05:30",
+  "last_run_report": "data/daily-reports/2026-11-29-evening.json",
+  "last_daily_evidence": "data/daily-evidence-2026-11-29-evening.json",
+  "updated_at": "2026-11-29T19:52:21+05:30",
   "last_partial_audit": {
-    "date": "2026-11-28",
-    "scope": "Targeted re-read of CheckMate 816, KEYNOTE-A18, LACC, SHAPE, ROSEL redirect stub and 30 active-batch canonical pages; 8 page files updated. This is not a full-roster quality check.",
+    "date": "2026-11-29",
+    "scope": "Targeted production audit of CheckMate 816, KEYNOTE-A18, LACC and SHAPE plus structural re-read of all 30 active-batch canonical pages; this is not a full-roster clinical audit.",
     "full_roster_audit_complete": false,
+    "production_pages_re_read": 4,
+    "active_batch_pages_structurally_re_read": 30,
     "canonical_page_dirs": 461,
-    "roster_records": 467
+    "roster_records": 467,
+    "index_unique_ids": 460,
+    "unresolved_identity_reconciliation": {
+      "canonical_pages_missing_roster": 17,
+      "roster_records_missing_index": 24,
+      "records_missing_either_doi_or_registry": 404
+    }
   }
 }

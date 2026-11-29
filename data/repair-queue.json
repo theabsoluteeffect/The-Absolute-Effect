@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-29T19:52:21+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-23T19:28:00+05:30",
@@ -1652,9 +1652,29 @@
       "evidence": "NCCN full guideline PDFs/reference lists could not be retrieved; JNCCN selections reviewed but exact recommendation references not mapped",
       "source_urls": [],
       "action": "Retry official NCCN access; map exact references/categories without inference",
-      "next_action": "Retry official NCCN access; map exact references/categories without inference",
+      "next_action": "Retrieve complete current NCCN NSCLC and Breast guidelines/reference lists; retain ASCO alternatives but do not assign NCCN reference numbers from secondary sources.",
       "created_on": "2026-11-16",
-      "verification": "not closed"
+      "verification": "not closed",
+      "last_reviewed_on": "2026-11-29",
+      "latest_source_review": {
+        "nccn_nsclc_v4_2026": {
+          "doi": "10.6004/jnccn.2026.0017",
+          "pmid": "41956107",
+          "scope": "selected actionable-biomarker article metadata/abstract only",
+          "full_reference_list": false
+        },
+        "nccn_breast_v4_2026": {
+          "doi": "10.6004/jnccn.2026.0033",
+          "pmid": "42425164",
+          "scope": "selected recurrent/stage IV M1 article metadata/abstract only",
+          "full_reference_list": false
+        },
+        "official_portal_status": "inaccessible",
+        "alternative_sources": [
+          "https://ascopubs.org/doi/10.1200/JCO-26-00842",
+          "https://ascopubs.org/doi/10.1200/JCO-26-01898"
+        ]
+      }
     },
     {
       "issue_id": "candidate-union-full-extraction-2026-11-16",
@@ -4195,7 +4215,19 @@
       ],
       "verification": "Four additional pages source/visual reviewed; cumulative manually inspected 14/460; 52 dated-context tasks remain.",
       "action": "Continue page-by-page primary-source, visual, link, NNT/NNH and dated-guideline review; do not bulk-close by static audit.",
-      "reason": "446 canonical content pages remain outside documented manual review; clinical freshness audit incomplete."
+      "reason": "446 canonical content pages remain outside documented manual review; clinical freshness audit incomplete.",
+      "last_reviewed_on": "2026-11-29",
+      "partial_review_update": {
+        "pages_re_read": [
+          "checkmate-816",
+          "keynote-a18",
+          "lacc",
+          "shape"
+        ],
+        "visual_structure": "visible outcome bar components confirmed in all four canonical HTML pages",
+        "absolute_effect_checks": 7,
+        "result": "source values and NNT/NNH arithmetic verified; no correction required; global page audit remains incomplete"
+      }
     },
     {
       "issue_id": "candidate-jupiter-02-primary-extraction-2026-11-23",
@@ -6666,14 +6698,64 @@
       "created_on": "2026-11-29",
       "last_reviewed_on": "2026-11-29",
       "issue": "The active 30-page branch remains unreleased. Sixteen pages still require complete primary-source extraction and seven are partially reviewed. The local release validator could not be run because the execution environment could not resolve GitHub; browser-rendered QA and the branch preview could not be independently opened. No PR exists.",
-      "evidence": "Active branch atlas-batch/2026-11-27-am at 85b43e992f42a3ba78126f755732680caa2401c0; main at 8315e5e5dda454ab83d62911a1c22e0dac5f732c. Existing remote static strict validator/outcome audit passed on earlier commit 265902e3, not current branch head. No open PR.",
+      "evidence": "Active branch atlas-batch/2026-11-27-am at 85b43e992f42a3ba78126f755732680caa2401c0; main at 8315e5e5dda454ab83d62911a1c22e0dac5f732c. Existing remote static strict validator/outcome audit passed on earlier commit 265902e3, not current branch head. No open PR.[object Object]",
       "action": "Keep the 30-page batch unmerged. Do not open a PR or claim publication until all 30 pages pass full source review, local release validation and browser-rendered visualization QA.",
-      "next_action": "Restore a network-enabled local checkout or run the exact release validator in a controlled repository runner; complete all source holds and seven partial reviews; verify rendered charts and preview; then open one PR and wait for all checks.",
+      "next_action": "Continue the existing serialized batch; source-verify all 16 held and 7 partial pages, run the local strict validator and rendered visualization QA, then open a PR only when exactly 30 are release-ready.",
       "source_urls": [
         "https://github.com/theabsoluteeffect/The-Absolute-Effect/tree/atlas-batch/2026-11-27-am",
         "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/46100227820"
       ],
       "verification": "Branch/main heads and current no-PR state independently checked; local validator and browser-rendered QA remain incomplete."
+    },
+    {
+      "issue_id": "master-roster-identity-index-reconciliation-2026-11-29",
+      "trial_id": null,
+      "canonical_path": null,
+      "category": "roster_page_index_identity_reconciliation",
+      "severity": "high",
+      "status": "open",
+      "created_on": "2026-11-29",
+      "last_reviewed_on": "2026-11-29",
+      "issue": "Live main reconciliation found 461 canonical page directories, 467 roster records and 460 unique trial IDs in the evidence index. Seventeen canonical page directories are not represented in the roster; 24 roster records have no index link; one redirect/stub (rosel) lacks a canonical index page. Only 85 distinct primary DOIs and 64 registry identifiers are populated, and 404/467 roster records lack at least one of DOI or registry ID. CheckMate 816, KEYNOTE-A18, LACC and SHAPE are present in both roster and index. The 1,000-study unique-underlying-study count cannot be verified from the current metadata.",
+      "evidence": [
+        {
+          "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+          "roster_records": 467,
+          "unique_roster_ids": 467,
+          "canonical_page_dirs": 461,
+          "index_unique_ids": 460,
+          "roster_missing_index": 24,
+          "canonical_missing_roster": 17,
+          "missing_either_doi_or_registry": 404,
+          "distinct_dois": 85,
+          "distinct_registry_ids": 64,
+          "checked_on": "2026-11-29"
+        }
+      ],
+      "action": "Manually reconcile aliases, redirects and legacy pages against primary DOI/registry identity; backfill missing identifiers; update roster/index only after one-underlying-study identity is proven. Do not create duplicate pages.",
+      "verification": "Counts derived from live main roster, recursive Git tree and evidence/index.html; requested four named pages independently checked and confirmed rostered/indexed."
+    },
+    {
+      "issue_id": "nccn-prostate-mcrpc-current-guideline-2026-11-29",
+      "trial_id": null,
+      "canonical_path": null,
+      "category": "guideline_freshness",
+      "severity": "medium",
+      "status": "open",
+      "created_on": "2026-11-29",
+      "last_reviewed_on": "2026-11-29",
+      "issue": "Current NCCN Prostate Cancer/mCRPC full guideline and reference list were not retrieved. ASCO mCRPC Living Guideline v2026.1.4 was reviewed as an alternative; exact ASCO references 5 and 6 were mapped, but no NCCN provenance is claimed.",
+      "evidence": [
+        {
+          "title": "Metastatic Castration-Resistant Prostate Cancer: ASCO Living Guideline",
+          "version": "2026.1.4",
+          "doi": "10.1200/JCO-26-01898",
+          "pmid": "42561262",
+          "source_url": "https://ascopubs.org/doi/10.1200/JCO-26-01898"
+        }
+      ],
+      "action": "Retrieve current NCCN Prostate Cancer guideline and map exact citation/recommendation references when accessible; do not infer from ASCO.",
+      "verification": "ASCO alternative guideline source and references reviewed; NCCN full guideline access unavailable."
     }
   ],
   "resolved_items": [
@@ -8301,6 +8383,35 @@
       "deployment_verified": false,
       "report_path": "data/daily-reports/2026-11-29-morning.json",
       "daily_evidence_path": "data/daily-evidence-2026-11-29-morning.json"
+    },
+    {
+      "date": "2026-11-29",
+      "cycle": "evening",
+      "branch": "atlas-batch/2026-11-27-am",
+      "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+      "branch_head_before": "4d134ccb4b21555252ee551fc7dab564699af63a",
+      "pages_re_read": 34,
+      "production_pages_re_read": 4,
+      "active_batch_pages_structurally_re_read": 30,
+      "source_verified_staged_pages": 7,
+      "held_full_extraction": 16,
+      "partial_review": 7,
+      "candidates_screened": 6,
+      "new_unique": 6,
+      "duplicates": 0,
+      "eligible_for_next_batch": 2,
+      "deferred_contrary": 4,
+      "held": 0,
+      "uploaded": 0,
+      "repairs_made": 0,
+      "items_closed": 0,
+      "findings": [
+        "17 canonical pages not rostered",
+        "24 roster records not indexed",
+        "404 roster records missing either primary DOI or registry",
+        "NCCN full guideline access failed; ASCO alternatives used"
+      ],
+      "status": "incomplete; no publication branch/PR/merge"
     }
   ],
   "previous_partial_runs": [
@@ -8437,14 +8548,14 @@
   },
   "generated_at": "2026-11-28T19:31:51+05:30",
   "summary": {
-    "open_items": 247,
+    "open_items": 249,
     "resolved_items": 82,
     "note": "247 open and 82 resolved items after the 29 Nov morning review. Nineteen candidates screened: eleven exact duplicates, one same-registry I-SPY2 platform arm, two already staged on the active batch, and five new unique studies (two held for full extraction and three deferred as mixed/contrary evidence). The active 30-page branch remains unreleased: 0/30 uploaded. Four flagged production pages, the ROSEL redirect stub and all 30 staged page HTML files were re-read; this is not a complete manual clinical audit.",
     "release_holds_in_active_batch": 16,
     "release_holds_in_last_merged_batch": 4,
     "dated_context_items_open": 53,
-    "last_run_note": "29 Nov morning: 19 candidates screened; 5 new unique (2 held, 3 deferred), 11 exact duplicates, 1 same-platform collision and 2 already staged. Four production pages and one redirect stub re-read; 30 active-batch pages structurally re-read. Five new primary-source identities checked. No page repair or upload; local validator and browser-rendered QA remain pending.",
-    "last_updated": "2026-11-29",
+    "last_run_note": "2026-11-29 evening: 4 requested production pages re-read; 30 active-batch pages structurally re-read; 6 new unique candidates screened (2 eligible next batch, 4 deferred); no uploads or repair closures. Roster/index identity reconciliation remains open.",
+    "last_updated": "2026-11-29T19:52:21+05:30",
     "last_reviewed_on": "2026-11-29",
     "release_gate_status": "INCOMPLETE: 30 unique pages are staged on atlas-batch/2026-11-27-am and reconcile across branch roster/page/index; 16 source-extraction holds and 7 partial reviews remain. The last remote static validator passed on 265902e3, not the current head. Local validator and browser-rendered QA are incomplete; no PR, merge or production deployment.",
     "missing_dated_context_count": 53,
@@ -8454,27 +8565,22 @@
   "last_run_date": "2026-11-29",
   "last_run_cycle": "morning",
   "last_partial_review": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
+    "cycle": "evening",
     "branch": "atlas-batch/2026-11-27-am",
     "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
-    "pages_inspected": 6,
-    "primary_source_verified": 5,
-    "partial_primary_source_review": 1,
-    "repairs": [
-      "KEYNOTE-A18 2026 five-year follow-up abstract attached to canonical page and roster",
-      "ATOMIC: corrected invalid NNH and data-harm arithmetic; added FDA approval 2026-10-08 and primary regimen/denominators"
-    ],
-    "browser_rendered_qa_complete": false,
-    "full_clinical_audit_complete": false,
-    "notes": "Four flagged existing pages were re-read against primary reports and their static outcome visualizations; one staged Chlorophyllin page was re-read against the primary JAMA Oncology abstract. Current 2026 NCCN freshness and browser-rendered QA remain open. ATOMIC primary full text, FDA approval page and 2026 label inspected; NNH9 removed because exposure durations differ; FDA dated context added.",
-    "reviewed_pages": [
+    "production_pages_re_read": 4,
+    "active_batch_pages_structurally_re_read": 30,
+    "production_pages": [
       "checkmate-816",
       "keynote-a18",
       "lacc",
-      "shape",
-      "chlorophyllin-tnt",
-      "atomic"
-    ]
+      "shape"
+    ],
+    "primary_source_checks": 7,
+    "candidate_primary_publications_reviewed": 6,
+    "full_roster_audit_complete": false,
+    "note": "Seven absolute-effect calculations and visible outcome bars verified on four requested pages; full-roster audit, remaining active-batch primary-source extraction and dated guideline context remain open."
   },
   "last_partial_review_date": "2026-11-29",
   "last_partial_review_scope": [

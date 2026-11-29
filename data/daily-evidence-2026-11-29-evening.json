@@ -1,0 +1,600 @@
+{
+  "schema_version": "1.0",
+  "run_timestamp": "2026-11-29T19:52:21+05:30",
+  "cycle": "evening",
+  "status": "INCOMPLETE — 0/30 uploaded; continuation of active serialized batch",
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "main_branch": "main",
+    "main_commit_sha": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "working_branch": "atlas-batch/2026-11-27-am",
+    "branch_head_before": "4d134ccb4b21555252ee551fc7dab564699af63a",
+    "branch_head_after": null
+  },
+  "preflight": {
+    "core_sources_retrieved": true,
+    "sources": [
+      "data/master-trial-roster.json",
+      "complete recursive trial-pages tree",
+      "evidence/index.html",
+      "data/trial-archive.json",
+      "current and previous Trial-of-the-Day records",
+      "data/repair-queue.json",
+      "data/nccn-coverage-ledger.json",
+      "data/deferred-negative-evidence.json",
+      "all branch daily-evidence/report records through 2026-11-29 morning"
+    ],
+    "main_roster_records": 467,
+    "unique_roster_ids": 467,
+    "unique_primary_dois": 85,
+    "unique_registry_ids": 64,
+    "records_missing_either_primary_doi_or_registry": 404,
+    "canonical_page_directories": 461,
+    "legacy_flat_alias_files": 135,
+    "evidence_index_trial_hrefs": 470,
+    "evidence_index_unique_trial_ids": 460,
+    "roster_entries_missing_index_link": 24,
+    "canonical_page_directories_missing_roster_record": 17,
+    "canonical_pages_missing_index_link": [
+      "rosel (redirect/stub; not counted as a canonical trial)"
+    ],
+    "archive_records": 16,
+    "underlying_unique_study_count": "not verifiable from current roster because 404/467 records lack either a primary DOI or a registry identifier; do not equate roster records with unique underlying trials"
+  },
+  "repair_queue_review": {
+    "open_before": 247,
+    "resolved_before": 82,
+    "reviewed_items": [
+      "active-batch-release-gate-2026-11-29",
+      "nccn-freshness-nsclc-breast-2026-11-16",
+      "full-canonical-page-clinical-audit-remaining-2026-11-23",
+      "audit-manual-review-count-reconciliation-2026-11-23",
+      "dated-context-checkmate-816"
+    ],
+    "production_pages_re_read": [
+      "checkmate-816",
+      "keynote-a18",
+      "lacc",
+      "shape"
+    ],
+    "production_page_findings": {
+      "checkmate-816": "Page is rostered and indexed. Outcome bar components are present. Verified 5-year OS 65.4% vs 55.0% (absolute benefit 10.4 pp; NNT 10), 5-year EFS 49% vs 34% (15 pp; NNT 7), pCR 24% vs 2.2% (21.8 pp; NNT 5).",
+      "keynote-a18": "Page is rostered and indexed. Outcome bar component is present. Verified 36-month OS 82.6% vs 74.8% (7.8 pp; NNT 13); HR 0.67 (95% CI 0.50-0.90), p=0.0040.",
+      "lacc": "Page is rostered and indexed. Outcome bar component is present. Verified 4.5-year DFS 86.0% vs 96.5%; absolute harm 10.6 pp; NNH 10.",
+      "shape": "Page is rostered and indexed. Outcome bar components are present. Primary 3-year pelvic recurrence 2.52% vs 2.17% is a noninferiority result; no NNT for this primary endpoint. Secondary urinary retention and incontinence benefits correspond to NNT 11 and NNT 16, respectively."
+    },
+    "active_batch_pages_structurally_reread": 30,
+    "active_batch_source_status_from_persistent_ledger": {
+      "source_verified": 7,
+      "held_full_extraction": 16,
+      "partial_review": 7,
+      "release_ready": 0
+    },
+    "repairs_made": 0,
+    "repair_items_closed": 0,
+    "unresolved_reconciliation": "17 canonical page directories are not in the roster and 24 roster records are not linked in the evidence index; these may include aliases/legacy pages. No automatic remapping was performed. CheckMate 816, KEYNOTE-A18, LACC and SHAPE are present in roster and index."
+  },
+  "nccn_guideline_review": {
+    "official_nccn_full_guideline_access": "not verified — official NCCN portal/full reference lists inaccessible during this run; guideline-source failure did not block alternative discovery",
+    "nccn_guidelines_metadata_only": [
+      {
+        "title": "Non-Small Cell Lung Cancer, Version 4.2026, NCCN Clinical Practice Guidelines in Oncology",
+        "version": "4.2026",
+        "scope": "selected guideline article metadata/abstract; actionable biomarkers in advanced/metastatic NSCLC",
+        "doi": "10.6004/jnccn.2026.0017",
+        "pmid": "41956107",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41956107/",
+        "limitation": "not the complete NCCN guideline or full reference list; no exact recommendation category or trial reference inferred"
+      },
+      {
+        "title": "Breast Cancer, Version 4.2026, NCCN Clinical Practice Guidelines in Oncology",
+        "version": "4.2026",
+        "scope": "selected guideline article metadata/abstract; recurrent or stage IV M1 breast cancer",
+        "doi": "10.6004/jnccn.2026.0033",
+        "pmid": "42425164",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42425164/",
+        "limitation": "not the complete NCCN guideline or full reference list; no exact recommendation category or trial reference inferred"
+      }
+    ],
+    "alternative_guidelines": [
+      {
+        "title": "Therapy for Stage IV Non-Small Cell Lung Cancer Without Driver Alterations: ASCO Living Guideline",
+        "version": "2026.3.4",
+        "last_updated": "2026-09-30",
+        "source_url": "https://ascopubs.org/guidelines/nsclc-non-da-living-guideline",
+        "limitation": "latest dynamic version/date verified; full current recommendation/reference mapping not independently accessible"
+      },
+      {
+        "title": "Therapy for Stage IV Non-Small Cell Lung Cancer Without Driver Alterations: ASCO Living Guideline",
+        "version": "2026.3.1",
+        "doi": "10.1200/JCO-26-00842",
+        "source_url": "https://ascopubs.org/doi/10.1200/JCO-26-00842",
+        "limitation": "article/reference list used for exact references 5-7; not the latest dynamic version"
+      },
+      {
+        "title": "Metastatic Castration-Resistant Prostate Cancer: ASCO Living Guideline",
+        "version": "2026.1.4",
+        "last_updated": "2026-07-20",
+        "doi": "10.1200/JCO-26-01898",
+        "source_url": "https://ascopubs.org/doi/10.1200/JCO-26-01898",
+        "limitation": "alternative ASCO source; exact references 5 and 6 checked"
+      }
+    ],
+    "citation_to_trial_mappings": [
+      {
+        "guideline": "ASCO Stage IV NSCLC Without Driver Alterations",
+        "version": "2026.3.1",
+        "reference": 5,
+        "context": "conditional recommendations 1.8, 1.14 and 1.21; moderate-quality evidence",
+        "trial": "POD1UM-304",
+        "doi": "10.1016/S2213-2600(25)00209-7",
+        "registry": "NCT04205812"
+      },
+      {
+        "guideline": "ASCO Stage IV NSCLC Without Driver Alterations",
+        "version": "2026.3.1",
+        "reference": 6,
+        "context": "additional study reviewed; did not lead to recommendation change",
+        "trial": "HARMONi-6",
+        "doi": "10.1016/S0140-6736(25)01848-3",
+        "registry": "NCT05840016"
+      },
+      {
+        "guideline": "ASCO Stage IV NSCLC Without Driver Alterations",
+        "version": "2026.3.1",
+        "reference": 7,
+        "context": "additional study reviewed; did not lead to recommendation change",
+        "trial": "BAP BRAIN",
+        "doi": "10.1016/j.esmoop.2025.105908",
+        "registry": "NCT01951482"
+      },
+      {
+        "guideline": "ASCO Metastatic Castration-Resistant Prostate Cancer",
+        "version": "2026.1.4",
+        "reference": 5,
+        "context": "new evidence reviewed; no recommendation change",
+        "trial": "Noronha low-dose abiraterone phase III",
+        "doi": "10.1200/GO-25-00505",
+        "registry": "CTRI/2020/08/026967"
+      },
+      {
+        "guideline": "ASCO Metastatic Castration-Resistant Prostate Cancer",
+        "version": "2026.1.4",
+        "reference": 6,
+        "context": "new evidence reviewed; no recommendation change",
+        "trial": "HC-1119-04",
+        "doi": "10.1038/s41392-026-02618-3",
+        "registry": "NCT03851640"
+      }
+    ]
+  },
+  "candidate_screening": {
+    "new_candidates_screened": 6,
+    "new_unique": 6,
+    "duplicates": 0,
+    "held": 0,
+    "primary_identity_and_publication_verified": 6,
+    "eligible_for_next_batch": 2,
+    "deferred_contrary_evidence": 4,
+    "uploaded": 0,
+    "target": 30,
+    "remaining_upload_deficit": 30,
+    "candidate_disposition_ledger": [
+      {
+        "candidate_id": "pod1um-304",
+        "trial": "POD1UM-304",
+        "aliases": [
+          "retifanlimab plus platinum chemotherapy in metastatic NSCLC"
+        ],
+        "tumour_site": "Lung / NSCLC",
+        "subsite": "Stage IV, driver-negative, squamous and non-squamous",
+        "setting": "First-line metastatic",
+        "design": "Phase III, multiregional, randomized 2:1, double-blind, placebo-controlled",
+        "population": "583 randomized; previously untreated metastatic squamous or non-squamous NSCLC; no actionable driver alterations in the non-squamous cohort",
+        "intervention": "Retifanlimab 375 mg IV q3w plus histology-specific platinum chemotherapy; maintenance per histology",
+        "comparator": "Placebo plus the same platinum chemotherapy and maintenance",
+        "primary_endpoint": "Overall survival",
+        "outcomes": "Median OS 18.1 vs 13.4 months; HR 0.75 (95% CI 0.60-0.93), p=0.0042. Primary abstract does not provide fixed-time OS rates.",
+        "toxicity": "Grade >=3 treatment-related AEs 61% vs 54%; serious AEs 41% vs 30%; dose delays 43% vs 35%; discontinuations 8% vs 5%; fatal COVID-19 TEAEs 1 vs 3.",
+        "qol": "Not reported in the accessible primary abstract.",
+        "nnt": "Not applicable: median OS and HR only; no comparable fixed-time absolute survival rates in the accessible primary report.",
+        "primary_title": "Retifanlimab plus platinum-based chemotherapy in metastatic squamous and nonsquamous non-small-cell lung cancer (POD1UM-304): a randomised, double-blind, placebo-controlled, phase 3 trial",
+        "doi": "10.1016/S2213-2600(25)00209-7",
+        "pmid": "40983066",
+        "registry_id": "NCT04205812",
+        "publication_date": "2025-09-19",
+        "guideline_provenance": "ASCO Living Guideline 2026.3.1, reference 5; conditional recommendations 1.8, 1.14 and 1.21; moderate-quality evidence. No NCCN reference verified because full NCCN guideline/reference list was inaccessible.",
+        "disposition": "new_unique_eligible_for_next_batch",
+        "reason": "Primary publication, DOI, registry and exact ASCO citation verified. Page drafting is deferred only to preserve serialization while the existing 30-page batch remains incomplete; this is not a scientific hold.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40983066/",
+          "https://clinicaltrials.gov/study/NCT04205812",
+          "https://ascopubs.org/doi/10.1200/JCO-26-00842"
+        ]
+      },
+      {
+        "candidate_id": "destiny-breast09",
+        "trial": "DESTINY-Breast09",
+        "aliases": [
+          "T-DXd plus pertuzumab versus taxane trastuzumab pertuzumab in first-line HER2-positive metastatic breast cancer"
+        ],
+        "tumour_site": "Breast",
+        "subsite": "HER2-positive advanced/metastatic",
+        "setting": "First-line metastatic",
+        "design": "Phase III, global, open-label, randomized 1:1:1; interim primary comparison of T-DXd plus pertuzumab versus THP",
+        "population": "1,157 randomized across three arms; HER2-positive advanced/metastatic breast cancer without prior systemic therapy for metastatic disease",
+        "intervention": "Trastuzumab deruxtecan 5.4 mg/kg IV q3w plus pertuzumab (840 mg loading, then 420 mg q3w)",
+        "comparator": "Taxane plus trastuzumab and pertuzumab (THP)",
+        "primary_endpoint": "Progression-free survival by blinded independent central review",
+        "outcomes": "Median PFS 40.7 vs 26.9 months; HR 0.56 (95% CI 0.44-0.71), p<0.0001. ORR 85.1% vs 78.6%; OS immature at the reported analysis.",
+        "toxicity": "Grade >=3 AEs 63.5% vs 62.3%; ILD/pneumonitis 12.1% vs 1.0%, including two grade 5 ILD events with T-DXd plus pertuzumab.",
+        "qol": "Not reported in the accessible primary abstract.",
+        "nnt": "Not applicable: median PFS and HR only; no fixed-time absolute PFS rates used for a valid NNT in the primary abstract.",
+        "primary_title": "Trastuzumab Deruxtecan plus Pertuzumab in HER2-Positive Metastatic Breast Cancer",
+        "doi": "10.1056/NEJMoa2508668",
+        "pmid": "41160818",
+        "registry_id": "NCT04784715",
+        "publication_date": "2025-10-29",
+        "guideline_provenance": "NCCN Breast Cancer Version 4.2026 article metadata/abstract (PMID 42425164; DOI 10.6004/jnccn.2026.0033) identifies selected recurrent/stage IV M1 scope only; full guideline/reference list inaccessible. No NCCN reference number/category assigned.",
+        "disposition": "new_unique_eligible_for_next_batch",
+        "reason": "Primary NEJM publication, DOI, registry and phase III outcomes verified. NCCN provenance is explicitly unverified and is not a reason to hold; page drafting is deferred only because the current serialized batch is not release-ready.",
+        "sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2508668",
+          "https://pubmed.ncbi.nlm.nih.gov/41160818/",
+          "https://clinicaltrials.gov/study/NCT04784715",
+          "https://pubmed.ncbi.nlm.nih.gov/42425164/"
+        ]
+      },
+      {
+        "candidate_id": "harmoni-6",
+        "trial": "HARMONi-6",
+        "aliases": [
+          "ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous NSCLC"
+        ],
+        "tumour_site": "Lung / NSCLC",
+        "subsite": "Unresectable stage IIIB-IIIC or stage IV squamous",
+        "setting": "First-line advanced",
+        "design": "Phase III, China-only, randomized 1:1, double-blind",
+        "population": "532 randomized; previously untreated unresectable stage IIIB-IIIC/IV squamous NSCLC; ECOG 0-1; age 18-75",
+        "intervention": "Ivonescimab 20 mg/kg q3w plus paclitaxel 175 mg/m2 and carboplatin AUC5 for four cycles, then ivonescimab maintenance up to 24 months",
+        "comparator": "Tislelizumab 200 mg q3w plus the same chemotherapy, then tislelizumab maintenance",
+        "primary_endpoint": "PFS by independent radiographic review",
+        "outcomes": "Primary PFS median 11.14 vs 6.90 months; HR 0.60 (95% CI 0.46-0.78), p<0.0001. Prespecified interim OS: median 27.9 vs 23.7 months; HR 0.66 (95% CI 0.50-0.87), one-sided p=0.0017 after 204 deaths; median follow-up 21.4 months.",
+        "toxicity": "Grade >=3 treatment-related AEs 69% vs 59%; grade >=3 hemorrhage 3% vs 1%.",
+        "qol": "Not reported in the accessible primary abstracts.",
+        "nnt": "Not calculated: primary publications report time-to-event medians/HRs; no fixed-time absolute event rates were used here.",
+        "primary_title": "Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy as first-line treatment for advanced squamous non-small-cell lung cancer (HARMONi-6): a randomised, double-blind, phase 3 trial",
+        "doi": "10.1016/S0140-6736(25)01848-3",
+        "pmid": "41125109",
+        "registry_id": "NCT05840016",
+        "publication_date": "2025-10-19",
+        "follow_up_publication": {
+          "title": "Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous non-small-cell lung cancer (HARMONi-6): interim overall survival analysis of a randomised, double-blind, phase 3 trial in China",
+          "doi": "10.1016/S0140-6736(26)00966-9",
+          "pmid": "42218899",
+          "publication_date": "2026-05-31"
+        },
+        "guideline_provenance": "ASCO Stage IV NSCLC Without Driver Alterations Living Guideline article 2026.3.1, reference 6, under additional studies reviewed that did not lead to recommendation changes. The latest dynamic page is 2026.3.4 (2026-09-30); its full current reference mapping was not accessible.",
+        "disposition": "deferred_contrary_evidence",
+        "reason": "Positive phase III PFS and interim OS signal, but the ASCO 2026.3.1 article explicitly lists it among studies reviewed without recommendation changes. China-only population and tislelizumab comparator limit immediate transfer to global first-line standards; retain for reassessment rather than publish as current recommended practice.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41125109/",
+          "https://pubmed.ncbi.nlm.nih.gov/42218899/",
+          "https://clinicaltrials.gov/study/NCT05840016",
+          "https://ascopubs.org/doi/10.1200/JCO-26-00842"
+        ]
+      },
+      {
+        "candidate_id": "bap-brain",
+        "trial": "BAP BRAIN",
+        "aliases": [
+          "bevacizumab plus chemotherapy versus chemotherapy in untreated advanced non-squamous NSCLC with brain metastases"
+        ],
+        "tumour_site": "Lung / NSCLC",
+        "subsite": "Non-squamous, untreated brain metastases",
+        "setting": "First-line advanced with brain metastases",
+        "design": "Phase III, open-label, randomized, multicenter, 1:1",
+        "population": "160 randomized; 153 treated (79 bevacizumab-chemotherapy, 74 chemotherapy); 11 Chinese centers; no EGFR/ALK alterations; asymptomatic/controlled brain metastases; no prior systemic or local brain treatment",
+        "intervention": "Bevacizumab 7.5 mg/kg q3w plus pemetrexed 500 mg/m2 and cisplatin 75 mg/m2 or nedaplatin 80 mg/m2 for 4-6 cycles, then bevacizumab-pemetrexed maintenance",
+        "comparator": "Pemetrexed-platinum chemotherapy followed by pemetrexed maintenance",
+        "primary_endpoint": "Intracranial PFS",
+        "outcomes": "Median iPFS 11.07 vs 7.37 months; HR 0.494 (95% CI 0.343-0.712), p<0.001. Median systemic PFS 8.77 vs 5.23 months; HR 0.540 (95% CI 0.380-0.767), p<0.001. Median OS 28.07 vs 18.53 months; HR 0.752 (95% CI 0.505-1.122), p=0.162.",
+        "toxicity": "Grade >=3 AEs 34.2% vs 24.3%; grade >=3 intracranial hemorrhage was not observed; one grade 1 ICH in the bevacizumab arm; no treatment-related deaths reported.",
+        "qol": "Not reported in the primary report.",
+        "nnt": "Not applicable for the primary iPFS endpoint: only medians/HRs were used, without fixed-time absolute iPFS rates in the accessible primary report.",
+        "primary_title": "Bevacizumab plus chemotherapy versus chemotherapy in untreated advanced non-squamous non-small-cell lung cancer patients with brain metastases (BAP BRAIN): an open-label, randomized, multicenter, phase III study",
+        "doi": "10.1016/j.esmoop.2025.105908",
+        "pmid": "41270700",
+        "registry_id": "NCT01951482",
+        "guideline_provenance": "ASCO Stage IV NSCLC Without Driver Alterations Living Guideline article 2026.3.1, reference 7, under additional studies reviewed that did not lead to recommendation changes.",
+        "disposition": "deferred_contrary_evidence",
+        "reason": "Randomized phase III signal for intracranial control, but no statistically significant OS benefit; the guideline review did not change recommendations. Trial population and treatment era predate current immunotherapy-based first-line practice; retain for context, not as a current preferred regimen.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41270700/",
+          "https://clinicaltrials.gov/study/NCT01951482",
+          "https://ascopubs.org/doi/10.1200/JCO-26-00842"
+        ]
+      },
+      {
+        "candidate_id": "hc-1119-04",
+        "trial": "HC-1119-04",
+        "aliases": [
+          "deutenzalutamide after progression on docetaxel and abiraterone in mCRPC"
+        ],
+        "tumour_site": "Prostate",
+        "subsite": "Metastatic castration-resistant after abiraterone and docetaxel",
+        "setting": "Post-ARPI and post-docetaxel mCRPC",
+        "design": "Phase III, China-only, randomized 2:1, double-blind, placebo-controlled",
+        "population": "417 randomized (276 deutenzalutamide, 141 placebo); all previously received abiraterone; 68% had received docetaxel",
+        "intervention": "Deutenzalutamide 80 mg orally once daily plus ongoing ADT",
+        "comparator": "Placebo plus ongoing ADT",
+        "primary_endpoint": "Radiographic progression-free survival",
+        "outcomes": "Median rPFS 5.55 vs 3.71 months; HR 0.58 (95% CI 0.44-0.77), p=0.0001. Final unadjusted OS HR 0.95 (95% CI 0.76-1.20), p=0.697. Exploratory post-progression-treatment-adjusted OS sensitivity analyses: HR 0.73 (IPCW) and 0.65 (RPSFTM). Twelve-month rPFS 29% vs 6%.",
+        "toxicity": "All-cause grade >=3 AEs 52.9% vs 42.1%; treatment-related grade >=3 AEs 22.3% vs 15.0%; grade 3/4 anemia 6.6% vs 2.9%; treatment-related deaths 2.2% vs 3.6%; no seizures or falls reported.",
+        "qol": "Not reported in the primary abstract.",
+        "nnt": "12-month rPFS: 29% vs 6% event-free, absolute benefit 23 percentage points; NNT = ceil(1/0.23) = 5. This is a fixed-time Kaplan-Meier rPFS estimate, not an OS NNT.",
+        "primary_title": "Deutenzalutamide, a novel androgen receptor inhibitor, after progression on docetaxel and abiraterone in metastatic castration-resistant prostate cancer: results from the randomized phase III HC-1119-04 trial",
+        "doi": "10.1038/s41392-026-02618-3",
+        "pmid": "41968137",
+        "registry_id": "NCT03851640",
+        "publication_date": "2026-04-13",
+        "guideline_provenance": "ASCO Metastatic Castration-Resistant Prostate Cancer Living Guideline 2026.1.4, reference 6; new evidence reviewed but no recommendation change.",
+        "disposition": "deferred_contrary_evidence",
+        "reason": "rPFS benefit is clear, but final unadjusted OS is negative; OS benefit appears only in post-hoc adjustment for subsequent therapies. ASCO review did not change recommendations; do not present as a current recommended post-ARPI/post-docetaxel standard.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41968137/",
+          "https://www.nature.com/articles/s41392-026-02618-3",
+          "https://clinicaltrials.gov/study/NCT03851640",
+          "https://ascopubs.org/doi/10.1200/JCO-26-01898"
+        ]
+      },
+      {
+        "candidate_id": "low-dose-abiraterone-mcrpc-noronha-2026",
+        "trial": "Low-dose versus standard-dose abiraterone (Noronha et al.)",
+        "aliases": [
+          "250 mg abiraterone with low-fat meal versus 1000 mg fasting in mCRPC"
+        ],
+        "tumour_site": "Prostate",
+        "subsite": "Metastatic castration-resistant",
+        "setting": "mCRPC systemic therapy; dose optimization",
+        "design": "Phase III, open-label, randomized 1:1 noninferiority trial",
+        "population": "164 enrolled; planned sample size 314; median age 65; 64% previously received docetaxel",
+        "intervention": "Abiraterone 250 mg with a low-fat meal plus prednisone",
+        "comparator": "Abiraterone 1000 mg fasting plus prednisone",
+        "primary_endpoint": "PSA progression-free survival",
+        "outcomes": "Median PSA-PFS 5.7 vs 3.8 months, p=0.830; median OS 18.1 vs 15.8 months, p=0.976; PSA30 50.0% vs 55.4%, p=0.505; PSA50 38.5% vs 45.9%, p=0.350. Planned n=314 was not reached; formal noninferiority could not be tested.",
+        "toxicity": "Grade >=3 toxicity 38.3% vs 30.0%, p=0.269.",
+        "qol": "QoL scores comparable between arms.",
+        "nnt": "Not applicable: underpowered noninferiority hypothesis could not be tested; no absolute fixed-time risk difference was reported.",
+        "primary_title": "Low-Dose Versus Standard-Dose Abiraterone in Patients With Metastatic Castration-Resistant Prostate Cancer: A Multicenter Randomized Phase III Trial",
+        "doi": "10.1200/GO-25-00505",
+        "pmid": "42024845",
+        "registry_id": "CTRI/2020/08/026967",
+        "publication_date": "2026-04-23",
+        "guideline_provenance": "ASCO Metastatic Castration-Resistant Prostate Cancer Living Guideline 2026.1.4, reference 5; new evidence reviewed but no recommendation change.",
+        "disposition": "deferred_contrary_evidence",
+        "reason": "The trial was designed as noninferiority but enrolled only 164 of 314 planned patients; the authors explicitly state that noninferiority could not be tested. Do not describe the regimens as equivalent or noninferior.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42024845/",
+          "https://ascopubs.org/doi/10.1200/GO-25-00505",
+          "https://ascopubs.org/doi/10.1200/JCO-26-01898"
+        ]
+      }
+    ],
+    "carry_forward_reaudits": [
+      {
+        "trial": "HB0025 plus chemotherapy",
+        "trial_id": "hb0025",
+        "status": "deferred_contrary_evidence",
+        "primary_title": "HB0025 With Chemotherapy for Advanced Non–Small Cell Lung Cancer: A Phase 2 Nonrandomized Clinical Trial",
+        "doi": "10.1001/jamaoncol.2026.4455",
+        "pmid": null,
+        "registry_id": "NCT06758557",
+        "publication_date": "2026-11-05",
+        "verified_findings": "Primary JAMA Oncology abstract: phase II nonrandomized, 169 enrolled; 10 or 20 mg/kg q3w HB0025 plus histology-specific platinum doublet; ORR 36.4%/57.1% in nonsquamous and 68.2%/74.2% in squamous cohorts; median PFS 12.52 and 14.78 months; grade >=3 treatment-related AEs 65.9% and 60.7%.",
+        "reason": "The study is not a randomized comparison and does not establish a new first-line standard. The published comment identifies unresolved attribution for fatal TEAEs (8/63 deaths in the 20 mg/kg nonsquamous cohort; component-specific chemotherapy attribution is not reported). It is not appropriate for Trial-of-the-Day despite publication within 30 days.",
+        "action": "Move from scientific-verification hold to deferred contrary-evidence queue; retain follow-up for sponsor response or full safety clarification.",
+        "sources": [
+          "https://jamanetwork.com/journals/jamaoncology/article-abstract/2856305",
+          "https://clinicaltrials.gov/study/NCT06758557"
+        ]
+      },
+      {
+        "trial": "Bicistronic CD19/CD22 CAR-T in pediatric B-ALL",
+        "trial_id": "bicistronic-cd19-cd22-car-t-pediatric-b-all",
+        "status": "held_primary_source_extraction_incomplete",
+        "primary_title": "Bicistronic CD19/CD22 CAR T-Cell Therapy in Pediatric B-Cell Acute Lymphoblastic Leukemia: A Nonrandomized Clinical Trial",
+        "doi": "10.1001/jamaoncol.2026.3460",
+        "pmid": null,
+        "registry_id": "ChiCTR2000032211",
+        "publication_date": "2026-09-03",
+        "verified_findings": "Primary JAMA Oncology abstract: open-label multicenter phase II, 261 children; MRD-negative CR 259/261 (99.2%); EFS 12/24/36 months 70.9%/63.2%/61.7%; grade 3-4 CRS 129/261 (49.4%); ICANS 34/261 (13.0%).",
+        "reason": "Full article and supplement are not accessible in this run; exact CAR-T dose, full grade 3-5 safety table, subgroup denominators, transplant allocation and mature comparison against the protocol-specified historical cohort require extraction. A published comment notes that the mature report omits the historical-control comparison that governed trial continuation.",
+        "action": "Keep held; retrieve protocol/supplement and author response before page release. Single-arm study; no NNT.",
+        "sources": [
+          "https://jamanetwork.com/journals/jamaoncology/article-abstract/2853842",
+          "https://www.chictr.org.cn/showproj.html?proj=52403"
+        ]
+      }
+    ]
+  },
+  "duplicate_check_table": [
+    {
+      "candidate": "POD1UM-304",
+      "aliases": [
+        "retifanlimab plus platinum chemotherapy in metastatic NSCLC"
+      ],
+      "doi": "10.1016/S2213-2600(25)00209-7",
+      "pmid": "40983066",
+      "registry_id": "NCT04205812",
+      "matched_existing_roster_page_archive_tod": null,
+      "same_underlying_study_as_existing": false,
+      "final_disposition": "new_unique_eligible_for_next_batch",
+      "reason": "Primary publication, DOI, registry and exact ASCO citation verified. Page drafting is deferred only to preserve serialization while the existing 30-page batch remains incomplete; this is not a scientific hold."
+    },
+    {
+      "candidate": "DESTINY-Breast09",
+      "aliases": [
+        "T-DXd plus pertuzumab versus taxane trastuzumab pertuzumab in first-line HER2-positive metastatic breast cancer"
+      ],
+      "doi": "10.1056/NEJMoa2508668",
+      "pmid": "41160818",
+      "registry_id": "NCT04784715",
+      "matched_existing_roster_page_archive_tod": null,
+      "same_underlying_study_as_existing": false,
+      "final_disposition": "new_unique_eligible_for_next_batch",
+      "reason": "Primary NEJM publication, DOI, registry and phase III outcomes verified. NCCN provenance is explicitly unverified and is not a reason to hold; page drafting is deferred only because the current serialized batch is not release-ready."
+    },
+    {
+      "candidate": "HARMONi-6",
+      "aliases": [
+        "ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous NSCLC"
+      ],
+      "doi": "10.1016/S0140-6736(25)01848-3",
+      "pmid": "41125109",
+      "registry_id": "NCT05840016",
+      "matched_existing_roster_page_archive_tod": null,
+      "same_underlying_study_as_existing": false,
+      "final_disposition": "deferred_contrary_evidence",
+      "reason": "Positive phase III PFS and interim OS signal, but the ASCO 2026.3.1 article explicitly lists it among studies reviewed without recommendation changes. China-only population and tislelizumab comparator limit immediate transfer to global first-line standards; retain for reassessment rather than publish as current recommended practice."
+    },
+    {
+      "candidate": "BAP BRAIN",
+      "aliases": [
+        "bevacizumab plus chemotherapy versus chemotherapy in untreated advanced non-squamous NSCLC with brain metastases"
+      ],
+      "doi": "10.1016/j.esmoop.2025.105908",
+      "pmid": "41270700",
+      "registry_id": "NCT01951482",
+      "matched_existing_roster_page_archive_tod": null,
+      "same_underlying_study_as_existing": false,
+      "final_disposition": "deferred_contrary_evidence",
+      "reason": "Randomized phase III signal for intracranial control, but no statistically significant OS benefit; the guideline review did not change recommendations. Trial population and treatment era predate current immunotherapy-based first-line practice; retain for context, not as a current preferred regimen."
+    },
+    {
+      "candidate": "HC-1119-04",
+      "aliases": [
+        "deutenzalutamide after progression on docetaxel and abiraterone in mCRPC"
+      ],
+      "doi": "10.1038/s41392-026-02618-3",
+      "pmid": "41968137",
+      "registry_id": "NCT03851640",
+      "matched_existing_roster_page_archive_tod": null,
+      "same_underlying_study_as_existing": false,
+      "final_disposition": "deferred_contrary_evidence",
+      "reason": "rPFS benefit is clear, but final unadjusted OS is negative; OS benefit appears only in post-hoc adjustment for subsequent therapies. ASCO review did not change recommendations; do not present as a current recommended post-ARPI/post-docetaxel standard."
+    },
+    {
+      "candidate": "Low-dose versus standard-dose abiraterone (Noronha et al.)",
+      "aliases": [
+        "250 mg abiraterone with low-fat meal versus 1000 mg fasting in mCRPC"
+      ],
+      "doi": "10.1200/GO-25-00505",
+      "pmid": "42024845",
+      "registry_id": "CTRI/2020/08/026967",
+      "matched_existing_roster_page_archive_tod": null,
+      "same_underlying_study_as_existing": false,
+      "final_disposition": "deferred_contrary_evidence",
+      "reason": "The trial was designed as noninferiority but enrolled only 164 of 314 planned patients; the authors explicitly state that noninferiority could not be tested. Do not describe the regimens as equivalent or noninferior."
+    }
+  ],
+  "carry_forward_reaudits": [
+    {
+      "trial": "HB0025 plus chemotherapy",
+      "trial_id": "hb0025",
+      "status": "deferred_contrary_evidence",
+      "primary_title": "HB0025 With Chemotherapy for Advanced Non–Small Cell Lung Cancer: A Phase 2 Nonrandomized Clinical Trial",
+      "doi": "10.1001/jamaoncol.2026.4455",
+      "pmid": null,
+      "registry_id": "NCT06758557",
+      "publication_date": "2026-11-05",
+      "verified_findings": "Primary JAMA Oncology abstract: phase II nonrandomized, 169 enrolled; 10 or 20 mg/kg q3w HB0025 plus histology-specific platinum doublet; ORR 36.4%/57.1% in nonsquamous and 68.2%/74.2% in squamous cohorts; median PFS 12.52 and 14.78 months; grade >=3 treatment-related AEs 65.9% and 60.7%.",
+      "reason": "The study is not a randomized comparison and does not establish a new first-line standard. The published comment identifies unresolved attribution for fatal TEAEs (8/63 deaths in the 20 mg/kg nonsquamous cohort; component-specific chemotherapy attribution is not reported). It is not appropriate for Trial-of-the-Day despite publication within 30 days.",
+      "action": "Move from scientific-verification hold to deferred contrary-evidence queue; retain follow-up for sponsor response or full safety clarification.",
+      "sources": [
+        "https://jamanetwork.com/journals/jamaoncology/article-abstract/2856305",
+        "https://clinicaltrials.gov/study/NCT06758557"
+      ]
+    },
+    {
+      "trial": "Bicistronic CD19/CD22 CAR-T in pediatric B-ALL",
+      "trial_id": "bicistronic-cd19-cd22-car-t-pediatric-b-all",
+      "status": "held_primary_source_extraction_incomplete",
+      "primary_title": "Bicistronic CD19/CD22 CAR T-Cell Therapy in Pediatric B-Cell Acute Lymphoblastic Leukemia: A Nonrandomized Clinical Trial",
+      "doi": "10.1001/jamaoncol.2026.3460",
+      "pmid": null,
+      "registry_id": "ChiCTR2000032211",
+      "publication_date": "2026-09-03",
+      "verified_findings": "Primary JAMA Oncology abstract: open-label multicenter phase II, 261 children; MRD-negative CR 259/261 (99.2%); EFS 12/24/36 months 70.9%/63.2%/61.7%; grade 3-4 CRS 129/261 (49.4%); ICANS 34/261 (13.0%).",
+      "reason": "Full article and supplement are not accessible in this run; exact CAR-T dose, full grade 3-5 safety table, subgroup denominators, transplant allocation and mature comparison against the protocol-specified historical cohort require extraction. A published comment notes that the mature report omits the historical-control comparison that governed trial continuation.",
+      "action": "Keep held; retrieve protocol/supplement and author response before page release. Single-arm study; no NNT.",
+      "sources": [
+        "https://jamanetwork.com/journals/jamaoncology/article-abstract/2853842",
+        "https://www.chictr.org.cn/showproj.html?proj=52403"
+      ]
+    }
+  ],
+  "uploaded_cases": [],
+  "nnt_nnh_visualization_qa": {
+    "existing_pages_checked": 4,
+    "source_grounded_absolute_effect_claims_checked": 7,
+    "results": "All seven NNT/NNH calculations match the source-grounded absolute percentage-point differences; the four pages contain visible outcome bar components. No correction required.",
+    "candidate_nnt_notes": [
+      {
+        "trial": "POD1UM-304",
+        "nnt": "not applicable; no fixed-time absolute OS rate in accessible primary report"
+      },
+      {
+        "trial": "DESTINY-Breast09",
+        "nnt": "not applicable; median PFS/HR only in accessible primary report"
+      },
+      {
+        "trial": "HARMONi-6",
+        "nnt": "not calculated; time-to-event medians/HRs only used"
+      },
+      {
+        "trial": "BAP BRAIN",
+        "nnt": "not applicable for primary iPFS; no fixed-time absolute iPFS risk difference used"
+      },
+      {
+        "trial": "HC-1119-04",
+        "nnt": "12-month rPFS NNT 5: 29% vs 6%, absolute difference 23 pp; ceil(1/0.23)=5"
+      },
+      {
+        "trial": "Noronha low-dose abiraterone",
+        "nnt": "not applicable; noninferiority hypothesis could not be tested and no fixed-time risk difference"
+      },
+      {
+        "trial": "HB0025",
+        "nnt": "not applicable; nonrandomized dose cohorts and no comparator for NNT"
+      },
+      {
+        "trial": "Bicistronic CD19/CD22 CAR-T",
+        "nnt": "not applicable; single-arm phase II"
+      }
+    ]
+  },
+  "release_gate": {
+    "active_branch": "atlas-batch/2026-11-27-am",
+    "branch_head_before": "4d134ccb4b21555252ee551fc7dab564699af63a",
+    "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "active_batch_page_files": 30,
+    "source_verified": 7,
+    "held_full_extraction": 16,
+    "partial_review": 7,
+    "release_ready": 0,
+    "local_release_validator": "not run; local clone attempt failed because GitHub DNS/network access was unavailable in the execution container",
+    "prior_remote_strict_validator": "passed on commit 265902 with 0 errors; does not certify current branch head",
+    "current_branch_checks": "no workflow run/status on current head",
+    "pr": "not opened; branch is not release-ready",
+    "merge": "not attempted",
+    "deployment": "not verified; branch preview URL could not be opened"
+  },
+  "next_actions": [
+    "Continue source extraction on the 16 held and 7 partial active-batch pages; do not create an overlapping branch.",
+    "Resolve roster/page/index identity for the 17 unrostered canonical directories and 24 unindexed roster records without guessing aliases.",
+    "Backfill primary DOI and registry identity for the 404 roster records missing at least one identifier before claiming the 1,000-study progress count.",
+    "Re-run the local strict release validator and rendered outcome-visualization QA when repository checkout/browser access is available.",
+    "Only after exactly 30 source-verified pages and all checks pass, open PR, wait for all checks, merge, verify main and Cloudflare deployment."
+  ]
+}
