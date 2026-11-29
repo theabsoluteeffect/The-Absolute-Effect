@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T19:52:21+05:30",
+  "updated_at": "2026-11-29T20:26:31+05:30",
   "selection_policy": "Systematic NCCN disease-site and subset mining; exact citation provenance required. One underlying study per record; never pad batches or infer citations.",
   "guidelines": [
     {
@@ -1735,54 +1735,54 @@
         "https://ascopubs.org/doi/10.1200/JCO-26-00842",
         "https://ascopubs.org/doi/10.1200/JCO-26-01898"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "cycle": "evening continuation",
+      "source_access": "NCCN official guidelines portal search for current NSCLC and Cervical full text/reference lists returned no public complete guideline results; full NCCN references/categories remain unverified.",
+      "guidelines_checked": [
+        {
+          "title": "NCCN NSCLC",
+          "version": "4.2026 metadata only",
+          "source_url": "https://www.nccn.org/guidelines",
+          "scope": "Full current guideline/reference list not retrieved; no NCCN trial citation or category inferred."
+        },
+        {
+          "title": "NCCN Cervical Cancer",
+          "version": "2.2026 metadata only",
+          "source_url": "https://www.nccn.org/guidelines",
+          "scope": "Full current guideline/reference list not retrieved; no NCCN trial citation or category inferred."
+        }
+      ],
+      "alternative_guideline_review": {
+        "title": "Cervical cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+        "version": "Updated July 2026; published 24 September 2026",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/",
+        "doi": "10.1016/j.esmoop.2026.108364",
+        "pmid": "42914498",
+        "scope": "Full article/reference list rechecked; refs 25 SHAPE, 26 LACC, 54 KEYNOTE-A18, 68 GOG-240, 72 EMPOWER-Cervical 1 and 73 innovaTV 301; recommendation contexts and grades recorded exactly where stated."
+      },
+      "other_authoritative_sources": [
+        {
+          "title": "ASCO Stage III NSCLC Guideline Rapid Recommendation Update",
+          "version": "2024-02-15",
+          "doi": "10.1200/JCO.23.01261",
+          "source_url": "https://ascopubs.org/doi/10.1200/JCO.23.01261",
+          "scope": "Recommendation 3.2 verified for CheckMate 816 current practice context."
+        },
+        {
+          "title": "IASLC Consensus Recommendations for Resectable NSCLC",
+          "version": "2024",
+          "doi": "10.1016/j.jtho.2024.06.010",
+          "source_url": "https://doi.org/10.1016/j.jtho.2024.06.010",
+          "scope": "Recommendation 7 verified; 94% panel agreement."
+        }
+      ],
+      "rule": "No NCCN reference number, section or recommendation category inferred from inaccessible sources; ESMO/ASCO/IASLC mappings remain explicitly alternative provenance."
     }
   ],
-  "last_run": {
-    "date": "2026-11-29",
-    "cycle": "evening",
-    "branch": "atlas-batch/2026-11-27-am",
-    "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
-    "branch_head_before": "4d134ccb4b21555252ee551fc7dab564699af63a",
-    "nccn_full_guideline_access": "not verified — official source inaccessible; alternative authoritative guidelines used",
-    "guidelines_reviewed": [
-      {
-        "title": "Non-Small Cell Lung Cancer, Version 4.2026, NCCN Clinical Practice Guidelines in Oncology",
-        "version": "4.2026",
-        "status": "partial — full NCCN source inaccessible",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41956107/"
-      },
-      {
-        "title": "Breast Cancer, Version 4.2026, NCCN Clinical Practice Guidelines in Oncology",
-        "version": "4.2026",
-        "status": "partial — full NCCN source inaccessible",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42425164/"
-      },
-      {
-        "title": "Therapy for Stage IV Non-Small Cell Lung Cancer Without Driver Alterations: ASCO Living Guideline",
-        "version": "2026.3.4",
-        "status": "version/date verified; detailed current reference mapping incomplete; exact mappings below are from the 2026.3.1 article",
-        "source_url": "https://ascopubs.org/guidelines/nsclc-non-da-living-guideline"
-      },
-      {
-        "title": "Metastatic Castration-Resistant Prostate Cancer: ASCO Living Guideline",
-        "version": "2026.1.4",
-        "status": "full article/reference list reviewed; references 5 and 6 mapped",
-        "source_url": "https://ascopubs.org/doi/10.1200/JCO-26-01898"
-      }
-    ],
-    "candidate_screening": {
-      "screened": 6,
-      "new_unique": 6,
-      "duplicates": 0,
-      "eligible_for_next_batch": 2,
-      "deferred_contrary": 4,
-      "held": 0
-    },
-    "mappings_added": 5,
-    "pending_nccn_mappings_added": 2,
-    "freshness_tasks_updated_or_added": 4
-  },
-  "last_updated": "2026-11-29",
+  "last_run": "2026-11-29-evening-continuation-2",
+  "last_updated": "2026-11-29T20:26:31+05:30",
   "last_run_date": "2026-11-29",
   "pending_trial_mappings": [
     {
@@ -3826,6 +3826,29 @@
       "pmid": "42561262",
       "scope": "mCRPC after ARPI and docetaxel; dose optimization",
       "limitations": "Alternative guideline source; not NCCN."
+    },
+    {
+      "guideline_id": "asco-stage-iii-nsclc-2024",
+      "guideline_title": "Management of Stage III Non–Small-Cell Lung Cancer: ASCO Guideline Rapid Recommendation Update",
+      "version": "2024-02-15",
+      "source_type": "Official ASCO guideline rapid recommendation update; alternative source, not NCCN",
+      "source_url": "https://ascopubs.org/doi/10.1200/JCO.23.01261",
+      "doi": "10.1200/JCO.23.01261",
+      "reviewed_on": "2026-11-29",
+      "scope": "Recommendation 3.2: stage III NSCLC planned for resection should receive neoadjuvant chemoimmunotherapy, chemotherapy or concurrent chemoradiation; evidence-based, benefits outweigh harms, high-quality evidence, strong recommendation.",
+      "scope_limitations": "Not NCCN; no NCCN category inferred."
+    },
+    {
+      "guideline_id": "iaslc-resectable-nsclc-consensus-2024",
+      "guideline_title": "Neoadjuvant and Adjuvant Treatment for Early-Stage Resectable NSCLC: IASLC Consensus Recommendations",
+      "version": "2024",
+      "source_type": "International expert consensus; alternative source, not NCCN or formal CPG",
+      "source_url": "https://doi.org/10.1016/j.jtho.2024.06.010",
+      "doi": "10.1016/j.jtho.2024.06.010",
+      "pmid": "38901648",
+      "reviewed_on": "2026-11-29",
+      "scope": "Recommendation 7 strongly prefers neoadjuvant chemoimmunotherapy over upfront surgery in medically operable, resectable clinical stage IIIA/IIIB NSCLC irrespective of PD-L1; 94% panel agreement.",
+      "scope_limitations": "Consensus statement, not NCCN guideline; no NCCN category inferred."
     }
   ],
   "trial_to_guideline_mappings": [
@@ -4411,12 +4434,13 @@
       "trial": "SHAPE",
       "recommendation_context": "Simple hysterectomy with nodal assessment for carefully selected low-risk tumours with small size, limited stromal invasion and negative imaging; reference 25 is SHAPE.",
       "recommendation_category": "ESMO [I,A] applies to the guideline recommendation, not the trial citation.",
-      "mapping_status": "Exact reference verified in full ESMO CPG article/reference list; alternative source, not NCCN.",
+      "mapping_status": "Exact reference and recommendation context rechecked in full ESMO CPG article/reference list; alternative source, not NCCN.",
       "source_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cervical-cancer",
       "guideline_doi": "10.1016/j.esmoop.2026.108364",
       "guideline_pmid": "42914498",
       "primary_doi": "10.1056/NEJMoa2308900",
-      "registry_id": "NCT01658930"
+      "registry_id": "NCT01658930",
+      "reviewed_on": "2026-11-29"
     },
     {
       "guideline_id": "esmo-cervical-cancer-cpg-2026",
@@ -4425,12 +4449,13 @@
       "trial": "LACC",
       "recommendation_context": "Open radical hysterectomy remains standard when radical hysterectomy is indicated; reference 26 is the LACC randomized comparison supporting avoidance of minimally invasive radical hysterectomy.",
       "recommendation_category": "No trial-specific ESMO grade assigned.",
-      "mapping_status": "Exact reference verified in full ESMO CPG article/reference list; alternative source, not NCCN.",
+      "mapping_status": "Exact reference and recommendation context rechecked in full ESMO CPG article/reference list; alternative source, not NCCN.",
       "source_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cervical-cancer",
       "guideline_doi": "10.1016/j.esmoop.2026.108364",
       "guideline_pmid": "42914498",
       "primary_doi": "10.1056/NEJMoa1806395",
-      "registry_id": "NCT00614211"
+      "registry_id": "NCT00614211",
+      "reviewed_on": "2026-11-29"
     },
     {
       "guideline_id": "esmo-cervical-cancer-cpg-2026",
@@ -4439,12 +4464,13 @@
       "trial": "KEYNOTE-A18",
       "recommendation_context": "Pembrolizumab with concurrent chemoradiotherapy, brachytherapy and subsequent maintenance for the stated high-risk locally advanced subgroup.",
       "recommendation_category": "ESMO [I,A]; ESMO-MCBS A(AT) applies to the guideline recommendation, not the trial citation.",
-      "mapping_status": "Exact reference verified in full ESMO CPG article/reference list; alternative source, not NCCN.",
+      "mapping_status": "Exact reference and recommendation context rechecked in full ESMO CPG article/reference list; alternative source, not NCCN.",
       "source_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cervical-cancer",
       "guideline_doi": "10.1016/j.esmoop.2026.108364",
       "guideline_pmid": "42914498",
       "primary_doi": "10.1016/S0140-6736(24)00317-9",
-      "registry_id": "NCT04221945"
+      "registry_id": "NCT04221945",
+      "reviewed_on": "2026-11-29"
     },
     {
       "guideline_id": "esmo-cervical-cancer-cpg-2026",
@@ -4453,12 +4479,13 @@
       "trial": "GOG-240",
       "recommendation_context": "GOG-240 is cited in support of bevacizumab-containing platinum/taxane first-line options.",
       "recommendation_category": "No trial-specific grade assigned; do not transfer regimen category to the trial citation.",
-      "mapping_status": "Exact reference verified in full ESMO CPG article/reference list; alternative source, not NCCN.",
+      "mapping_status": "Exact reference and recommendation context rechecked in full ESMO CPG article/reference list; alternative source, not NCCN.",
       "source_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cervical-cancer",
       "guideline_doi": "10.1016/j.esmoop.2026.108364",
       "guideline_pmid": "42914498",
       "primary_doi": "10.1056/NEJMoa1309748",
-      "registry_id": "NCT00803062"
+      "registry_id": "NCT00803062",
+      "reviewed_on": "2026-11-29"
     },
     {
       "guideline_id": "esmo-cervical-cancer-cpg-2026",
@@ -4467,12 +4494,13 @@
       "trial": "EMPOWER-Cervical 1",
       "recommendation_context": "Cemiplimab for ICI-naïve patients progressing after platinum-based chemotherapy.",
       "recommendation_category": "ESMO [I,A]; ESMO-MCBS 5.",
-      "mapping_status": "Exact reference verified in full ESMO CPG article/reference list; alternative source, not NCCN.",
+      "mapping_status": "Exact reference and recommendation context rechecked in full ESMO CPG article/reference list; alternative source, not NCCN.",
       "source_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cervical-cancer",
       "guideline_doi": "10.1016/j.esmoop.2026.108364",
       "guideline_pmid": "42914498",
       "primary_doi": "10.1056/NEJMoa2112187",
-      "registry_id": "NCT03257267"
+      "registry_id": "NCT03257267",
+      "reviewed_on": "2026-11-29"
     },
     {
       "guideline_id": "esmo-cervical-cancer-cpg-2026",
@@ -4481,12 +4509,13 @@
       "trial": "innovaTV 301",
       "recommendation_context": "Tisotumab vedotin after platinum progression.",
       "recommendation_category": "ESMO [I,B]; ESMO-MCBS 3.",
-      "mapping_status": "Exact reference verified in full ESMO CPG article/reference list; alternative source, not NCCN.",
+      "mapping_status": "Exact reference and recommendation context rechecked in full ESMO CPG article/reference list; alternative source, not NCCN.",
       "source_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cervical-cancer",
       "guideline_doi": "10.1016/j.esmoop.2026.108364",
       "guideline_pmid": "42914498",
       "primary_doi": "10.1056/NEJMoa2313811",
-      "registry_id": "NCT04697628"
+      "registry_id": "NCT04697628",
+      "reviewed_on": "2026-11-29"
     },
     {
       "mapping_id": "asco-nsclc-2026.3.1-ref5-pod1um-304",
@@ -4552,9 +4581,40 @@
       "registry_id": "NCT03851640",
       "status": "verified exact citation; deferred due no unadjusted OS benefit",
       "source_url": "https://ascopubs.org/doi/10.1200/JCO-26-01898"
+    },
+    {
+      "guideline_id": "asco-stage-iii-nsclc-2024",
+      "guideline_title": "Management of Stage III Non–Small-Cell Lung Cancer: ASCO Guideline Rapid Recommendation Update",
+      "version": "2024-02-15",
+      "section": "Updated recommendations",
+      "reference_number": "3.2",
+      "trial_id": "checkmate-816",
+      "trial": "CheckMate 816",
+      "recommendation_context": "Patients with stage III NSCLC planned for surgical resection should receive neoadjuvant chemoimmunotherapy, neoadjuvant chemotherapy or neoadjuvant concurrent chemoradiation.",
+      "recommendation_category": "Evidence-based; benefits outweigh harms; high-quality evidence; strong recommendation.",
+      "mapping_status": "Exact recommendation verified in official ASCO guideline; alternative source, not NCCN.",
+      "source_url": "https://ascopubs.org/doi/10.1200/JCO.23.01261",
+      "primary_doi": "10.1056/NEJMoa2202170",
+      "registry_id": "NCT02998528",
+      "reviewed_on": "2026-11-29"
+    },
+    {
+      "guideline_id": "iaslc-resectable-nsclc-consensus-2024",
+      "guideline_title": "Neoadjuvant and Adjuvant Treatment for Early-Stage Resectable NSCLC: IASLC Consensus Recommendations",
+      "version": "2024",
+      "recommendation_number": "7",
+      "trial_id": "checkmate-816",
+      "trial": "CheckMate 816",
+      "recommendation_context": "Neoadjuvant chemoimmunotherapy strongly preferred to upfront surgery for medically operable patients with resectable clinical stage IIIA/IIIB NSCLC at first presentation, irrespective of PD-L1.",
+      "recommendation_category": "International consensus recommendation; 94% agreement; not an NCCN category.",
+      "mapping_status": "Recommendation verified in the IASLC consensus; alternative source, not NCCN.",
+      "source_url": "https://doi.org/10.1016/j.jtho.2024.06.010",
+      "primary_doi": "10.1056/NEJMoa2202170",
+      "registry_id": "NCT02998528",
+      "reviewed_on": "2026-11-29"
     }
   ],
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-29T20:26:31+05:30",
   "next_rotation": "Continue multidisciplinary rotation across gastric/GEJ and pancreatic pathways, breast neoadjuvant platform arms, supportive-care nutrition/exercise, haemato-oncology/RRMM and head-and-neck/NSCLC; keep all exact NCCN mapping/freshness tasks open until complete official sources are retrieved.",
   "guideline_freshness_tasks": [
     {
