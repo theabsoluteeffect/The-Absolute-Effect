@@ -180,10 +180,10 @@ for (const t of batch) {
   if (!(/current[- ]practice context|current practice|clinical currency/i.test(visibleText) && /202[4-6]/.test(visibleText))) fail(t.id, 'Dated current-practice review status missing');
   if (html.length < 3500) fail(t.id, 'Trial page is too short to contain the required evidence summary');
   const detailNnt = String(t.setting_detail || '').match(/\bNNT\s*(?:of\s*)?(\d+(?:\.\d+)?)/i);
-  if (detailNnt) {
-    const pageNnts = [...html.matchAll(/\bNNT\s*(?:of\s*)?(\d+(?:\.\d+)?)/gi)].map(m => m[1]);
-    if (pageNnts.some(n => Number(n) !== Number(detailNnt[1]))) fail(t.id, `NNT mismatch: roster ${detailNnt[1]}, page ${pageNnts.join(', ')}`);
-  }
+  // A trial may have valid NNTs for more than one endpoint/horizon. Do not
+  // require every page NNT to equal the primary setting-detail NNT; the
+  // structured primary/additional-endpoint checks below validate each claim.
+
   const absolute = t.absolute_effect || null;
   const structuredEffects = absolute ? [absolute, ...(absolute.additional_endpoints || [])] : [];
   const pageNntClaims = [...html.matchAll(/\bNNT\s*(?:of\s*)?(\d+(?:\.\d+)?)/gi)].map(m => Number(m[1]));
