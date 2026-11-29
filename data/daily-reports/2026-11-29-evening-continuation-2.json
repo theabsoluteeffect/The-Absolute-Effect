@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-29-evening-continuation-2",
+  "run_timestamp": "2026-11-29T20:26:31+05:30",
+  "cycle": "evening continuation",
+  "status": "INCOMPLETE — 0/30 uploaded; active serialized batch remains unreleased",
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "working_branch": "atlas-batch/2026-11-27-am",
+    "branch_head_before": "e613d154b8b8b654a89610c6ea95f5d3b081068f",
+    "pr_number": null,
+    "pr_opened": false,
+    "merged": false,
+    "deployment_verified": false
+  },
+  "preflight": {
+    "core_sources_retrieved": true,
+    "active_batch_page_count": 30,
+    "main_roster_records": 467,
+    "branch_roster_records": 497,
+    "branch_canonical_page_files": 491,
+    "branch_missing_index_links": 24,
+    "branch_unrostered_canonical_directories": 17,
+    "archive_records": 18,
+    "full_unique_study_count": "not verifiable from incomplete DOI/registry identity coverage"
+  },
+  "repair_queue_review": {
+    "open_items_array_count": 249,
+    "resolved_items_count": 82,
+    "status_counts": {
+      "open": 203,
+      "held": 42,
+      "resolved_on_branch": 4
+    },
+    "reviewed_active_batch_pages": 3,
+    "updated_pages": [
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "repair_items_updated": [
+      "candidate-gog-240-primary-extraction-2026-11-21",
+      "candidate-empower-cervical1-primary-extraction-2026-11-21",
+      "candidate-innovatv-301-primary-extraction-2026-11-21"
+    ],
+    "repair_items_closed": 0,
+    "global_clinical_audit_complete": false
+  },
+  "nccn_guideline_review": {
+    "new_guidelines_reviewed": 0,
+    "official_nccn_full_guideline_access": "not verified — official portal/reference lists inaccessible in preceding 29 Nov evening run; no NCCN section/reference/category inferred in this continuation",
+    "previously_reviewed_alternative_sources": [
+      "ASCO Stage IV NSCLC Without Driver Alterations Living Guideline 2026.3.4 (latest dynamic version; full current reference mapping incomplete)",
+      "ASCO Metastatic Castration-Resistant Prostate Cancer Living Guideline 2026.1.4",
+      "ESMO Cervical Cancer Clinical Practice Guideline updated July 2026; DOI 10.1016/j.esmoop.2026.108364; PMID 42914498"
+    ],
+    "new_citation_mappings": 0
+  },
+  "candidate_screening": {
+    "screened": 0,
+    "duplicates": 0,
+    "new_unique": 0,
+    "held": 0,
+    "uploaded": 0,
+    "note": "No new underlying-study candidates were screened in this continuation; work focused on completion of the already selected 30-study serialized batch.",
+    "candidate_disposition_ledger": []
+  },
+  "duplicate_check_table": [],
+  "uploaded_cases": [],
+  "page_updates": [
+    {
+      "id": "gog-240",
+      "trial": "GOG-240",
+      "page": "trial-pages/gog-240/index.html",
+      "secondary_publication": "Penson et al., Lancet Oncology 2015; DOI 10.1016/S1470-2045(15)70004-5; PMID 25638326",
+      "verified_data": "390 evaluable; FACT-Cx TOI mean difference −1.2 points (98.75% CI −4.1 to 1.7; p=0.30); questionnaire completion 426/452 baseline to 193/307 at 9 months; no completion difference by treatment (p=0.78).",
+      "status": "updated_on_branch; primary extraction hold remains open",
+      "source_urls": [
+        "https://doi.org/10.1016/S1470-2045(15)70004-5",
+        "https://pubmed.ncbi.nlm.nih.gov/25638326/"
+      ]
+    },
+    {
+      "id": "empower-cervical1",
+      "trial": "EMPOWER-Cervical 1",
+      "page": "trial-pages/empower-cervical1/index.html",
+      "secondary_publication": "Tewari et al., European Journal of Cancer 2022; DOI 10.1016/j.ejca.2022.03.016; PMID 35922251",
+      "verified_data": "608 patients; PRO completion ~90%; in squamous histology GHS/QoL difference 8.49 (95% CI 3.77–13.21; p=0.0003) and physical function difference 8.35 (95% CI 4.08–12.62; p<0.0001); both below 10-point mean difference threshold; clinically meaningful role-functioning/appetite-loss/pain findings reported.",
+      "status": "updated_on_branch; primary extraction hold remains open",
+      "source_urls": [
+        "https://doi.org/10.1016/j.ejca.2022.03.016",
+        "https://pubmed.ncbi.nlm.nih.gov/35922251/"
+      ]
+    },
+    {
+      "id": "innovatv-301",
+      "trial": "innovaTV 301",
+      "page": "trial-pages/innovatv-301/index.html",
+      "secondary_publication": "Jordan et al., International Journal of Gynecological Cancer 2026; DOI 10.1016/j.ijgc.2026.104947; PMID 42680635",
+      "verified_data": "PRO instruments EORTC QLQ-C30, cervical module and EQ-5D-5L; compliance >82% through cycle 13; mean HRQoL/function/symptom scores maintained with no between-arm mean difference; clinically meaningful improvement/deterioration patterns favoured tisotumab vedotin; accessible abstract lacks numeric domain estimates.",
+      "status": "updated_on_branch; primary extraction hold remains open",
+      "source_urls": [
+        "https://doi.org/10.1016/j.ijgc.2026.104947",
+        "https://pubmed.ncbi.nlm.nih.gov/42680635/"
+      ]
+    }
+  ],
+  "nnt_nnh_visualization_qa": {
+    "nnt_claims_changed": 0,
+    "reviewed_pages": [
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "results": "No NNT/NNH recalculated. Existing GOG-240 and EMPOWER-Cervical 1 NNTs remain appropriately not applicable from median OS/PFS or HR alone; innovaTV 301 remains without NNT from median survival/HR. Source-level PRO data added; browser-rendered visual QA not performed."
+  },
+  "roster_index_archive_changes": {
+    "roster_rows_added": 0,
+    "roster_metadata_updated": true,
+    "evidence_index_links_added": 0,
+    "archive_records_added": 0,
+    "trial_of_day_changed": false,
+    "trial_pages_updated": 3,
+    "repair_queue_items_closed": 0
+  },
+  "release_gate": {
+    "active_batch": "atlas-batch/2026-11-27-am",
+    "target": 30,
+    "source_verified": 7,
+    "held_full_extraction": 16,
+    "partial_review": 7,
+    "release_ready": 0,
+    "local_validator": "not run in this continuation; previous local clone attempt failed due GitHub DNS/network access",
+    "remote_checks": "not run; no PR opened",
+    "merge": "not attempted",
+    "deployment": "not verified"
+  },
+  "cumulative_progress": {
+    "main_roster_records": 467,
+    "branch_roster_records": 497,
+    "verified_unique_underlying_study_count": null,
+    "target": 1000,
+    "remaining_gap": null,
+    "reason": "404 of 467 main roster records were previously identified as missing either primary DOI or registry ID; 17 branch canonical directories remain unrostered and 24 roster entries unindexed. Roster count is not a verified unique-study count."
+  },
+  "next_actions": [
+    "Complete remaining primary-source/protocol/supplement extraction for 16 held and 7 partial active-batch pages; the three updated PRO sections do not release those pages.",
+    "Resolve 17 unrostered canonical directories and 24 unindexed roster records only after identity is proven.",
+    "Run local strict release validator and browser-rendered outcome QA when a working checkout/browser is available.",
+    "Open PR only after exactly 30 pages are release-ready; wait for every required check, then merge and verify main and Cloudflare deployment."
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T19:52:21+05:30",
+  "updated_at": "2026-11-29T20:26:31+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-23T19:28:00+05:30",
@@ -2821,10 +2821,10 @@
         "Longitudinal QoL domain estimates and denominators",
         "Protocol-level chemotherapy backbone denominators and final follow-up table"
       ],
-      "action": "Finish the listed primary publication/protocol/supplement extraction, re-read the canonical draft, run browser-rendered outcome visualization QA and the local strict release validator. Keep held and do not open/merge a PR until all 30 batch pages pass.",
+      "action": "protocol/stratification reconciliation, full grade 3–5/fistula safety tables and browser/local release QA.",
       "verification": "DOI/title and registry identity checked against PubMed/publisher and ClinicalTrials.gov; key primary endpoint and headline estimates checked. Full source-table extraction and release QA remain incomplete.",
       "opened_on": "2026-11-21",
-      "last_reviewed_on": "2026-11-27",
+      "last_reviewed_on": "2026-11-29",
       "nccn_mapping_status": "not verified — full NCCN guideline/reference list inaccessible; do not infer a citation.",
       "last_source_review_date": "2026-11-27",
       "evidence_sources": [
@@ -2854,7 +2854,8 @@
         "Complete final-analysis grade 3–5 toxicity and discontinuation tables",
         "Longitudinal QoL domain estimates and denominators",
         "Protocol-level chemotherapy backbone denominators and final follow-up table"
-      ]
+      ],
+      "review_note": "2026-11-29 continuation: added GOG-240 secondary PRO report (Lancet Oncology 2015; DOI 10.1016/S1470-2045(15)70004-5; PMID 25638326). FACT-Cx TOI difference −1.2 points (98.75% CI −4.1 to 1.7; p=0.30); no significant QoL deterioration. Remaining: protocol/stratification reconciliation, full grade 3–5/fistula safety tables and browser/local release QA."
     },
     {
       "id": "candidate-empower-cervical1-primary-extraction-2026-11-21",
@@ -2878,10 +2879,10 @@
         "Full grade 3–5 AE and discontinuation tables by histology",
         "Exact domain-level estimates from the separate PRO analysis"
       ],
-      "action": "Finish the listed primary publication/protocol/supplement extraction, re-read the canonical draft, run browser-rendered outcome visualization QA and the local strict release validator. Keep held and do not open/merge a PR until all 30 batch pages pass.",
+      "action": "protocol/stratification and full supplement/subgroup extraction, browser/local release QA.",
       "verification": "DOI/title and registry identity checked against PubMed/publisher and ClinicalTrials.gov; key primary endpoint and headline estimates checked. Full source-table extraction and release QA remain incomplete.",
       "opened_on": "2026-11-21",
-      "last_reviewed_on": "2026-11-27",
+      "last_reviewed_on": "2026-11-29",
       "nccn_mapping_status": "not verified — full NCCN guideline/reference list inaccessible; do not infer a citation.",
       "last_source_review_date": "2026-11-27",
       "evidence_sources": [
@@ -2909,7 +2910,8 @@
         "Exact investigator-choice chemotherapy dose/schedule distribution",
         "Full grade 3–5 AE and discontinuation tables by histology",
         "Exact domain-level estimates from the separate PRO analysis"
-      ]
+      ],
+      "review_note": "2026-11-29 continuation: added EMPOWER-Cervical 1 secondary PRO report (Eur J Cancer 2022; DOI 10.1016/j.ejca.2022.03.016; PMID 35922251). Squamous cohort GHS/QoL difference 8.49 (95% CI 3.77–13.21; p=0.0003) and physical function 8.35 (95% CI 4.08–12.62; p<0.0001); both below the 10-point mean-difference threshold. Remaining: protocol/stratification and full supplement/subgroup extraction, browser/local release QA."
     },
     {
       "id": "candidate-innovatv-301-primary-extraction-2026-11-21",
@@ -2933,10 +2935,10 @@
         "Detailed dose intensity and treatment exposure",
         "QoL/PRO status"
       ],
-      "action": "Finish the listed primary publication/protocol/supplement extraction, re-read the canonical draft, run browser-rendered outcome visualization QA and the local strict release validator. Keep held and do not open/merge a PR until all 30 batch pages pass.",
+      "action": "full supplement and trial-specific safety/discontinuation extraction, browser/local release QA.",
       "verification": "DOI/title and registry identity checked against PubMed/publisher and ClinicalTrials.gov; key primary endpoint and headline estimates checked. Full source-table extraction and release QA remain incomplete.",
       "opened_on": "2026-11-21",
-      "last_reviewed_on": "2026-11-27",
+      "last_reviewed_on": "2026-11-29",
       "nccn_mapping_status": "not verified — full NCCN guideline/reference list inaccessible; do not infer a citation.",
       "last_source_review_date": "2026-11-27",
       "evidence_sources": [
@@ -2964,7 +2966,8 @@
         "Complete grade 3–5 AE, ocular toxicity, neuropathy and discontinuation tables",
         "Detailed dose intensity and treatment exposure",
         "QoL/PRO status"
-      ]
+      ],
+      "review_note": "2026-11-29 continuation: added 2026 innovaTV 301 PRO secondary report (Int J Gynecol Cancer; DOI 10.1016/j.ijgc.2026.104947; PMID 42680635). Mean HRQoL/function/symptom scores maintained without between-arm mean difference; clinically meaningful improvement/deterioration patterns favoured tisotumab vedotin. Accessible abstract does not give domain effect sizes. Remaining: full supplement and trial-specific safety/discontinuation extraction, browser/local release QA."
     },
     {
       "id": "candidate-nrg-gy018-primary-extraction-2026-11-21",
@@ -8533,19 +8536,8 @@
     "blocker": "Active 30-page branch remains unreleased; 16 source-extraction holds and 7 partial reviews remain. Local checkout/validator and browser-rendered QA unavailable.",
     "next_action": "Complete active-batch primary-source extraction and visual QA; run the local validator in a network-enabled checkout; open a PR only after exactly 30 release-ready pages."
   },
-  "last_updated": "2026-11-29",
-  "last_run": {
-    "date": "2026-11-29",
-    "cycle": "morning",
-    "branch": "atlas-batch/2026-11-27-am",
-    "scope": "Re-read four flagged production canonical pages, the ROSEL redirect stub and all 30 active-batch page HTML files; cross-reconciled 19 current candidate names against main roster, page paths, archive and Trial-of-the-Day history; reviewed five new primary-source identities.",
-    "items_reviewed": 35,
-    "items_closed": 0,
-    "items_opened": 5,
-    "open_items": 247,
-    "resolved_items": 82,
-    "full_roster_audit_complete": false
-  },
+  "last_updated": "2026-11-29T20:26:31+05:30",
+  "last_run": "2026-11-29-evening-continuation-2",
   "generated_at": "2026-11-28T19:31:51+05:30",
   "summary": {
     "open_items": 249,
@@ -8554,8 +8546,8 @@
     "release_holds_in_active_batch": 16,
     "release_holds_in_last_merged_batch": 4,
     "dated_context_items_open": 53,
-    "last_run_note": "2026-11-29 evening: 4 requested production pages re-read; 30 active-batch pages structurally re-read; 6 new unique candidates screened (2 eligible next batch, 4 deferred); no uploads or repair closures. Roster/index identity reconciliation remains open.",
-    "last_updated": "2026-11-29T19:52:21+05:30",
+    "last_run_note": "2026-11-29 evening continuation: three active-batch cervical cancer pages were updated with independently retrieved secondary PRO publications; their primary-extraction holds remain open for protocol/supplement and release QA. No repair items were closed; no pages uploaded.",
+    "last_updated": "2026-11-29T20:26:31+05:30",
     "last_reviewed_on": "2026-11-29",
     "release_gate_status": "INCOMPLETE: 30 unique pages are staged on atlas-batch/2026-11-27-am and reconcile across branch roster/page/index; 16 source-extraction holds and 7 partial reviews remain. The last remote static validator passed on 265902e3, not the current head. Local validator and browser-rendered QA are incomplete; no PR, merge or production deployment.",
     "missing_dated_context_count": 53,
@@ -8563,7 +8555,7 @@
   },
   "updated_on": "2026-11-29",
   "last_run_date": "2026-11-29",
-  "last_run_cycle": "morning",
+  "last_run_cycle": "evening continuation",
   "last_partial_review": {
     "date": "2026-11-29",
     "cycle": "evening",
