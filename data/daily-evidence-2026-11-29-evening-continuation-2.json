@@ -13,7 +13,9 @@
     "pr_number": null,
     "pr_opened": false,
     "merged": false,
-    "deployment_verified": false
+    "deployment_verified": false,
+    "content_commit_sha": "7e6a6011ab9da940e8a5eea07e1f3a5a2991bf5a",
+    "branch_head_at_report_creation": "7e6a6011ab9da940e8a5eea07e1f3a5a2991bf5a"
   },
   "preflight": {
     "core_sources_retrieved": true,
@@ -24,39 +26,82 @@
     "branch_missing_index_links": 24,
     "branch_unrostered_canonical_directories": 17,
     "archive_records": 18,
-    "full_unique_study_count": "not verifiable from incomplete DOI/registry identity coverage"
+    "full_unique_study_count": "not verifiable from incomplete DOI/registry identity coverage",
+    "roster_records": 497,
+    "unique_canonical_destinations": 490,
+    "canonical_trial_html_pages": 490,
+    "roster_pages_found": 490,
+    "roster_pages_missing": 0,
+    "index_href_count": 530,
+    "unique_index_destinations": 490,
+    "index_destinations_missing": 0,
+    "unrostered_or_duplicate_canonical_pages": 0,
+    "redirect_stubs_excluded": 1
   },
   "repair_queue_review": {
-    "open_items_array_count": 249,
+    "open_items_array_count": 250,
     "resolved_items_count": 82,
     "status_counts": {
-      "open": 203,
+      "open": 199,
       "held": 42,
-      "resolved_on_branch": 4
+      "resolved_on_branch": 9
     },
-    "reviewed_active_batch_pages": 3,
+    "reviewed_active_batch_pages": 4,
     "updated_pages": [
       "gog-240",
       "empower-cervical1",
-      "innovatv-301"
+      "innovatv-301",
+      "checkmate-816",
+      "keynote-a18",
+      "lacc",
+      "shape",
+      "nrg-gy018"
     ],
     "repair_items_updated": [
       "candidate-gog-240-primary-extraction-2026-11-21",
       "candidate-empower-cervical1-primary-extraction-2026-11-21",
       "candidate-innovatv-301-primary-extraction-2026-11-21"
     ],
-    "repair_items_closed": 0,
-    "global_clinical_audit_complete": false
+    "repair_items_closed": 5,
+    "global_clinical_audit_complete": false,
+    "reviewed_pages_total": 8,
+    "reviewed_existing_pages": 4,
+    "repair_items_open": 199,
+    "repair_items_held": 42,
+    "notes": "Closed four dated-context items only after inspecting canonical pages and primary publications and verifying the full ESMO 2026 CPG references; closed NRG-GY018 2026 OS data-cut reconciliation using the directly accessible official NRG release. Open optional ASCO abstract full-text access task and retain full safety/PRO holds."
   },
   "nccn_guideline_review": {
     "new_guidelines_reviewed": 0,
-    "official_nccn_full_guideline_access": "not verified — official portal/reference lists inaccessible in preceding 29 Nov evening run; no NCCN section/reference/category inferred in this continuation",
-    "previously_reviewed_alternative_sources": [
-      "ASCO Stage IV NSCLC Without Driver Alterations Living Guideline 2026.3.4 (latest dynamic version; full current reference mapping incomplete)",
-      "ASCO Metastatic Castration-Resistant Prostate Cancer Living Guideline 2026.1.4",
-      "ESMO Cervical Cancer Clinical Practice Guideline updated July 2026; DOI 10.1016/j.esmoop.2026.108364; PMID 42914498"
+    "nccn_access": "not verified — current official NCCN full NSCLC v4.2026 and Cervical v2.2026 reference lists were not publicly retrievable; no NCCN reference/category inferred.",
+    "alternative_sources_reviewed": [
+      {
+        "title": "Cervical cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+        "version": "Updated July 2026; published 24 September 2026",
+        "scope": "Full article/reference list directly reviewed; references 25 SHAPE, 26 LACC, 54 KEYNOTE-A18, 68 GOG-240, 72 EMPOWER-Cervical 1, 73 innovaTV 301; recommendation context/categories recorded where explicitly stated.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/"
+      },
+      {
+        "title": "Management of Stage III Non–Small-Cell Lung Cancer: ASCO Guideline Rapid Recommendation Update",
+        "version": "2024-02-15",
+        "scope": "Recommendation 3.2; evidence-based, benefits outweigh harms, high-quality evidence, strong recommendation.",
+        "url": "https://ascopubs.org/doi/10.1200/JCO.23.01261"
+      },
+      {
+        "title": "Neoadjuvant and Adjuvant Treatment for Early-Stage Resectable NSCLC: IASLC Consensus Recommendations",
+        "version": "2024",
+        "scope": "Recommendation 7; 94% panel agreement; expert consensus, not NCCN or formal CPG.",
+        "url": "https://doi.org/10.1016/j.jtho.2024.06.010"
+      },
+      {
+        "title": "ASCO Educational Book: Optimal Use of Targeted Therapy and Immunotherapy in Early-Stage, Resectable NSCLC",
+        "version": "2026",
+        "scope": "Educational review, not guideline.",
+        "url": "https://ascopubs.org/doi/10.1200/EDBK-26-518244"
+      }
     ],
-    "new_citation_mappings": 0
+    "citation_mappings_added": 2,
+    "existing_esmo_mappings_revalidated": 6,
+    "nccn_mapping_followups_open": true
   },
   "candidate_screening": {
     "screened": 0,
@@ -64,7 +109,7 @@
     "new_unique": 0,
     "held": 0,
     "uploaded": 0,
-    "note": "No new underlying-study candidates were screened in this continuation; work focused on completion of the already selected 30-study serialized batch.",
+    "note": "No new underlying-study candidates screened in this continuation; serialized 30-study batch remains active and must be completed before a new publication branch.",
     "candidate_disposition_ledger": []
   },
   "duplicate_check_table": [],
@@ -74,22 +119,21 @@
       "id": "gog-240",
       "trial": "GOG-240",
       "page": "trial-pages/gog-240/index.html",
-      "secondary_publication": "Penson et al., Lancet Oncology 2015; DOI 10.1016/S1470-2045(15)70004-5; PMID 25638326",
-      "verified_data": "390 evaluable; FACT-Cx TOI mean difference −1.2 points (98.75% CI −4.1 to 1.7; p=0.30); questionnaire completion 426/452 baseline to 193/307 at 9 months; no completion difference by treatment (p=0.78).",
+      "change": "Added Penson et al. secondary PRO report (DOI 10.1016/S1470-2045(15)70004-5; PMID 25638326): FACT-Cx TOI difference −1.2 (98.75% CI −4.1 to1.7; p=0.30), completion 426/452 baseline and193/307 at9mo; corrected safety grading: hypertension grade≥2, not grade3; grade≥3 fistula <1% vs6%, thromboembolism1% vs8%.",
       "status": "updated_on_branch; primary extraction hold remains open",
-      "source_urls": [
+      "sources": [
         "https://doi.org/10.1016/S1470-2045(15)70004-5",
-        "https://pubmed.ncbi.nlm.nih.gov/25638326/"
+        "https://pubmed.ncbi.nlm.nih.gov/25638326/",
+        "https://doi.org/10.1056/NEJMoa1309748"
       ]
     },
     {
       "id": "empower-cervical1",
       "trial": "EMPOWER-Cervical 1",
       "page": "trial-pages/empower-cervical1/index.html",
-      "secondary_publication": "Tewari et al., European Journal of Cancer 2022; DOI 10.1016/j.ejca.2022.03.016; PMID 35922251",
-      "verified_data": "608 patients; PRO completion ~90%; in squamous histology GHS/QoL difference 8.49 (95% CI 3.77–13.21; p=0.0003) and physical function difference 8.35 (95% CI 4.08–12.62; p<0.0001); both below 10-point mean difference threshold; clinically meaningful role-functioning/appetite-loss/pain findings reported.",
-      "status": "updated_on_branch; primary extraction hold remains open",
-      "source_urls": [
+      "change": "Added Tewari et al. secondary PRO report (DOI 10.1016/j.ejca.2022.03.016; PMID 35922251): 608 randomized, ~90% PRO completion; squamous GHS/QoL +8.49 (95%CI3.77–13.21;p=0.0003), physical function +8.35 (95%CI4.08–12.62;p<0.0001); both mean differences below 10 points.",
+      "status": "updated_on_branch; full domain-level supplement extraction remains open",
+      "sources": [
         "https://doi.org/10.1016/j.ejca.2022.03.016",
         "https://pubmed.ncbi.nlm.nih.gov/35922251/"
       ]
@@ -98,23 +142,97 @@
       "id": "innovatv-301",
       "trial": "innovaTV 301",
       "page": "trial-pages/innovatv-301/index.html",
-      "secondary_publication": "Jordan et al., International Journal of Gynecological Cancer 2026; DOI 10.1016/j.ijgc.2026.104947; PMID 42680635",
-      "verified_data": "PRO instruments EORTC QLQ-C30, cervical module and EQ-5D-5L; compliance >82% through cycle 13; mean HRQoL/function/symptom scores maintained with no between-arm mean difference; clinically meaningful improvement/deterioration patterns favoured tisotumab vedotin; accessible abstract lacks numeric domain estimates.",
-      "status": "updated_on_branch; primary extraction hold remains open",
-      "source_urls": [
+      "change": "Added 2026 secondary PRO analysis (DOI 10.1016/j.ijgc.2026.104947; PMID 42680635): EORTC QLQ-C30/cervical module/EQ-5D-5L, compliance >82% through cycle13, mean HRQoL maintained with no between-arm mean change; abstract lacks numeric domain estimates.",
+      "status": "updated_on_branch; full supplement and event-level safety remain open",
+      "sources": [
         "https://doi.org/10.1016/j.ijgc.2026.104947",
         "https://pubmed.ncbi.nlm.nih.gov/42680635/"
+      ]
+    },
+    {
+      "id": "checkmate-816",
+      "trial": "CheckMate 816",
+      "page": "trial-pages/checkmate-816/index.html",
+      "change": "Added dated current-practice context: ASCO Stage III NSCLC rapid update 2024 Recommendation3.2 and IASLC 2024 consensus Recommendation7; NCCN NSCLC v4.2026 full reference list inaccessible and not inferred.",
+      "status": "dated-context task resolved on branch; NCCN freshness remains open",
+      "sources": [
+        "https://ascopubs.org/doi/10.1200/JCO.23.01261",
+        "https://doi.org/10.1016/j.jtho.2024.06.010",
+        "https://ascopubs.org/doi/10.1200/EDBK-26-518244"
+      ]
+    },
+    {
+      "id": "keynote-a18",
+      "trial": "KEYNOTE-A18",
+      "page": "trial-pages/keynote-a18/index.html",
+      "change": "Verified full ESMO Cervical Cancer CPG updated July2026; exact reference54 and recommendation [I,A; ESMO-MCBS A(AT)]; added evidence review date.",
+      "status": "dated-context task resolved on branch; NCCN freshness remains open",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/",
+        "https://doi.org/10.1016/S0140-6736(24)01808-7"
+      ]
+    },
+    {
+      "id": "lacc",
+      "trial": "LACC",
+      "page": "trial-pages/lacc/index.html",
+      "change": "Verified ESMO Cervical CPG reference26 and open radical hysterectomy recommendation context; primary NEJM and final OS analysis reviewed; added evidence review date.",
+      "status": "dated-context task resolved on branch; NCCN freshness remains open",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/",
+        "https://doi.org/10.1056/NEJMoa1806395"
+      ]
+    },
+    {
+      "id": "shape",
+      "trial": "SHAPE",
+      "page": "trial-pages/shape/index.html",
+      "change": "Verified ESMO Cervical CPG reference25 and selected low-risk simple-hysterectomy recommendation [I,A]; primary NEJM publication reviewed; added evidence review date.",
+      "status": "dated-context task resolved on branch; NCCN freshness remains open",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/",
+        "https://doi.org/10.1056/NEJMoa2308900"
+      ]
+    },
+    {
+      "id": "nrg-gy018",
+      "trial": "NRG-GY018",
+      "page": "trial-pages/nrg-gy018/index.html",
+      "change": "Reconciled 2026 OS using directly accessible official NRG Oncology release (29May2026; data cut-off14Apr2026): 809 randomized, information fractions43%/82%, dMMR 48mo OS79% vs60%, HR0.56 (95%CI0.34–0.92); pMMR median OS44.4 vs35.1, non-significant numerical benefit. Added 48mo dMMR landmark NNT6 (19pp; ceil(100/19)=6) with structured additional-endpoint record and pictogram. ASCO abstract full text inaccessible and not used for numeric extraction.",
+      "status": "updated_on_branch; full safety/PRO extraction remains held",
+      "sources": [
+        "https://www.nrgoncology.org/Home/News/Post/addition-of-immunotherapy-continues-to-show-survival-benefit-in-prolonged-follow-up-in-nrg-oncology-trial-for-primary-advanced-stage-or-recurrent-endometrial-cancer/",
+        "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5502"
       ]
     }
   ],
   "nnt_nnh_visualization_qa": {
-    "nnt_claims_changed": 0,
-    "reviewed_pages": [
-      "gog-240",
-      "empower-cervical1",
-      "innovatv-301"
+    "nnt_claims_added": 1,
+    "nnt_updates": [
+      {
+        "trial_id": "nrg-gy018",
+        "endpoint": "48-month OS in dMMR cohort",
+        "time_horizon": "48 months",
+        "event_definition": "Alive at 48 months (Kaplan–Meier estimate)",
+        "absolute_benefit_percentage_points": 19,
+        "calculation": "ceil(100/19)=6",
+        "nnt": 6,
+        "source": "official NRG Oncology 29-May-2026 release; data cut-off 14-Apr-2026",
+        "structured_additional_endpoint": true,
+        "pictogram": true
+      },
+      {
+        "trial_id": "nrg-gy018",
+        "endpoint": "12-month PFS in dMMR cohort",
+        "time_horizon": "12 months",
+        "absolute_benefit_percentage_points": 36,
+        "nnt": 3,
+        "status": "unchanged; structured primary endpoint"
+      }
     ],
-    "results": "No NNT/NNH recalculated. Existing GOG-240 and EMPOWER-Cervical 1 NNTs remain appropriately not applicable from median OS/PFS or HR alone; innovaTV 301 remains without NNT from median survival/HR. Source-level PRO data added; browser-rendered visual QA not performed."
+    "gog_240": "No NNT/NNH: median OS/HR not convertible; on-treatment adverse-event incidences lack a common fixed time horizon. Hypertension corrected to grade≥2.",
+    "other_existing_effects": "CheckMate 816, KEYNOTE-A18, LACC and SHAPE visual structures and source values inspected; existing structured NNT/NNH unchanged.",
+    "browser_rendered_qa": "not performed; static/HTML visual structure and CI audit checked."
   },
   "release_gate": {
     "active_batch": "atlas-batch/2026-11-27-am",
@@ -123,16 +241,50 @@
     "held_full_extraction": 16,
     "partial_review": 7,
     "release_ready": 0,
-    "local_validator": "not run in this continuation; previous local clone attempt failed due GitHub DNS/network access",
-    "remote_checks": "not run; no PR opened",
+    "local_validator": "not run; no local checkout available",
+    "remote_strict_validator": {
+      "status": "success on prior commit df47b35b7882918613e402d6ee27b2ca9c33ea92",
+      "latest_batch_count": 30,
+      "error_count": 0,
+      "errors": []
+    },
+    "latest_content_commit_validation": "pending rerun on 7e6a6011ab9da940e8a5eea07e1f3a5a2991bf5a",
+    "pr_opened": false,
     "merge": "not attempted",
     "deployment": "not verified"
   },
   "next_actions": [
-    "Complete remaining primary-source/protocol/supplement extraction for 16 held and 7 partial active-batch pages; the three updated PRO sections do not release those pages.",
-    "Resolve 17 unrostered canonical directories and 24 unindexed roster records only after identity is proven.",
-    "Run local strict release validator and browser-rendered outcome QA when a working checkout/browser is available.",
-    "Open PR only after exactly 30 pages are release-ready; wait for every required check, then merge and verify main and Cloudflare deployment."
+    "Rerun strict release validator and outcome audit on current 7e6a content commit; confirm NRG-GY018 additional NNT endpoint passes structured endpoint matching.",
+    "Complete full grade 3–5 safety and numerical PRO/CSR extraction for NRG-GY018 and remaining active-batch holds; retain the optional ASCO abstract full-text task.",
+    "Finish source verification for the 16 held and 7 partial active-batch pages; release_ready remains 0/30.",
+    "Run local validator/browser-rendered QA when a working checkout/browser is available.",
+    "Open a PR only after all 30 pages are independently source-verified and release-ready; wait for all checks, then merge and verify main and Cloudflare deployment."
   ],
-  "source_reviewed_on": "2026-11-29"
+  "source_reviewed_on": "2026-11-29",
+  "outcome_visual_audit": {
+    "workflow_run_id": 46277505413,
+    "commit_sha": "df47b35b7882918613e402d6ee27b2ca9c33ea92",
+    "status": "success",
+    "metrics": {
+      "canonical_pages": 490,
+      "roster_records": 497,
+      "unique_canonical_destinations": 490,
+      "pages_found": 490,
+      "pages_missing": 0,
+      "index_href_count": 530,
+      "unique_index_destinations": 490,
+      "index_destinations_missing": 0,
+      "absolute_effect_markup": 181,
+      "outcome_visual_candidates": 309,
+      "manual_review": 0,
+      "renderer_missing": 0,
+      "dated_context_missing": 49,
+      "primary_source_missing": 0,
+      "generic_interpretation": 0,
+      "short_pages": 0,
+      "redirect_stubs": 1
+    },
+    "note": "Static/HTML audit, not browser-rendered QA. Four previously flagged dated-context pages were manually reviewed and their false-positive queue items closed."
+  },
+  "candidate_disposition_ledger": []
 }
