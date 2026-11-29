@@ -13594,14 +13594,15 @@
           "note": "Landmark NNT derived from 12-month Kaplan–Meier estimates; cohort-specific."
         },
         {
-          "endpoint": "48-month OS in the dMMR cohort (ASCO 2026 abstract; 23 December 2025 cut-off)",
+          "endpoint": "48-month OS in the dMMR cohort (NRG Oncology ASCO 2026 update; 14 April 2026 cut-off)",
           "time_horizon": "48 months",
-          "absolute_benefit_percentage_points": 20,
-          "nnt": 5,
+          "absolute_benefit_percentage_points": 19,
+          "nnt": 6,
           "event_definition": "Alive at 48 months (Kaplan–Meier survival estimate)",
-          "calculation": "ceil(100 / 20) = 5",
+          "calculation": "ceil(100 / 19) = 6",
           "source_doi": "10.1200/JCO.2026.44.16_suppl.5502",
-          "note": "Approximate landmark NNT from 80% versus 60% 48-month OS in the dMMR cohort; secondary/updated OS endpoint, not the primary PFS endpoint."
+          "note": "Approximate landmark NNT from 79% versus 60% 48-month OS; secondary/updated OS endpoint, not the primary PFS endpoint.",
+          "source_url": "https://www.nrgoncology.org/Home/News/Post/addition-of-immunotherapy-continues-to-show-survival-benefit-in-prolonged-follow-up-in-nrg-oncology-trial-for-primary-advanced-stage-or-recurrent-endometrial-cancer/"
         }
       ],
       "nnt": 3,
@@ -13665,14 +13666,14 @@
         "note": "Landmark NNT derived from 12-month Kaplan–Meier estimates; cohort-specific.",
         "additional_endpoints": [
           {
-            "endpoint": "48-month OS in the dMMR cohort (ASCO 2026 abstract; 23 December 2025 cut-off)",
+            "endpoint": "48-month OS in the dMMR cohort (NRG Oncology ASCO 2026 update; 14 April 2026 cut-off)",
             "horizon": "48 months",
             "event_definition": "Alive at 48 months (Kaplan–Meier survival estimate)",
-            "benefit_percentage_points": 20,
-            "nnt": 5,
-            "calculation": "ceil(100 / 20) = 5",
-            "source_doi": "10.1200/JCO.2026.44.16_suppl.5502",
-            "note": "Approximate landmark NNT from 80% versus 60% 48-month OS in the dMMR cohort; secondary/updated OS endpoint, not the primary PFS endpoint."
+            "benefit_percentage_points": 19,
+            "nnt": 6,
+            "calculation": "ceil(100 / 19) = 6",
+            "note": "Approximate landmark NNT from 79% versus 60% 48-month OS; secondary/updated OS endpoint, not the primary PFS endpoint.",
+            "source_url": "https://www.nrgoncology.org/Home/News/Post/addition-of-immunotherapy-continues-to-show-survival-benefit-in-prolonged-follow-up-in-nrg-oncology-trial-for-primary-advanced-stage-or-recurrent-endometrial-cancer/"
           }
         ]
       },
@@ -13709,7 +13710,7 @@
           "title": null,
           "abstract_number": "5502",
           "publication_type": "ASCO 2026 conference abstract",
-          "status": "integrated; full ASCO abstract retrieved and reconciled as distinct 2025-12-23 data cut",
+          "status": "full abstract text not accessible (publisher 403; ASCO meeting page no readable lines); numeric data not used; optional cross-check task remains open",
           "source_url": "https://doi.org/10.1200/JCO.2026.44.16_suppl.5502",
           "verified_on": "2026-11-29"
         },
@@ -13726,7 +13727,7 @@
       "sourceVerification": {
         "updated_os_2026_reconciled": true,
         "verified_on": "2026-11-29",
-        "verification_source": "ASCO 2026 abstract 5502 (data cut-off 2025-12-23) and NRG Oncology 29-May-2026 later-cut press release (data cut-off 2026-04-14); estimates kept separate. Full safety/PRO supplement remains open.",
+        "verification_source": "Official NRG Oncology 29-May-2026 release directly opened; lines 380–382 report 809 randomized, 14-Apr-2026 data cut-off, information fractions 43%/82%, dMMR 48-month OS 79% vs60%, HR0.56 (95%CI0.34–0.92), and pMMR median OS44.4 vs35.1 with non-significant numerical benefit. ASCO abstract DOI page returned 403 and meeting page had no readable text; not used for numerical extraction.",
         "release_ready": false
       }
     },

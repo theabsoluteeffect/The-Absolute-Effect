@@ -3031,7 +3031,7 @@
       ],
       "evidence": "2026-11-28 recheck against the NEJM primary report: 816 enrolled (225 dMMR, 591 pMMR); primary efficacy analysis 225 dMMR (112 vs113) and 588 pMMR (293 vs295); safety populations 215 dMMR (109 vs106) and 550 pMMR (276 vs274). Randomization stratified by MMR status, ECOG PS (0/1 vs2), and prior adjuvant chemotherapy. HRQoL was assessed only in pMMR; the primary main report lists instruments but no numerical domain results. The 2025 Nature Medicine secondary analysis (PMID 40044930; DOI 10.1038/s41591-025-03566-1) reports immature OS and exploratory BICR PFS. The 2026 ASCO abstract and NRG release are not numerically reconciled.",
       "next_action": "Complete supplementary safety/PRO extraction and retrieve the full ASCO abstract/presentation. Do not use conflicting 2026 OS estimates or calculate a 48-month NNT until reconciled; keep release_ready=false.",
-      "review_note": "ASCO 2026 abstract 5502 and later NRG release reconciled as distinct data cuts; updated OS integrated and structured 48-month dMMR OS landmark NNT=5 added. Remaining full grade 3–5 safety tables and numerical PRO/CSR extraction remain open."
+      "review_note": "Updated OS source-verified from the official NRG Oncology 29-May-2026 release (14-Apr-2026 cut-off): dMMR 48-month OS 79% vs60%, HR0.56 (95%CI0.34–0.92); pMMR median OS44.4 vs35.1, numerical/non-significant. Structured landmark NNT=6 added. Full grade 3–5 safety tables and numerical PRO/CSR extraction remain open."
     },
     {
       "id": "candidate-ovhipec-1-primary-extraction-2026-11-21",
@@ -5219,7 +5219,7 @@
         "Complete stratification factors and maintenance exposure",
         "Full grade 3–5 safety tables by MMR cohort and attribution"
       ],
-      "review_note": "ASCO 2026 abstract 5502 and later NRG release reconciled as distinct data cuts; updated OS integrated and structured 48-month dMMR OS landmark NNT=5 added. Remaining full grade 3–5 safety tables and numerical PRO/CSR extraction remain open."
+      "review_note": "Updated OS source-verified from the official NRG Oncology 29-May-2026 release (14-Apr-2026 cut-off): dMMR 48-month OS 79% vs60%, HR0.56 (95%CI0.34–0.92); pMMR median OS44.4 vs35.1, numerical/non-significant. Structured landmark NNT=6 added. Full grade 3–5 safety tables and numerical PRO/CSR extraction remain open."
     },
     {
       "issue_id": "candidate-checkmate-77t-page-completion-2026-11-26-evening",
@@ -6610,7 +6610,7 @@
       ],
       "last_reviewed_on": "2026-11-28",
       "resolved_on_branch_date": "2026-11-29",
-      "review_note": "ASCO 2026 abstract 5502 retrieved from official ASCO journal site (data cut-off 2025-12-23); NRG Oncology 29-May-2026 release uses later cut-off 2026-04-14. Distinct data cuts explain differing estimates; page reports them separately. No estimates pooled."
+      "review_note": "Reconciled using directly accessible official NRG Oncology release (29 May 2026; data cut-off 14 Apr 2026; lines 380–382). The ASCO abstract DOI returned 403 and its meeting page had no readable text; its numerical values are not used. The page uses the later NRG release only and calculates a 48-month dMMR landmark NNT of 6 from 79% vs60%."
     },
     {
       "id": "global-canonical-page-audit-and-roster-audit-metadata-2026-11-28",
@@ -6772,6 +6772,19 @@
       ],
       "action": "Retrieve current NCCN Prostate Cancer guideline and map exact citation/recommendation references when accessible; do not infer from ASCO.",
       "verification": "ASCO alternative guideline source and references reviewed; NCCN full guideline access unavailable."
+    },
+    {
+      "id": "nrg-gy018-asco-2026-abstract-fulltext-access",
+      "trial_id": "nrg-gy018",
+      "canonical_trial_id": "nrg-gy018",
+      "canonical_page_path": "trial-pages/nrg-gy018/index.html",
+      "severity": "low",
+      "status": "open",
+      "issue": "Optional cross-check: full text of ASCO 2026 abstract 5502 was not readable (publisher DOI page 403; ASCO meeting page contained no readable lines).",
+      "evidence": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5502; https://meetings.asco.org/abstracts-presentations/258036",
+      "action": "Retrieve the complete abstract/poster or conference presentation when accessible; do not use search snippets as a substitute for full numerical extraction. Current page numerical OS update is based on the directly accessible official NRG Oncology release.",
+      "verification": "Official NRG Oncology release directly opened and verified; ASCO abstract not used for numeric data.",
+      "created_on": "2026-11-29"
     }
   ],
   "resolved_items": [
@@ -8553,20 +8566,20 @@
   "last_run": "2026-11-29-evening-continuation-2",
   "generated_at": "2026-11-28T19:31:51+05:30",
   "summary": {
-    "open_items": 249,
+    "open_items": 250,
     "resolved_items": 82,
-    "note": "249 records remain in open_items: 198 status=open, 42 held, 9 resolved_on_branch; 82 historical resolved_items. Four dated-context flags and the NRG-GY018 OS-reconciliation task were resolved on branch; global clinical audit remains incomplete.",
+    "note": "250 records in open_items: 199 status=open, 42 held, 9 resolved_on_branch; 82 historical resolved_items.",
     "release_holds_in_active_batch": 16,
     "release_holds_in_last_merged_batch": 4,
     "dated_context_items_open": 53,
-    "last_run_note": "2026-11-29 evening continuation: eight canonical pages reviewed/updated; four dated-context flags and NRG-GY018 OS data-cut reconciliation closed on branch. Three PRO analyses integrated, GOG-240 safety grade corrected, NRG-GY018 48-month OS NNT added. No new trials uploaded; active 30-page batch remains held.",
+    "last_run_note": "NRG-GY018 2026 OS update now uses directly accessible official NRG Oncology release only; ASCO abstract full-text cross-check remains a low-severity open task. Primary safety/PRO extraction remains held.",
     "last_updated": "2026-11-29T20:26:31+05:30",
     "last_reviewed_on": "2026-11-29",
     "release_gate_status": "INCOMPLETE: 30 unique pages are staged on atlas-batch/2026-11-27-am and reconcile across branch roster/page/index; 16 source-extraction holds and 7 partial reviews remain. The last remote static validator passed on 265902e3, not the current head. Local validator and browser-rendered QA are incomplete; no PR, merge or production deployment.",
     "missing_dated_context_count": 53,
     "global_audit_complete": false,
     "status_counts": {
-      "open": 198,
+      "open": 199,
       "resolved_on_branch": 9,
       "held": 42
     }
