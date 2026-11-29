@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:31:51+05:30",
+  "updated_at": "2026-11-29",
   "selection_policy": "Systematic NCCN disease-site and subset mining; exact citation provenance required. One underlying study per record; never pad batches or infer citations.",
   "guidelines": [
     {
@@ -1637,19 +1637,37 @@
         "scope": "Full article and reference list accessible; exact references 25, 26, 54, 68, 72, 73 mapped to SHAPE, LACC, KEYNOTE-A18, GOG-240, EMPOWER-Cervical 1 and innovaTV 301."
       },
       "rule": "No NCCN reference number, section or recommendation category inferred from secondary sources; alternative ESMO mappings are labelled separately."
+    },
+    {
+      "date": "2026-11-29",
+      "cycle": "morning",
+      "source": "NCCN official Clinical Practice Guidelines portal",
+      "url": "https://www.nccn.org/guidelines",
+      "status": "non_retryable_access_error",
+      "scope": "Direct attempts to open the official NCCN guideline index and selected guideline-detail URLs returned non-retryable access errors. No current full guideline or complete reference list was retrieved for Head and Neck, NSCLC, Gastric/GEJ, Pancreatic, Breast, Multiple Myeloma, Pediatric ALL or Supportive Care. No version, section, reference number, recommendation category or recommendation context was inferred.",
+      "impact": "NCCN provenance is not verified for this run. No trial was held solely because NCCN provenance was unavailable; the separate holds concern primary-source extraction, platform identity or release QA.",
+      "alternative_sources_reviewed": [
+        "JAMA Oncology primary articles and PubMed records",
+        "Nature Medicine primary articles and PubMed records",
+        "JAMA Network Open primary article",
+        "NEJM primary publication metadata",
+        "ClinicalTrials.gov/Chinese Clinical Trial Registry records"
+      ]
     }
   ],
   "last_run": {
-    "date": "2026-11-28",
-    "cycle": "evening continuation",
-    "nccn_full_guideline_access": "not verified — source inaccessible",
-    "alternative_guideline_review": "ESMO Cervical Cancer CPG 2026 full article/reference list reviewed; six exact trial mappings added",
-    "guideline_metadata_records_added": 3,
-    "alternative_sources_added": 1,
-    "trial_mappings_added": 6
+    "date": "2026-11-29",
+    "cycle": "morning",
+    "nccn_full_guideline_access": "not verified — official portal returned non-retryable access errors",
+    "guidelines_reviewed": [],
+    "guideline_freshness_tasks_added": 4,
+    "pending_trial_mappings_added": 3,
+    "source_access_log_entries_added": 1,
+    "trial_to_guideline_mappings_added": 0,
+    "alternative_guideline_review": "No new complete guideline or complete NCCN Insights reference list was retrieved; primary JAMA/Nature/NEJM evidence and registry records were used for candidate screening."
   },
-  "last_updated": "2026-11-28",
-  "last_run_date": "2026-11-28",
+  "last_updated": "2026-11-29",
+  "last_run_date": "2026-11-29",
   "pending_trial_mappings": [
     {
       "trial_id": "trofuse-005",
@@ -3457,6 +3475,66 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020640/",
         "https://clinicaltrials.gov/study/NCT02912559"
       ]
+    },
+    {
+      "trial_id": "hb0025-nsclc",
+      "trial_name": "HB0025 plus chemotherapy",
+      "site": "Advanced driver-variant-negative NSCLC",
+      "guideline_title": "NCCN Non-Small Cell Lung Cancer",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_context": null,
+      "recommendation_category": null,
+      "provenance_status": "not verified — source inaccessible",
+      "status": "pending",
+      "reason": "New phase II primary publication and registry identity verified; current NCCN full guideline/reference list was inaccessible and no exact citation was visible.",
+      "next_action": "Retrieve the current full NCCN NSCLC guideline/complete Insights references and map only if HB0025 is explicitly cited; do not infer endorsement.",
+      "added_on": "2026-11-29",
+      "source_urls": [
+        "https://doi.org/10.1001/jamaoncol.2026.4455",
+        "https://clinicaltrials.gov/study/NCT06758557"
+      ]
+    },
+    {
+      "trial_id": "bicistronic-cd19-cd22-car-t-pediatric-b-all",
+      "trial_name": "Bicistronic CD19/CD22 CAR-T in pediatric relapsed/refractory B-ALL",
+      "site": "Pediatric relapsed/refractory B-cell ALL",
+      "guideline_title": "NCCN Pediatric Acute Lymphoblastic Leukemia",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_context": null,
+      "recommendation_category": null,
+      "provenance_status": "not verified — source inaccessible",
+      "status": "pending",
+      "reason": "New phase II primary publication and Chinese registry identity verified; no current NCCN reference list was accessible.",
+      "next_action": "Retrieve the current full NCCN Pediatric ALL guideline/complete Insights references; map exact citations only if explicitly present.",
+      "added_on": "2026-11-29",
+      "source_urls": [
+        "https://doi.org/10.1001/jamaoncol.2026.3460",
+        "https://www.chictr.org.cn/showproj.html?proj=52403"
+      ]
+    },
+    {
+      "trial_id": "aspen-06",
+      "trial_name": "ASPEN-06 phase II",
+      "site": "Previously treated HER2-positive gastric/GEJ adenocarcinoma",
+      "guideline_title": "NCCN Gastric and Esophageal Cancers",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_context": null,
+      "recommendation_category": null,
+      "provenance_status": "not verified — source inaccessible",
+      "status": "pending",
+      "reason": "Mixed phase II co-primary results reviewed; no current NCCN citation was visible and the trial is retained as mixed/contrary evidence pending final classification.",
+      "next_action": "Retrieve the current full NCCN Gastric/Esophageal guideline/complete Insights references; do not infer recommendation support from a response-rate signal.",
+      "added_on": "2026-11-29",
+      "source_urls": [
+        "https://doi.org/10.1038/s41591-026-04700-3",
+        "https://clinicaltrials.gov/study/NCT05002127"
+      ]
     }
   ],
   "alternative_guideline_sources": [
@@ -4245,8 +4323,8 @@
       "registry_id": "NCT04697628"
     }
   ],
-  "updated_on": "2026-11-28",
-  "next_rotation": "Continue multidisciplinary rotation across haemato-oncology/RRMM, gastric/GEJ pathways, head-and-neck surgical de-escalation, GU bladder perioperative treatment, and supportive/palliative care; keep exact current NCCN reference mapping open until accessible.",
+  "updated_on": "2026-11-29",
+  "next_rotation": "Continue multidisciplinary rotation across gastric/GEJ and pancreatic pathways, breast neoadjuvant platform arms, supportive-care nutrition/exercise, haemato-oncology/RRMM and head-and-neck/NSCLC; keep all exact NCCN mapping/freshness tasks open until complete official sources are retrieved.",
   "guideline_freshness_tasks": [
     {
       "id": "nccn-head-neck-current-version",
@@ -4482,6 +4560,38 @@
       "next_action": "Retrieve complete current NCCN guideline/reference list; map exact citations only when directly visible.",
       "created_on": "2026-11-28",
       "last_reviewed_on": "2026-11-28"
+    },
+    {
+      "id": "nccn-gastric-gej-current-version",
+      "site": "Gastric and Esophageal Cancers",
+      "status": "open",
+      "last_checked": "2026-11-29",
+      "reason": "Current full NCCN guideline/reference list was not retrievable while screening HER2-positive gastric/GEJ studies; no exact current version, section or reference was verified.",
+      "next_action": "Retrieve the current official NCCN Gastric/Esophageal guideline or a complete current NCCN-authored Insights reference list; map exact citations only when directly visible."
+    },
+    {
+      "id": "nccn-pancreatic-current-version",
+      "site": "Pancreatic Adenocarcinoma",
+      "status": "open",
+      "last_checked": "2026-11-29",
+      "reason": "Current full NCCN guideline/reference list was not retrievable during review of adjuvant KRAS-vaccine evidence; no exact current version or reference was verified.",
+      "next_action": "Retrieve the current official NCCN Pancreatic Adenocarcinoma guideline or complete Insights reference list; do not infer a recommendation from a phase II trial."
+    },
+    {
+      "id": "nccn-breast-current-version",
+      "site": "Breast Cancer",
+      "status": "open",
+      "last_checked": "2026-11-29",
+      "reason": "Current full NCCN Breast Cancer guideline/reference list was not retrievable while screening neoadjuvant platform-trial arms; no exact version, section or reference was verified.",
+      "next_action": "Retrieve the current official NCCN Breast Cancer guideline or complete current Insights reference list; reconcile platform-arm citations only when explicitly listed."
+    },
+    {
+      "id": "nccn-supportive-care-current-version",
+      "site": "Supportive Care",
+      "status": "open",
+      "last_checked": "2026-11-29",
+      "reason": "Current NCCN supportive-care guideline/reference lists were not retrievable for nutritional support and exercise prehabilitation evidence; no exact version or recommendation citation was verified.",
+      "next_action": "Rotate across NCCN supportive-care subguidelines (nutrition, fatigue/exercise, symptom management) and retrieve complete current references; do not infer endorsement from primary trial results."
     }
   ],
   "complete_insights_articles_reviewed": [

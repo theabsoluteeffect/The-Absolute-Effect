@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:31:51+05:30",
+  "updated_at": "2026-11-29",
   "items": [
     {
       "trial_id": "imbrave050",
@@ -705,11 +705,89 @@
       ],
       "reviewed_on": "2026-11-28",
       "status_note": "No canonical trial page created; no duplicate page."
+    },
+    {
+      "trial_id": "preset-rct",
+      "trial": "PRESET-RCT",
+      "status": "deferred_contrary_evidence",
+      "date_added": "2026-11-29",
+      "primary_doi": "10.1001/jamanetworkopen.2026.40136",
+      "pmid": "42949746",
+      "registry_id": "NCT03490565",
+      "reason": "Single-blind randomized phase III? superiority RCT in gastroesophageal adenocarcinoma did not improve the primary outcome of failure to undergo curative-intent surgery: 10/101 (9.9%) with exercise vs8/101 (7.9%) usual care; OR1.28 (95% CI0.48–3.38), p=.62. Three-year OS was 51.0% vs65.0% (HR1.58, 95% CI1.02–2.45), a concerning secondary signal. The study does not support exercise prehabilitation as a way to improve surgical completion.",
+      "action": "Retain as negative/contrary supportive-care evidence; do not promote as a positive practice-changing page. Revisit only if mature follow-up or replication materially changes interpretation.",
+      "nnt_not_applicable_reason": "The primary endpoint showed no benefit; the secondary 3-year OS difference is a Kaplan–Meier signal and should not be converted into a causal NNH without a prespecified harm interpretation.",
+      "primary_sources": [
+        {
+          "type": "primary_publication",
+          "doi": "10.1001/jamanetworkopen.2026.40136",
+          "pmid": "42949746",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.40136"
+        },
+        {
+          "type": "registry",
+          "id": "NCT03490565",
+          "url": "https://clinicaltrials.gov/study/NCT03490565"
+        }
+      ],
+      "status_note": "New underlying study; publication 2026-10-28; deferred from positive-page selection."
+    },
+    {
+      "trial_id": "amplify-7p",
+      "trial": "AMPLIFY-7P",
+      "status": "deferred_contrary_evidence",
+      "date_added": "2026-11-29",
+      "primary_doi": "10.1038/s41591-026-04734-7",
+      "pmid": "42919966",
+      "registry_id": "NCT05726864",
+      "reason": "Randomized phase II study in resected stage I–III KRAS-mutated PDAC did not meet its primary DFS endpoint: median DFS 23.8 vs21.2 months, HR0.85, p=.5329. The 6-month DFS difference (75.7% vs61.7%; HR0.55, p=.0557) and ctDNA-negative/no-prior-radiation subgroup signals are not confirmatory and were not adjusted for multiplicity. Grade ≥3 AEs were 10.4% vs14.6%; OS is immature.",
+      "action": "Retain as mixed/negative adjuvant vaccine evidence; do not promote as a positive practice-changing page. Revisit if a confirmatory phase III study or mature follow-up changes interpretation.",
+      "nnt_not_applicable_reason": "Primary DFS is a time-to-event endpoint reported with medians/HR; the 6-month landmark was exploratory and not statistically significant, so no primary-endpoint NNT is assigned.",
+      "primary_sources": [
+        {
+          "type": "primary_publication",
+          "doi": "10.1038/s41591-026-04734-7",
+          "pmid": "42919966",
+          "url": "https://doi.org/10.1038/s41591-026-04734-7"
+        },
+        {
+          "type": "registry",
+          "id": "NCT05726864",
+          "url": "https://clinicaltrials.gov/study/NCT05726864"
+        }
+      ],
+      "status_note": "New underlying study; publication 2026-10-23; outside the rolling 30-day Trial-of-the-Day window."
+    },
+    {
+      "trial_id": "aspen-06",
+      "trial": "ASPEN-06",
+      "status": "deferred_contrary_evidence",
+      "date_added": "2026-11-29",
+      "primary_doi": "10.1038/s41591-026-04700-3",
+      "pmid": "42786305",
+      "registry_id": "NCT05002127",
+      "reason": "Mixed phase II results: one of two primary objectives (the prespecified ORR difference versus internal TRP control) was met, but the historical 30% benchmark objective was not met at the prespecified one-sided alpha. Updated OS showed no benefit signal (ITT HR1.07, 95% CI0.69–1.66), and the phase III portion did not proceed. This is not a confirmed practice-changing positive result; biomarker subgroup findings remain exploratory.",
+      "action": "Retain in the mixed/contrary queue pending complete extraction of safety, discontinuation, DOR, PFS, OS and supplementary tables; decide later whether a balanced mixed-evidence page is warranted.",
+      "nnt_not_applicable_reason": "ORR was measured over variable follow-up and the trial's co-primary success criteria were mixed; no fixed-horizon NNT is assigned.",
+      "primary_sources": [
+        {
+          "type": "primary_publication",
+          "doi": "10.1038/s41591-026-04700-3",
+          "pmid": "42786305",
+          "url": "https://doi.org/10.1038/s41591-026-04700-3"
+        },
+        {
+          "type": "registry",
+          "id": "NCT05002127",
+          "url": "https://clinicaltrials.gov/study/NCT05002127"
+        }
+      ],
+      "status_note": "New underlying study; mixed primary result; review queue remains open."
     }
   ],
-  "last_run": "2026-11-28 evening",
-  "last_updated": "2026-11-28",
-  "last_run_date": "2026-11-28",
+  "last_run": "2026-11-29 morning",
+  "last_updated": "2026-11-29",
+  "last_run_date": "2026-11-29",
   "note": "Preserve contrary/negative evidence separately; do not use as padding for new positive-trial page targets. Duplicate NRG-BR002 queue records reconciled to one underlying study on 17 November 2026. 2026-11-21: added BELINDA and daNIS-2 as deferred negative evidence and ASPEN-06 as mixed/contrary evidence. FIND was not classified as negative. 2026-11-21 recovery: retained BELINDA and daNIS-2 as deferred negative and ASPEN-06 as mixed/contrary evidence. COMPANION-002 was not classified as a negative study because the primary ORR and PFS endpoints favored tovecimig plus paclitaxel despite neutral OS and greater grade ≥3 toxicity; it remains held pending full page extraction. 2026-11-23: OpACIN added as contrary/toxicity evidence (NCCN Melanoma Insights v2.2024 ref 33); PRADO is attached to OpACIN-neo, not a separate study.",
-  "last_run_note": "FOWARC 10-year follow-up (PMID 39671537; DOI 10.1200/JCO-24-01676) attached to the existing deferred record; same underlying study, no new page."
+  "last_run_note": "Three new studies added to deferred/mixed evidence: PRESET-RCT, AMPLIFY-7P and ASPEN-06. No canonical page created; all three retain primary DOI/PMID/registry provenance."
 }
