@@ -179,6 +179,14 @@
       {
         "trial": "CheckMate 77T",
         "facts": "Phase III double-blind; resectable stage IIA–IIIB NSCLC; four cycles neoadjuvant nivolumab+chemotherapy vs placebo+chemotherapy, followed by surgery and one year adjuvant nivolumab/placebo. At median follow-up 25.4 months, 18-month EFS 70.2% vs 50.0%, HR 0.58 (97.36% CI 0.42–0.81), P<.001; pCR 25.3% vs 4.7%; grade 3–4 TRAEs 32.5% vs 25.2%."
+      },
+      {
+        "trial": "GOG-240",
+        "facts": "Factorial phase III; 452 randomized with persistent/recurrent/metastatic cervical carcinoma and ECOG 0–1; pooled bevacizumab-containing regimens (n=227) vs chemotherapy alone (n=225). Initial NEJM analysis: median OS 17.0 vs 13.3 months (HR 0.71, 98% CI 0.54–0.95; P=.004); final analysis: 16.8 vs 13.3 months (HR 0.77, 95% CI 0.62–0.95; P=.007). Grade ≥3 GI/GU fistula 6% vs 0%; grade ≥3 thromboembolism 8% vs 1%; grade ≥2 hypertension 25% vs 2%. QoL secondary analysis showed no significant FACT-Cx TOI difference (mean −1.2 points; 98.75% CI −4.1 to 1.7; P=.30). No NNT from median OS."
+      },
+      {
+        "trial": "SWOG S1801",
+        "facts": "Phase II randomized; 313 clinically detectable resectable stage IIIB–IVC melanoma (154 neoadjuvant-adjuvant, 159 adjuvant-only). Three neoadjuvant pembrolizumab doses then surgery and 15 adjuvant doses vs surgery then 18 adjuvant doses. At median follow-up 14.7 months, 2-year EFS 72% vs 49% (P=.004); grade ≥3 TRAEs 12% vs 14%. 23 pp fixed-landmark EFS difference gives landmark NNT 5 at 24 months; not an OS effect."
       }
     ]
   },
@@ -195,7 +203,8 @@
     "Verify DOI resolves to exact primary title for all 30; verify each registry record and protocol amendments.",
     "Resolve all source inconsistencies and correct the GIMEMA median-age statement if baseline table does not support it.",
     "Complete static and browser-rendered QA for all 30 staged pages; run local strict release validator and PR CI on the exact head.",
-    "Only then open/complete the 30-case PR gate; no partial merge."
+    "Only then open/complete the 30-case PR gate; no partial merge.",
+    "Verify GIMEMA ALL2820 arm-specific median ages against the primary baseline table; the accessible NEJM abstract provides only overall median age 55 years."
   ],
   "sources_checked": [
     "https://pubmed.ncbi.nlm.nih.gov/42296979/",
@@ -212,6 +221,12 @@
     "https://pubmed.ncbi.nlm.nih.gov/35139273/",
     "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
     "https://pubmed.ncbi.nlm.nih.gov/36972022/",
-    "https://www.nejm.org/doi/full/10.1056/NEJMoa2311926"
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2311926",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2211437",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa1915103",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa1711948",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2416112",
+    "https://www.nejm.org/doi/10.1056/NEJMoa2402604"
   ]
 }
