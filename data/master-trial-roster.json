@@ -3777,7 +3777,7 @@
       "discipline": "Medical",
       "setting": "Neoadjuvant",
       "question": "In resectable stage IB–IIIA NSCLC, does neoadjuvant nivolumab plus platinum-doublet chemotherapy improve pathological response and survival compared with neoadjuvant chemotherapy alone? [CheckMate 816]",
-      "freshness_review_status": "ASCO Stage III NSCLC guideline rapid update 2024 Recommendation 3.2 and IASLC 2024 consensus Recommendation 7 reviewed 2026-11-29; ASCO Educational Book 2026 is corroborative review, not a guideline. NCCN NSCLC v4.2026 full reference list remains inaccessible; separate NCCN freshness task remains open.",
+      "freshness_review_status": "AATS 2026 revised early-stage NSCLC consensus reviewed 2026-11-30 (published 2026-09-25; DOI 10.1016/j.jtcvs.2026.08.024; PMID 42790620; Class IIa, Level B-R in accessible summary); ASCO 2024 Recommendation 3.2 and IASLC 2024 Recommendation 7 retained. NCCN NSCLC v4.2026 full reference list remains inaccessible; separate mapping task open.",
       "outcome_visual_review_status": "Source-reported rates and endpoint-specific absolute-effect markup corrected 2026-11-15; browser-rendered QA pending.",
       "setting_detail": "Resectable stage IB–IIIA NSCLC · neoadjuvant chemoimmunotherapy",
       "primary": "10.1056/NEJMoa2202170",
@@ -3815,8 +3815,12 @@
           "10.1056/NEJMoa2502931"
         ]
       },
-      "quality_check_date": "2026-11-15",
-      "current_practice_review_date": "2026-11-29"
+      "quality_check_date": "2026-11-30",
+      "current_practice_review_date": "2026-11-30",
+      "source_urls": [
+        "https://www.guidelinecentral.com/guideline/3110985/",
+        "https://pubmed.ncbi.nlm.nih.gov/42790620/"
+      ]
     },
     {
       "id": "checkmate-8hw",
@@ -14540,14 +14544,14 @@
       "batch_branch": "atlas-batch/2026-11-27-am"
     }
   ],
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30T08:32:16+05:30",
   "batch_date": "2026-11-17",
   "permanent_trial_pages_count_definition": "Unique roster page paths after stripping anchor fragments; shared-anchor studies count as separate underlying trials but share one canonical page. Redirect-only ROSEL wrapper is excluded.",
   "active_batch": {
     "branch": "atlas-batch/2026-11-27-am",
     "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
-    "last_activity": "2026-11-29T20:26:31+05:30",
-    "cycle_status": "INCOMPLETE — 0/30 uploaded; 7 source-verified, 16 held, 7 partial, 0 release-ready. Strict validator and outcome audit passed on commit df47b35; latest NRG update commit 7e6a601 awaits rerun. No PR, merge or production deployment.",
+    "last_activity": "2026-11-30T08:32:16+05:30",
+    "cycle_status": "INCOMPLETE — 0/30 uploaded; 7 source-verified, 7 partial and 16 held. Four existing production pages re-read; one dated-context repair staged. Remote static validator and outcome audit passed on prior commits; local validator, browser-rendered QA, PR, merge and production deployment remain unverified.",
     "expected_new_unique_trials": 30,
     "carry_forward_new_unique_candidates": 25,
     "additional_new_unique_candidates": 15,
@@ -14563,18 +14567,18 @@
     "pr_status": "not opened — local validator and full primary-source verification incomplete",
     "merge_status": "not merged",
     "deployment_status": "not verified",
-    "status": "INCOMPLETE — 0/30 uploaded; 30-page structural release validator passed on 265902 with 0 errors, but 16 source-review holds, 53 dated-context gaps, local validator and browser-rendered QA remain open.",
-    "next_action": "Inspect the latest Outcome visualization audit/strict release report, resolve remaining failures across all 30 staged pages, obtain a local working clone and run the local release validator, complete browser-rendered QA, then open a PR only when all 30 unique pages are fully verified and all checks pass. Do not open a new batch branch while this batch remains active.",
+    "status": "INCOMPLETE — 0/30 uploaded; active 30-page batch remains unresolved.",
+    "next_action": "Complete full primary/protocol/supplement/PRO extraction for the 16 held and 7 partial pages; complete browser-rendered QA for all 30; run the local strict release validator; rerun remote checks after the CheckMate 816 context update; open a PR only after exactly 30 unique pages pass every gate.",
     "batch_target_unique_trials": 30,
     "selected_from_carry_forward": 5,
-    "source_verified_staged_page_count": 5,
-    "browser_render_pending_page_count": 10,
+    "source_verified_staged_page_count": 7,
+    "browser_render_pending_page_count": 30,
     "new_candidates_screened_this_run": 13,
     "new_unique_candidates_this_run": 5,
     "duplicate_exclusions_this_run": 5,
     "verified_candidates_this_run": 0,
     "uploaded_to_main_this_run": 0,
-    "remaining_to_target": 16,
+    "remaining_to_target": 30,
     "selected_trial_ids": [
       "aeneas2",
       "alina",
@@ -14775,7 +14779,7 @@
     "carry_forward_promotions_this_run": 1,
     "new_page_drafts_this_run": 4,
     "source_verified_page_drafts_this_run": 4,
-    "browser_qa_pending_page_count": 14,
+    "browser_qa_pending_page_count": 30,
     "full_clinical_audit_completed": false,
     "rejected_candidate_ids": [
       "lucerna",
@@ -14796,24 +14800,24 @@
       "nhs-galleri",
       "optim"
     ],
-    "last_run_timestamp": "2026-11-28T08:04:24+05:30",
-    "last_run_cycle": "morning",
-    "last_run_status": "INCOMPLETE — 0/30 uploaded; strict GitHub release validator and static visual audit passed on dc5d81, but latest cleanup commit pending validation, local validator unavailable, 16 source reviews held and 53 dated-context tasks remain open.",
-    "last_progress_note": "14/30 selected unique page drafts staged; 7 source-verified; 0 release-ready pending browser render; 16 selected pages remain to build. No PR/merge.",
-    "run_report_path": "data/daily-reports/2026-11-27-morning.json",
-    "daily_evidence_path": "data/daily-evidence-2026-11-28-morning.json",
+    "last_run_timestamp": "2026-11-30T08:32:16+05:30",
+    "last_run_cycle": "morning-continuation-2",
+    "last_run_status": "INCOMPLETE — 30 staged candidates rechecked; zero duplicates; 0/30 uploaded.",
+    "last_progress_note": "30 staged identities rechecked against main and 44 prior daily-evidence files; 7 source-verified, 7 partial, 16 held. One existing page context update staged; no PR/merge.",
+    "run_report_path": "data/daily-reports/2026-11-30-morning-continuation-2.json",
+    "daily_evidence_path": "data/daily-evidence-2026-11-30-morning-continuation-2.json",
     "metadata_commit_sha": "d4700ee9c8a9cc954062d72d6d3d032f947de06a",
     "main_branch_head": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
     "branch_head_after_metadata_commit": "a3d51a7e114c1b8a7d0368a8c94ee932295ae0e2",
     "branch_head_before_audit_patch": "d4700ee9c8a9cc954062d72d6d3d032f947de06a",
     "last_verified_branch_head": "d21a5c0262bc7a904ee0f93a911b946e8f2ae96e",
-    "last_run_report_path": "data/daily-reports/2026-11-28-morning.json",
+    "last_run_report_path": "data/daily-reports/2026-11-30-morning-continuation-2.json",
     "existing_queue_candidates_rechecked_this_run": 2,
     "primary_abstract_verified_candidates_this_run": 2,
-    "latest_workflow_run_id": 46099549382,
-    "latest_workflow_status": "queued",
-    "local_release_validator_status": "not run — Git clone failed because github.com DNS resolution unavailable",
-    "browser_rendered_qa_status": "not run — static audit is not a browser render",
+    "latest_workflow_run_id": 46342976425,
+    "latest_workflow_status": "success — static outcome visualization audit on prior head",
+    "local_release_validator_status": "not run — no local checkout",
+    "browser_rendered_qa_status": "not run — static audit is not browser-rendered QA",
     "last_branch_commit_before_metadata": "4f2d720bed71ed4b04728441781b00a130d4217c",
     "duplicate_ids_this_run": [
       "optitrop-lung06",
@@ -14925,14 +14929,14 @@
     "last_ci_validated_at": "2026-11-28T02:53:20Z",
     "latest_branch_head_before_ci_metadata": "265902e3c5dc6cd1417f3b0a9cec76e525e4d407",
     "latest_head_validation_status": "page/validator commit 265902 passed; subsequent commits changed only batch status metadata, queue and report files; no trial-page content changes after the passing run",
-    "strict_release_validator_status": "passed — 30 records, 0 errors",
-    "outcome_visualization_audit_status": "passed static structural audit — 490/490 pages found, 0 missing source sections/renderers, 53 dated-context gaps",
+    "strict_release_validator_status": "passed remotely on 2a01cfae1c85e3fa267ab8905bda2955cb7b4faf; rerun required after this page update",
+    "outcome_visualization_audit_status": "passed statically on 63cf338c1ed1698e007216b8098688d99ec66823; rerun required after this page update",
     "structurally_release_validated_pages": 30,
     "clinical_source_verified_pages": 3,
     "source_verified_pages": 7,
     "held_for_full_source_verification_pages": 16,
     "missing_dated_context_pages": 53,
-    "last_reviewed_on": "2026-11-29",
+    "last_reviewed_on": "2026-11-30",
     "last_review_cycle": "2026-11-29 evening continuation",
     "last_review_note": "Eight canonical pages reviewed/updated: GOG-240 safety grade corrected and PRO report integrated; EMPOWER-Cervical 1 and innovaTV 301 PRO reports integrated; CheckMate 816 and three cervical pages received verified dated current-practice context; NRG-GY018 2026 OS update integrated from the official NRG release with structured 48-month dMMR landmark NNT=6. Four dated-context items and one OS-reconciliation item closed on branch. Active 30-page batch remains 0/30 uploaded; 16 full-extraction holds, 7 partial reviews and 0 release-ready pages remain.",
     "next_batch_candidates": [
@@ -14951,7 +14955,8 @@
         "status": "eligible_for_next_batch",
         "nccn_provenance": "not verified — source inaccessible"
       }
-    ]
+    ],
+    "partial_review_pages": 7
   },
   "last_run_date": "2026-11-29",
   "last_run_cycle": "evening",
