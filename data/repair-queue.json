@@ -8616,7 +8616,24 @@
       "merged": false,
       "deployment_verified": false,
       "report_path": "data/daily-reports/2026-11-30-morning-continuation-2.json",
-      "daily_evidence_path": "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+      "daily_evidence_path": "data/daily-evidence-2026-11-30-morning-continuation-2.json",
+      "remote_workflow_run_id": 46346565862,
+      "remote_workflow_status": "success",
+      "remote_workflow_commit": "da71538a1917d8837a025e4d8e7a120f18370fc6",
+      "strict_release_validator_status": "passed",
+      "strict_release_validator_errors": 0,
+      "outcome_visualization_audit_status": "passed",
+      "outcome_visualization_audit_counts": {
+        "roster_pages_found": 490,
+        "roster_pages_missing": 0,
+        "renderer_missing": 0,
+        "manual_review_flags": 0,
+        "missing_dated_context": 49,
+        "missing_primary_source": 0,
+        "short_pages": 0,
+        "redirect_stub_count": 1
+      },
+      "branch_head_after_report_and_evidence": "12014d172ce804d77078181465af38d2048cda35"
     }
   ],
   "previous_partial_runs": [
@@ -8751,7 +8768,7 @@
     "last_run_note": "2026-11-30 morning continuation: re-read four production pages and primary records; visually inspected actual CSS bar/metric markup and seven endpoint-specific NNT/NNH values. Updated CheckMate 816 dated context with the 2026 AATS revised consensus; added separate NCCN mapping follow-up. Opened missing dated-context tasks for ATOMIC and E4512. Reconciled 49 page-level audit flags versus the stale 53 queue summary. Reconciled all 30 staged candidates against main and 44 prior daily-evidence files: zero duplicate matches; 7 source-verified, 7 partial, 16 held; zero new candidates selected and zero uploads. No clinical queue items closed.",
     "last_updated": "2026-11-30T08:32:16+05:30",
     "last_reviewed_on": "2026-11-30",
-    "release_gate_status": "INCOMPLETE: active 30-page batch remains on atlas-batch/2026-11-27-am; 7 source-verified, 7 partial and 16 held; remote static validator/audit previously passed but must be rerun after this page update; local validator, browser-rendered QA, PR, merge and production deployment are not verified.",
+    "release_gate_status": "INCOMPLETE: active 30-page batch remains on atlas-batch/2026-11-27-am; remote strict release validator and outcome visualization audit passed on commit da71538a1917d8837a025e4d8e7a120f18370fc6 (run 46346565862; 490/490 page destinations; 0 missing primary sources/renderers; 49 dated-context flags). Seven candidates are source-verified, seven partial and 16 held. Local validator, browser-rendered QA, PR checks, merge and production deployment remain unverified.",
     "missing_dated_context_count": 49,
     "global_audit_complete": false,
     "status_counts": {
