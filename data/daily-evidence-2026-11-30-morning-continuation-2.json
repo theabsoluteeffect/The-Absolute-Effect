@@ -689,5 +689,23 @@
     "Open a PR only when exactly 30 unique pages are fully verified and all checks pass.",
     "Verify main merge and Cloudflare production deployment only after successful PR checks."
   ],
-  "commit_sha": "12014d172ce804d77078181465af38d2048cda35"
+  "commit_sha": "12014d172ce804d77078181465af38d2048cda35",
+  "immediate_resumption_progress": {
+    "date": "2026-11-30",
+    "branch": "atlas-batch/2026-11-27-am",
+    "report_path": "data/daily-reports/2026-11-30-immediate-resumption.json",
+    "report_commit": "90145456433a68038e834b545723ca226645acb7",
+    "status": "INCOMPLETE — source-level primary outcome data assembled for all 30 candidates; complete supplement-level extraction and release QA remain open",
+    "candidates_with_primary_outcome_data_rechecked": 30,
+    "staged_pages_found": 30,
+    "uploaded_to_main": 0,
+    "duplicates_found_in_resumption": 0,
+    "release_ready": 0,
+    "next_actions": [
+      "Reconcile the 30 page drafts against the new source-level extraction and correct omissions/errors",
+      "Extract all full primary article tables and supplements for toxicity, discontinuation, QoL/PRO and follow-up",
+      "Complete browser-rendered QA and local strict release validator",
+      "Open PR only after the exact 30-case batch is release-ready; merge only after all checks pass"
+    ]
+  }
 }
