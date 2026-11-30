@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T20:26:31+05:30",
+  "updated_at": "2026-11-30T08:32:16+05:30",
   "selection_policy": "Systematic NCCN disease-site and subset mining; exact citation provenance required. One underlying study per record; never pad batches or infer citations.",
   "guidelines": [
     {
@@ -1779,11 +1779,39 @@
         }
       ],
       "rule": "No NCCN reference number, section or recommendation category inferred from inaccessible sources; ESMO/ASCO/IASLC mappings remain explicitly alternative provenance."
+    },
+    {
+      "date": "2026-11-30",
+      "cycle": "morning-continuation-2",
+      "source": "NCCN official Clinical Practice Guidelines portal",
+      "url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not publicly retrievable in this run; targeted official-site search returned no result",
+      "scope": "NCCN NSCLC v4.2026 and Cervical Cancer v2.2026 complete references were not retrieved; no NCCN section, reference number or recommendation category assigned.",
+      "impact": "NCCN provenance remains unverified for CheckMate 816 and the four manually re-read pages. Alternative sources are labelled explicitly.",
+      "alternative_guideline_review": [
+        {
+          "title": "AATS 2026 revised early-stage NSCLC consensus",
+          "version": "2026-09-25",
+          "doi": "10.1016/j.jtcvs.2026.08.024",
+          "pmid": "42790620",
+          "source_url": "https://www.guidelinecentral.com/guideline/3110985/",
+          "scope": "Neoadjuvant/perioperative chemoimmunotherapy for eligible stage II–III NSCLC; Class IIa, Level B-R in accessible summary."
+        },
+        {
+          "title": "Cervical cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+          "version": "Updated July 2026; published 2026-09-24",
+          "doi": "10.1016/j.esmoop.2026.108364",
+          "pmid": "42914498",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/",
+          "scope": "Full article/reference list rechecked; refs 25 SHAPE, 26 LACC, 54 KEYNOTE-A18."
+        }
+      ],
+      "rule": "No NCCN provenance inferred from ASCO, ESMO, AATS, IASLC or secondary sources."
     }
   ],
-  "last_run": "2026-11-29-evening-continuation-2",
-  "last_updated": "2026-11-29T20:26:31+05:30",
-  "last_run_date": "2026-11-29",
+  "last_run": "2026-11-30-morning-continuation-2",
+  "last_updated": "2026-11-30T08:32:16+05:30",
+  "last_run_date": "2026-11-30",
   "pending_trial_mappings": [
     {
       "trial_id": "trofuse-005",
@@ -3677,6 +3705,24 @@
       "provenance_status": "not verified — full NCCN guideline/reference list inaccessible",
       "reason": "NCCN article metadata/abstract confirms selected recurrent/stage IV M1 scope only; no reference number or recommendation category accessible.",
       "next_action": "Retrieve complete NCCN Breast v4.2026 reference list; primary trial evidence is independently verified and is not held solely for missing NCCN provenance."
+    },
+    {
+      "mapping_id": "pending-nccn-checkmate-816",
+      "trial_id": "checkmate-816",
+      "trial_name": "CheckMate 816",
+      "registry_id": "NCT02998528",
+      "primary_doi": "10.1056/NEJMoa2202170",
+      "guideline": "NCCN NSCLC",
+      "version": "4.2026",
+      "status": "pending",
+      "provenance_status": "not verified — full NCCN guideline/reference list inaccessible",
+      "reason": "NCCN NSCLC v4.2026 metadata only; no complete reference list or exact recommendation citation was retrieved. AATS 2026, ASCO 2024 and IASLC 2024 alternatives are mapped separately.",
+      "next_action": "Retrieve the complete official NCCN NSCLC v4.2026 guideline/reference list and map exact section, reference number and recommendation context/category; do not infer from alternative sources.",
+      "added_on": "2026-11-30",
+      "source_urls": [
+        "https://www.nccn.org/guidelines",
+        "https://www.guidelinecentral.com/guideline/3110985/"
+      ]
     }
   ],
   "alternative_guideline_sources": [
@@ -3849,6 +3895,18 @@
       "reviewed_on": "2026-11-29",
       "scope": "Recommendation 7 strongly prefers neoadjuvant chemoimmunotherapy over upfront surgery in medically operable, resectable clinical stage IIIA/IIIB NSCLC irrespective of PD-L1; 94% panel agreement.",
       "scope_limitations": "Consensus statement, not NCCN guideline; no NCCN category inferred."
+    },
+    {
+      "guideline_title": "2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small-cell lung cancer",
+      "version": "Published 25 September 2026",
+      "source_type": "Official AATS expert consensus guideline; alternative source, not NCCN",
+      "source_url": "https://www.guidelinecentral.com/guideline/3110985/",
+      "full_text_url": "https://www.jtcvs.org/article/S0022-5223(26)01243-2/pdf",
+      "doi": "10.1016/j.jtcvs.2026.08.024",
+      "pmid": "42790620",
+      "reviewed_on": "2026-11-30",
+      "scope": "Recommendations on neoadjuvant therapy for medically operable resectable stage II–III NSCLC without EGFR/ALK alterations; platinum-based chemoimmunotherapy preferred over upfront resection and adjuvant treatment.",
+      "scope_limitations": "Publisher-hosted full-text PDF returned 403 during this run; GuidelineCentral guideline summary and PubMed practice-guideline record were accessible. The summary explicitly states Class IIa, Level B-R; no numbered reference was provided. Not NCCN."
     }
   ],
   "trial_to_guideline_mappings": [
@@ -4612,9 +4670,25 @@
       "primary_doi": "10.1056/NEJMoa2202170",
       "registry_id": "NCT02998528",
       "reviewed_on": "2026-11-29"
+    },
+    {
+      "guideline_id": "aats-early-stage-nsclc-2026",
+      "guideline_title": "2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small-cell lung cancer",
+      "version": "Published 25 September 2026",
+      "section": "Recommendations on neoadjuvant therapy",
+      "reference_number": null,
+      "trial_id": "checkmate-816",
+      "trial": "CheckMate 816",
+      "recommendation_context": "For eligible medically operable patients with resectable stage II–III NSCLC without targetable EGFR/ALK alterations, neoadjuvant/perioperative platinum-based chemotherapy with immunotherapy is preferred over upfront resection and adjuvant treatment.",
+      "recommendation_category": "Class IIa, Level B-R (as stated in accessible guideline summary)",
+      "mapping_status": "Alternative AATS guideline source, not NCCN; summary checked; full publisher PDF inaccessible; no NCCN category inferred.",
+      "source_url": "https://www.guidelinecentral.com/guideline/3110985/",
+      "primary_doi": "10.1056/NEJMoa2202170",
+      "registry_id": "NCT02998528",
+      "reviewed_on": "2026-11-30"
     }
   ],
-  "updated_on": "2026-11-29T20:26:31+05:30",
+  "updated_on": "2026-11-30T08:32:16+05:30",
   "next_rotation": "Continue multidisciplinary rotation across gastric/GEJ and pancreatic pathways, breast neoadjuvant platform arms, supportive-care nutrition/exercise, haemato-oncology/RRMM and head-and-neck/NSCLC; keep all exact NCCN mapping/freshness tasks open until complete official sources are retrieved.",
   "guideline_freshness_tasks": [
     {
