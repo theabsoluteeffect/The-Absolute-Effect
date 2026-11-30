@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-17",
+  "updated_at": "2026-11-30T19:24:09+05:30",
   "selection_policy": "Systematic NCCN disease-site and subset mining; exact citation provenance required. One underlying study per record; never pad batches or infer citations.",
   "guidelines": [
     {
@@ -222,7 +222,7 @@
       ]
     }
   ],
-  "coverage_note": "Eight additional trial-to-guideline mapping follow-ups were added 17 November 2026. No exact NCCN reference number, version, section or category is claimed for these items because the full current guideline/reference lists were inaccessible.",
+  "coverage_note": "Eight additional trial-to-guideline mapping follow-ups were added 17 November 2026. No exact NCCN reference number, version, section or category is claimed for these items because the full current guideline/reference lists were inaccessible. 30 November 2026 evening: attempted official NCCN full guideline/reference-list access for NSCLC v4.2026, Colon Cancer v3.2026, Kidney Cancer, B-Cell Lymphomas, Head and Neck Cancers, Cancer of Unknown Primary and Acute Lymphoblastic Leukemia. Full text/reference lists were not accessible; no exact citation number, section or category was assigned. Ten trial-to-guideline mappings remain pending; none was held solely because NCCN provenance was inaccessible.",
   "source_access_log": [
     {
       "date": "2026-11-15",
@@ -329,11 +329,119 @@
         "6.3.5"
       ],
       "finding": "Alternative guideline review completed. EAU reference-list mismatch identified for section 6.3.4 inline refs [245,246] and IPFSG numbering; mismatched citations were not used."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer",
+      "version": "4.2026",
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "aeneas2",
+        "alina"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: Kidney Cancer",
+      "version": null,
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "litespark-005"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer",
+      "version": "3.2026",
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "niche-2",
+        "sunlight",
+        "find-ctdna-surveillance"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: B-Cell Lymphomas",
+      "version": null,
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "zuma-7"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers",
+      "version": null,
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "early-ons-npc"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: Cancer of Unknown Primary",
+      "version": null,
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "cupisco"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
+    },
+    {
+      "date": "2026-11-30",
+      "guideline": "NCCN Clinical Practice Guidelines in Oncology: Acute Lymphoblastic Leukemia",
+      "version": null,
+      "source": "Official NCCN guideline portal and full reference-list access attempt",
+      "source_url": "https://www.nccn.org/guidelines",
+      "status": "full guideline/reference list not accessible in this run",
+      "full_guideline_accessible": false,
+      "complete_reference_list_accessible": false,
+      "exact_section_reference_category_verified": false,
+      "trial_ids": [
+        "gimema-all2820"
+      ],
+      "action": "Keep exact NCCN mapping pending; continue with accessible primary publications and authoritative ASCO/ESMO/ASTRO/EAU sources. Do not infer section, reference number or recommendation category."
     }
   ],
-  "last_run": "2026-11-17",
-  "last_updated": "2026-11-17",
-  "last_run_date": "2026-11-17",
+  "last_run": "2026-11-30-evening",
+  "last_updated": "2026-11-30",
+  "last_run_date": "2026-11-30",
   "pending_trial_mappings": [
     {
       "trial_id": "trofuse-005",
@@ -411,13 +519,13 @@
       "trial_id": "gimema-all2820",
       "site": "Philadelphia chromosome-positive acute lymphoblastic leukemia",
       "setting": "Newly diagnosed adult Ph-positive ALL",
-      "status": "not verified — source inaccessible",
-      "guideline_title": null,
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Acute Lymphoblastic Leukemia",
       "version": null,
       "section": null,
       "reference_number": null,
       "recommendation_category": null,
-      "next_action": "Retrieve current official NCCN guideline/reference list and map only exact citations."
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
     },
     {
       "trial_id": "felzartamab-rd",
@@ -814,6 +922,114 @@
       "status": "not verified — source inaccessible",
       "next_action": "Retrieve complete current NCCN guideline/reference list and map only exact verified citations.",
       "updated_on": "2026-11-17"
+    },
+    {
+      "trial_id": "aeneas2",
+      "site": "Non-Small Cell Lung Cancer",
+      "setting": "First-line / advanced",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer",
+      "version": "4.2026",
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "alina",
+      "site": "Non-Small Cell Lung Cancer",
+      "setting": "Adjuvant / resected",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer",
+      "version": "4.2026",
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "litespark-005",
+      "site": "Renal Cell Carcinoma",
+      "setting": "Advanced / Metastatic",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Kidney Cancer",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "niche-2",
+      "site": "Colon Cancer",
+      "setting": "Neoadjuvant / locally advanced",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer",
+      "version": "3.2026",
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "sunlight",
+      "site": "Colorectal Cancer",
+      "setting": "Later-line / refractory metastatic",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer",
+      "version": "3.2026",
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "find-ctdna-surveillance",
+      "site": "Nonmetastatic colorectal cancer, stage I–III",
+      "setting": "Postoperative surveillance after curative-intent resection",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer",
+      "version": "3.2026",
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "zuma-7",
+      "site": "Large B-Cell Lymphoma",
+      "setting": "Second-line / early relapse or primary refractory",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: B-Cell Lymphomas",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "early-ons-npc",
+      "site": "Nasopharyngeal carcinoma",
+      "setting": "Nutrition support during definitive concurrent chemoradiotherapy",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
+    },
+    {
+      "trial_id": "cupisco",
+      "site": "Cancer of unknown primary — unfavourable non-squamous",
+      "setting": "First-line after disease control with three cycles of platinum-based induction chemotherapy",
+      "status": "not verified — official full guideline/reference list inaccessible",
+      "guideline_title": "NCCN Clinical Practice Guidelines in Oncology: Cancer of Unknown Primary",
+      "version": null,
+      "section": null,
+      "reference_number": null,
+      "recommendation_category": null,
+      "next_action": "Retrieve exact current NCCN guideline/reference list and map only explicit citation provenance."
     }
   ],
   "alternative_guideline_sources": [
