@@ -10,7 +10,7 @@
     "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
     "working_branch": "atlas-batch/2026-11-27-am",
     "branch_head_before_run": "63cf338c1ed1698e007216b8098688d99ec66823",
-    "branch_head_after_content_updates": "recorded in GitHub commit history after sequential branch writes",
+    "branch_head_after_content_updates": "12014d172ce804d77078181465af38d2048cda35",
     "pull_request": null,
     "merged": false,
     "production_deployment": "not verified"
@@ -925,19 +925,39 @@
   "validation": {
     "remote_strict_release_validator": "passed on prior commit 2a01cfa; rerun required after page update",
     "remote_outcome_visualization_audit": "passed static on prior commit 63cf; rerun required after page update",
-    "local_validator": "not run — no local checkout",
+    "local_validator": "not run — no local checkout; remote CI ran the strict validator script",
     "browser_rendered_qa": "not run",
-    "pr_checks": "not run; no PR",
+    "pr_checks": "not run — no PR opened",
     "merge": "not attempted",
-    "deployment": "not verified"
+    "deployment": "not verified",
+    "remote_workflow_run_id": 46346565862,
+    "remote_workflow_url": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/46346565862",
+    "head_commit": "da71538a1917d8837a025e4d8e7a120f18370fc6",
+    "workflow_conclusion": "success",
+    "strict_release_validator": "passed",
+    "strict_release_validator_errors": 0,
+    "outcome_visualization_audit": "passed",
+    "audit_counts": {
+      "roster_pages_found": 490,
+      "roster_pages_missing": 0,
+      "renderer_missing": 0,
+      "manual_review_flags": 0,
+      "missing_dated_context": 49,
+      "missing_primary_source": 0,
+      "short_pages": 0,
+      "redirect_stub_count": 1
+    },
+    "branch_head_after_content_updates": "12014d172ce804d77078181465af38d2048cda35"
   },
-  "commit_sha": "973c4bdf9b5723280d87aa3472f83f1b6b83f39d",
+  "commit_sha": "12014d172ce804d77078181465af38d2048cda35",
   "blockers_and_next_actions": [
     "Complete primary/protocol/supplement/PRO extraction for the 16 held and 7 partial candidates.",
-    "Complete browser-rendered QA for all 30 staged pages.",
-    "Run local strict release validator in a network-enabled checkout and rerun remote checks after the CheckMate 816 update.",
-    "Open a PR only when exactly 30 unique pages are fully verified and all checks pass.",
-    "Verify main merge and Cloudflare production deployment only after successful PR checks."
+    "Complete browser-rendered QA for all 30 staged pages; the static audit does not replace it.",
+    "The remote strict release validator and outcome visualization audit passed on 2026-11-30 (run 46346565862); the local validator remains unrun because no local checkout is available.",
+    "Open a PR only when exactly 30 unique pages are fully source-verified and all PR checks pass.",
+    "Verify the merged main commit and Cloudflare production deployment only after successful PR checks."
   ],
-  "commit_sha_before_report": "973c4bdf9b5723280d87aa3472f83f1b6b83f39d"
+  "commit_sha_before_report": "973c4bdf9b5723280d87aa3472f83f1b6b83f39d",
+  "report_file_commit_sha": "5a83616a2a189cedf9cabb601802dc74b1ca8a09",
+  "evidence_file_commit_sha": "12014d172ce804d77078181465af38d2048cda35"
 }
