@@ -43,7 +43,8 @@
     "partial_review_from_prior_ledger": 7,
     "release_ready": 0,
     "uploaded": 0,
-    "note": "The 30 active-batch studies were screened in prior runs and already staged on the serialized branch. This run did not count them as new discoveries or a new batch; it rechecked identity and repository duplication only."
+    "note": "The 30 active-batch studies were screened in prior runs and already staged on the serialized branch. This run did not count them as new discoveries or a new batch; it rechecked identity and repository duplication only. Two previously verified new-unique carry-forward candidates (POD1UM-304 and DESTINY-Breast09) remain ready for a future batch after this active batch is released; neither was staged or counted as new this run.",
+    "carry_forward_ready_from_2026_11_29_evening": 2
   },
   "duplicate_check_table": [
     {
@@ -1420,5 +1421,52 @@
     "Backfill/normalize primary DOI and registry identifiers across the roster before asserting the 1,000-study count.",
     "Run the local release validator in a repository checkout, then open a PR only when all 30 pages are release-ready.",
     "Wait for all PR checks, merge only after they pass, then verify main and the Cloudflare production deployment."
+  ],
+  "carry_forward_from_prior_run": [
+    {
+      "candidate_id": "pod1um-304",
+      "trial": "POD1UM-304",
+      "doi": "10.1016/S2213-2600(25)00209-7",
+      "pmid": "40983066",
+      "registry_id": "NCT04205812",
+      "primary_title": "Retifanlimab plus platinum-based chemotherapy in metastatic squamous and nonsquamous non-small-cell lung cancer (POD1UM-304): a randomised, double-blind, placebo-controlled, phase 3 trial",
+      "publication_date": "2025-09-19",
+      "site": "Lung / NSCLC",
+      "setting": "First-line metastatic",
+      "phase_design": "Phase III, multiregional, randomized 2:1, double-blind, placebo-controlled",
+      "matched_existing": null,
+      "underlying_study": "new_unique",
+      "disposition": "carry_forward_ready_not_staged",
+      "reason": "Primary publication, DOI, registry and exact ASCO citation verified. Page drafting is deferred only to preserve serialization while the existing 30-page batch remains incomplete; this is not a scientific hold.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/40983066/",
+        "https://clinicaltrials.gov/study/NCT04205812",
+        "https://ascopubs.org/doi/10.1200/JCO-26-00842"
+      ],
+      "nnt_reason": "Not applicable: median OS and HR only; no comparable fixed-time absolute survival rates in the accessible primary report."
+    },
+    {
+      "candidate_id": "destiny-breast09",
+      "trial": "DESTINY-Breast09",
+      "doi": "10.1056/NEJMoa2508668",
+      "pmid": "41160818",
+      "registry_id": "NCT04784715",
+      "primary_title": "Trastuzumab Deruxtecan plus Pertuzumab in HER2-Positive Metastatic Breast Cancer",
+      "publication_date": "2025-10-29",
+      "site": "Breast",
+      "setting": "First-line metastatic",
+      "phase_design": "Phase III, global, open-label, randomized 1:1:1; interim primary comparison of T-DXd plus pertuzumab versus THP",
+      "matched_existing": null,
+      "underlying_study": "new_unique",
+      "disposition": "carry_forward_ready_not_staged",
+      "reason": "Primary NEJM publication, DOI, registry and phase III outcomes verified. NCCN provenance is explicitly unverified and is not a reason to hold; page drafting is deferred only because the current serialized batch is not release-ready.",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2508668",
+        "https://pubmed.ncbi.nlm.nih.gov/41160818/",
+        "https://clinicaltrials.gov/study/NCT04784715",
+        "https://pubmed.ncbi.nlm.nih.gov/42425164/"
+      ],
+      "nnt_reason": "Not applicable: median PFS and HR only; no fixed-time absolute PFS rates used for a valid NNT in the primary abstract."
+    }
   ]
 }
