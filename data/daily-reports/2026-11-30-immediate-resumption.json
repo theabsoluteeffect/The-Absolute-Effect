@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "report_id": "absolute-effect-daily-atlas-2026-11-30-immediate-resumption",
+  "date": "2026-11-30",
+  "cycle": "immediate continuation of 30 November morning batch",
+  "status": "INCOMPLETE",
+  "user_request": "Complete the remaining data collection for the existing 30-trial batch immediately; notify only when the full dataset and QA are complete.",
+  "repository": {
+    "branch": "atlas-batch/2026-11-27-am",
+    "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "merge_status": "not merged",
+    "production_deployment": "not verified"
+  },
+  "batch_inventory": {
+    "candidates": 30,
+    "staged_trial_page_files_found": 30,
+    "uploaded_to_main": 0,
+    "prior_disposition": {
+      "source_verified": 7,
+      "partial": 7,
+      "held": 16,
+      "duplicates": 0
+    },
+    "release_ready": 0
+  },
+  "work_completed_this_resumption": {
+    "primary_bibliographic_identity_crosschecks": [
+      {
+        "trial": "AENEAS2",
+        "doi": "10.1016/S1470-2045(26)00090-2",
+        "pmid": "42296979",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42296979/",
+        "status": "DOI/title/PMID match"
+      },
+      {
+        "trial": "ALINA",
+        "doi": "10.1056/NEJMoa2310532",
+        "pmid": "38598794",
+        "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2310532",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "LITESPARK-005",
+        "doi": "10.1056/NEJMoa2313906",
+        "pmid": "39167807",
+        "source": "https://www.nejm.org/doi/10.1056/NEJMoa2313906",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "CUPISCO",
+        "doi": "10.1016/S0140-6736(24)00814-6",
+        "pmid": "39096924",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39096924/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "GIMEMA ALL2820",
+        "doi": "10.1056/NEJMoa2606208",
+        "pmid": "42874102",
+        "source": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2606208",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "FIND",
+        "doi": "10.1200/JCO-25-03009",
+        "pmid": "42525894",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42525894/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "Chlorophyllin TNT",
+        "doi": "10.1001/jamaoncol.2026.4843",
+        "pmid": "43084277",
+        "source": "https://media.jamanetwork.com/media-releases/10.1001/jamaoncol.2026.4843",
+        "status": "DOI/title/PMID match; accessible press abstract, full article/supplement still required"
+      },
+      {
+        "trial": "ImmunoPRISM",
+        "doi": "10.1038/s41591-026-04642-w",
+        "pmid": "42728379",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42728379/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "Nivolumab ctDNA-bTMB basket",
+        "doi": "10.1016/j.esmoop.2026.108578",
+        "pmid": "42854587",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "SUNMO",
+        "doi": "10.1200/JCO-25-01957",
+        "pmid": "41037766",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41037766/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "ROSEWOOD",
+        "doi": "10.1200/JCO.23.00775",
+        "pmid": "37506346",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37506346/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "EMPOWER-Cervical 1",
+        "doi": "10.1056/NEJMoa2112187",
+        "pmid": "35139273",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35139273/",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "innovaTV 301",
+        "doi": "10.1056/NEJMoa2313811",
+        "pmid": "38959480",
+        "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
+        "status": "DOI/title/PMID/registry match"
+      },
+      {
+        "trial": "NRG-GY018",
+        "doi": "10.1056/NEJMoa2302312",
+        "pmid": "36972022",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36972022/",
+        "status": "DOI/title/PMID match"
+      },
+      {
+        "trial": "CheckMate 77T",
+        "doi": "10.1056/NEJMoa2311926",
+        "pmid": "38749033",
+        "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2311926",
+        "status": "DOI/title/PMID/registry match"
+      }
+    ],
+    "primary_outcome_extraction_or_recheck": [
+      {
+        "trial": "ALINA",
+        "facts": "Phase III; 257 randomized (130 alectinib, 127 platinum chemotherapy); resected ALK+ NSCLC stage IB (≥4 cm), II or IIIA; alectinib 600 mg twice daily for 24 months vs four 21-day cycles platinum chemotherapy; primary DFS hierarchically tested in stage II/IIIA then ITT. Two-year DFS 93.8% vs 63.0% in stage II/IIIA (HR 0.24, 95% CI 0.13–0.45; P<.001), and 93.6% vs 63.7% ITT (HR 0.24, 95% CI 0.13–0.43; P<.001); OS immature."
+      },
+      {
+        "trial": "CUPISCO",
+        "facts": "Phase II; 436 randomized after disease control with three cycles platinum induction (326 molecularly guided therapy, 110 chemotherapy continuation); median follow-up 24.1 months; median PFS 6.1 vs 4.4 months (HR 0.72, 95% CI 0.56–0.92; P=.0079)."
+      },
+      {
+        "trial": "GIMEMA ALL2820",
+        "facts": "Phase III; 236 randomized 2:1 (158 ponatinib–blinatumomab, 78 imatinib–chemotherapy); 24-month EFS 86% vs 67% at median follow-up 23.7 months (P<.001); MRD-negative survival 68% vs 42%; OS 90% vs 85%; relapse 5% vs 13%; grade ≥3 AEs 34% vs 47%; toxicity discontinuation 3% vs 8%. Crossover allowed for persistent/reappearing MRD in control."
+      },
+      {
+        "trial": "FIND",
+        "facts": "Phase III; 728 randomized, mITT 584 (289 ctDNA-guided, 295 standard); median follow-up 23.3 months. Recurrence 18.0% vs 18.6%; among recurrence cases, curative-intent treatment 25/52 (48.1%) vs 13/55 (23.6%), RR 2.03, P=.008. This conditional post-randomization endpoint must not be converted into population-level NNT."
+      },
+      {
+        "trial": "Chlorophyllin TNT",
+        "facts": "Phase II double-blind placebo-controlled; 73 participants (37 chlorophyllin, 36 placebo); grade ≥2 combined acute GI/haematologic/GU toxicity 24/37 (64.9%) vs 34/36 (94.4%), ARR 29.6 pp, RR 0.69 (90% CI 0.56–0.86), P=.003; NNT 4 for stated acute toxicity horizon. Grade ≥3 toxicity 10/37 (27.0%) vs 19/36 (52.8%), ARR 25.8 pp, RR 0.51 (90% CI 0.30–0.86), P=.03; NNT 4. Full article/supplement and detailed safety/PRO still needed."
+      },
+      {
+        "trial": "ImmunoPRISM",
+        "facts": "Phase II; 64 enrolled, 59 treated; randomized cohort 39 teclistamab vs 14 lenalidomide–dexamethasone after six-patient safety run-in. CR or better 29/39 (74%) vs 0/14; 2-year PFS 92% vs 49%; HR 0.15 (95% CI 0.04–0.59), P=.007; median follow-up 24.5 months; no deaths at 26 May 2026 cutoff. Separate all-treated teclistamab denominator 45 must not be conflated with randomized denominator 39."
+      },
+      {
+        "trial": "Nivolumab ctDNA-bTMB basket",
+        "facts": "Phase II amended nonrandomized basket; 70 treated across four cohorts (28, 4, 19, 19); ORR 14.3%, 0%, 21.1%, 21.1%, respectively. Prespecified primary hypothesis tested in the 19-patient bTMB-high cohort; grade ≥3 treatment-related AEs 8.6%. No NNT; single-arm cohorts."
+      },
+      {
+        "trial": "SUNMO",
+        "facts": "Phase III 2:1; 208 randomized (138 mosunetuzumab–polatuzumab, 70 R-GemOx); transplant-ineligible R/R LBCL. Median PFS 11.5 vs 3.8 months, HR 0.41 (95% CI 0.30–0.60), P<.0001; ORR 70% vs 40%, CR 51% vs 24%; grade ≥2 CRS <5%; PROs reported improved, but instrument/timepoint/effect size need full text/supplement extraction."
+      },
+      {
+        "trial": "ROSEWOOD",
+        "facts": "Phase II 2:1; 217 randomized (145 zanubrutinib–obinutuzumab, 72 obinutuzumab); R/R FL after ≥2 prior lines including anti-CD20 and alkylating agent. ORR 69% vs 46% (P=.001); CR 39% vs 19%; 18-month DOR 69% vs 42%; median PFS 28.0 vs 10.4 months, HR 0.50 (95% CI 0.33–0.75), P<.001. Full safety/PRO tables and protocol schedule still open."
+      },
+      {
+        "trial": "EMPOWER-Cervical 1",
+        "facts": "Phase III 1:1; 608 patients after progression on first-line platinum chemotherapy; cemiplimab 350 mg IV every 3 weeks vs investigator-choice single-agent chemotherapy. Median OS 12.0 vs 8.5 months, HR 0.69 (95% CI 0.56–0.84), P<.001; median PFS HR 0.75 (95% CI 0.63–0.89), P<.001; ORR 16.4% vs 6.3%; grade ≥3 AEs 45.0% vs 53.4%."
+      },
+      {
+        "trial": "innovaTV 301",
+        "facts": "Phase III 1:1; 502 randomized (253 tisotumab vedotin, 249 chemotherapy), second/third line recurrent/metastatic cervical cancer. OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54–0.89), P=.004; PFS 4.2 vs 2.9 months, HR 0.67 (95% CI 0.54–0.82), P<.001; ORR 17.8% vs 5.2%; grade ≥3 AEs 52.0% vs 62.3%; discontinuation for toxicity 14.8% in tisotumab arm."
+      },
+      {
+        "trial": "CheckMate 77T",
+        "facts": "Phase III double-blind; resectable stage IIA–IIIB NSCLC; four cycles neoadjuvant nivolumab+chemotherapy vs placebo+chemotherapy, followed by surgery and one year adjuvant nivolumab/placebo. At median follow-up 25.4 months, 18-month EFS 70.2% vs 50.0%, HR 0.58 (97.36% CI 0.42–0.81), P<.001; pCR 25.3% vs 4.7%; grade 3–4 TRAEs 32.5% vs 25.2%."
+      }
+    ]
+  },
+  "corrections_and_cautions": [
+    "Earlier conversational candidate metadata for GIMEMA ALL2820, FIND, Chlorophyllin TNT, ImmunoPRISM, nivolumab bTMB, SUNMO, ROSEWOOD, PANOVA-3 and PARADIGM did not consistently match the current staged ledger/page. Current staged page metadata was checked for the listed corrected DOI/title identities where primary records were accessible; do not reuse older conversational DOI values.",
+    "GIMEMA ALL2820 page states arm-specific median ages 57 and 55; the NEJM abstract reports overall median age 55 (range 24–82). Arm-specific medians need verification from baseline table before retaining.",
+    "FIND primary endpoint is conditional on recurrence; its 24.4 percentage-point conditional difference is not a valid overall randomized-population NNT.",
+    "Chlorophyllin full article/supplement not yet inspected; currently available evidence is abstract/press-release level, so page remains held.",
+    "SUNMO PRO data are reported in abstract but quantitative instrument/timepoint details are not present in accessible abstract; need full text/supplement.",
+    "No NCCN citation provenance inferred; exact guideline version/section/reference remains pending where full official reference list unavailable."
+  ],
+  "remaining_work": [
+    "Complete primary article, protocol and supplement extraction for every remaining candidate, including full denominators, baseline eligibility, treatment doses/schedules, endpoint definitions, follow-up, efficacy CIs/p values, grade 3–5 toxicity, discontinuation, QoL/PRO and limitations.",
+    "Verify DOI resolves to exact primary title for all 30; verify each registry record and protocol amendments.",
+    "Resolve all source inconsistencies and correct the GIMEMA median-age statement if baseline table does not support it.",
+    "Complete static and browser-rendered QA for all 30 staged pages; run local strict release validator and PR CI on the exact head.",
+    "Only then open/complete the 30-case PR gate; no partial merge."
+  ],
+  "sources_checked": [
+    "https://pubmed.ncbi.nlm.nih.gov/42296979/",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2310532",
+    "https://www.nejm.org/doi/10.1056/NEJMoa2313906",
+    "https://pubmed.ncbi.nlm.nih.gov/39096924/",
+    "https://www.nejm.org/doi/abs/10.1056/NEJMoa2606208",
+    "https://pubmed.ncbi.nlm.nih.gov/42525894/",
+    "https://media.jamanetwork.com/media-releases/10.1001/jamaoncol.2026.4843",
+    "https://pubmed.ncbi.nlm.nih.gov/42728379/",
+    "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+    "https://pubmed.ncbi.nlm.nih.gov/41037766/",
+    "https://pubmed.ncbi.nlm.nih.gov/37506346/",
+    "https://pubmed.ncbi.nlm.nih.gov/35139273/",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
+    "https://pubmed.ncbi.nlm.nih.gov/36972022/",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2311926"
+  ]
+}
