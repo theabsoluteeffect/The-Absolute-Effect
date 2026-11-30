@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T20:26:31+05:30",
+  "updated_at": "2026-11-30T08:04:48+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-23T19:28:00+05:30",
@@ -6731,8 +6731,8 @@
       "severity": "high",
       "status": "open",
       "created_on": "2026-11-29",
-      "last_reviewed_on": "2026-11-29",
-      "issue": "Live main reconciliation found 461 canonical page directories, 467 roster records and 460 unique trial IDs in the evidence index. Seventeen canonical page directories are not represented in the roster; 24 roster records have no index link; one redirect/stub (rosel) lacks a canonical index page. Only 85 distinct primary DOIs and 64 registry identifiers are populated, and 404/467 roster records lack at least one of DOI or registry ID. CheckMate 816, KEYNOTE-A18, LACC and SHAPE are present in both roster and index. The 1,000-study unique-underlying-study count cannot be verified from the current metadata.",
+      "last_reviewed_on": "2026-11-30",
+      "issue": "Path-normalized reconciliation on 2026-11-30 found no unrostered canonical content pages and no missing roster-to-index links. The earlier 17 page-directory and 24 roster-record mismatch counts arose from slug/ID comparison rather than canonical path/fragment mapping. ROSEL is a redirect stub to the shared lung-sabr-definitions#rosel anchor; eight studies share that reference page. Identifier completeness and the 1,000-study unique-underlying-study count remain unresolved.",
       "evidence": [
         {
           "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
@@ -6746,10 +6746,48 @@
           "distinct_dois": 85,
           "distinct_registry_ids": 64,
           "checked_on": "2026-11-29"
+        },
+        {
+          "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+          "branch_commit_before_run": "2a01cfae1c85e3fa267ab8905bda2955cb7b4faf",
+          "checked_on": "2026-11-30",
+          "main_roster_records": 467,
+          "main_unique_roster_ids": 467,
+          "main_unique_roster_page_targets": 460,
+          "main_evidence_index_unique_links": 460,
+          "main_missing_roster_index_links": 0,
+          "main_unrostered_canonical_content_pages": 0,
+          "main_trial_page_index_files_including_stub": 461,
+          "main_redirect_stub": "trial-pages/rosel/index.html → trial-pages/lung-sabr-definitions/#rosel",
+          "main_shared_anchor_trial_records": 8,
+          "branch_roster_records": 497,
+          "branch_unique_roster_ids": 497,
+          "branch_unique_roster_page_targets": 490,
+          "branch_evidence_index_unique_links": 490,
+          "branch_missing_roster_index_links": 0,
+          "branch_unrostered_canonical_content_pages": 0,
+          "branch_trial_page_index_files_including_stub": 491,
+          "branch_new_roster_ids": 30,
+          "branch_new_page_directories": 30,
+          "branch_cross_main_duplicate_doi_matches": 0,
+          "branch_cross_main_duplicate_registry_matches": 0,
+          "branch_cross_main_alias_matches": 0,
+          "branch_new_batch_doi_title_cache_matches": 30,
+          "branch_new_batch_doi_title_mismatches": 0,
+          "branch_missing_primary_field": 380,
+          "branch_missing_registry_id_field": 400,
+          "branch_missing_either_primary_or_registry_field": 401,
+          "prior_reported_missing_either": 404,
+          "note": "The 401 count is a literal roster-field presence check, not a fully verified DOI count; some primary fields are URLs. Reconcile field semantics and identifier completeness before asserting a cumulative unique-study total."
         }
       ],
       "action": "Manually reconcile aliases, redirects and legacy pages against primary DOI/registry identity; backfill missing identifiers; update roster/index only after one-underlying-study identity is proven. Do not create duplicate pages.",
-      "verification": "Counts derived from live main roster, recursive Git tree and evidence/index.html; requested four named pages independently checked and confirmed rostered/indexed."
+      "verification": "Recursive main/branch trees, master roster, evidence index, archive and daily-evidence history re-read. All roster path destinations resolve; all are indexed. No page or roster content was promoted to main.",
+      "partial_resolution": {
+        "path_and_index_component": "resolved_on_branch",
+        "identity_metadata_component": "open",
+        "unique_underlying_study_count": "not verified"
+      }
     },
     {
       "issue_id": "nccn-prostate-mcrpc-current-guideline-2026-11-29",
@@ -6785,6 +6823,26 @@
       "action": "Retrieve the complete abstract/poster or conference presentation when accessible; do not use search snippets as a substitute for full numerical extraction. Current page numerical OS update is based on the directly accessible official NRG Oncology release.",
       "verification": "Official NRG Oncology release directly opened and verified; ASCO abstract not used for numeric data.",
       "created_on": "2026-11-29"
+    },
+    {
+      "issue_id": "outcome-audit-dated-context-count-reconciliation-2026-11-30",
+      "trial_id": null,
+      "trial": "Repository-wide outcome audit metadata",
+      "page_path": null,
+      "issue_type": "audit_metadata_reconciliation",
+      "category": "audit_integrity",
+      "severity": "medium",
+      "status": "open",
+      "created_on": "2026-11-30",
+      "last_reviewed_on": "2026-11-30",
+      "evidence": "Latest GitHub Actions Outcome visualization audit at commit 2a01cfae1c85e3fa267ab8905bda2955cb7b4faf reports roster_missing_dated_context=49. Persistent repair-queue summary still reports dated_context_items_open=53 and missing_dated_context_count=53. The four-item difference has not been reconciled to exact page IDs.",
+      "source_urls": [
+        "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/46277929639",
+        "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/atlas-batch/2026-11-27-am/data/repair-queue.json"
+      ],
+      "action": "Retrieve the outcome-visual-audit artifact and compare its page-level dated-context IDs with every open queue item; close or merge only after page-by-page source/context verification.",
+      "next_action": "Reconcile the 49-versus-53 discrepancy; keep both counts visible until the exact four records are identified.",
+      "verification": "Workflow job log inspected directly; static count 49 confirmed. Queue summary count 53 confirmed. No clinical review items bulk-closed."
     }
   ],
   "resolved_items": [
@@ -8441,6 +8499,43 @@
         "NCCN full guideline access failed; ASCO alternatives used"
       ],
       "status": "incomplete; no publication branch/PR/merge"
+    },
+    {
+      "run_date": "2026-11-30",
+      "cycle": "morning",
+      "timestamp": "2026-11-30T08:04:48+05:30",
+      "branch": "atlas-batch/2026-11-27-am",
+      "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+      "branch_head_before": "2a01cfae1c85e3fa267ab8905bda2955cb7b4faf",
+      "existing_main_pages_manually_audited": 4,
+      "active_batch_pages_structurally_re_read": 30,
+      "active_batch_candidates_duplicate_reconciled": 30,
+      "prior_daily_evidence_files_scanned": 44,
+      "candidate_screened_new_this_run": 0,
+      "new_unique_candidates_this_run": 0,
+      "active_batch_new_unique_candidates_reconciled": 30,
+      "duplicates_found": 0,
+      "active_batch_source_verified_from_prior_ledger": 7,
+      "active_batch_held_full_extraction_from_prior_ledger": 16,
+      "active_batch_partial_review_from_prior_ledger": 7,
+      "uploaded": 0,
+      "repair_items_reviewed": 4,
+      "repair_items_closed": 0,
+      "queue_open_items_after_update": 251,
+      "queue_resolved_items": 82,
+      "remote_strict_release_validator_run_id": 46277929639,
+      "remote_strict_release_validator_status": "success",
+      "remote_strict_release_validator_errors": 0,
+      "outcome_visualization_audit_status": "success",
+      "outcome_visualization_audit_missing_dated_context": 49,
+      "queue_dated_context_items_open": 53,
+      "local_validator": "not run — no local checkout",
+      "browser_rendered_qa": false,
+      "pr_opened": false,
+      "merged": false,
+      "deployment_verified": false,
+      "report_path": "data/daily-reports/2026-11-30-morning.json",
+      "daily_evidence_path": "data/daily-evidence-2026-11-30-morning.json"
     }
   ],
   "previous_partial_runs": [
@@ -8562,58 +8657,62 @@
     "blocker": "Active 30-page branch remains unreleased; 16 source-extraction holds and 7 partial reviews remain. Local checkout/validator and browser-rendered QA unavailable.",
     "next_action": "Complete active-batch primary-source extraction and visual QA; run the local validator in a network-enabled checkout; open a PR only after exactly 30 release-ready pages."
   },
-  "last_updated": "2026-11-29T20:26:31+05:30",
-  "last_run": "2026-11-29-evening-continuation-2",
-  "generated_at": "2026-11-28T19:31:51+05:30",
+  "last_updated": "2026-11-30T08:04:48+05:30",
+  "last_run": "2026-11-30-morning",
+  "generated_at": "2026-11-30T08:04:48+05:30",
   "summary": {
-    "open_items": 250,
+    "open_items": 251,
     "resolved_items": 82,
     "note": "250 records in open_items: 199 status=open, 42 held, 9 resolved_on_branch; 82 historical resolved_items.",
     "release_holds_in_active_batch": 16,
     "release_holds_in_last_merged_batch": 4,
     "dated_context_items_open": 53,
-    "last_run_note": "NRG-GY018 2026 OS update now uses directly accessible official NRG Oncology release only; ASCO abstract full-text cross-check remains a low-severity open task. Primary safety/PRO extraction remains held.",
-    "last_updated": "2026-11-29T20:26:31+05:30",
-    "last_reviewed_on": "2026-11-29",
-    "release_gate_status": "INCOMPLETE: 30 unique pages are staged on atlas-batch/2026-11-27-am and reconcile across branch roster/page/index; 16 source-extraction holds and 7 partial reviews remain. The last remote static validator passed on 265902e3, not the current head. Local validator and browser-rendered QA are incomplete; no PR, merge or production deployment.",
+    "last_run_note": "2026-11-30 morning: no new candidate discovery because the serialized 30-page batch remains unresolved; 30 staged candidates reconciled against 44 prior daily-evidence files, main roster/page/archive/ToD, DOI and registry; zero duplicate matches; four production pages source-checked; no clinical items closed.",
+    "last_updated": "2026-11-30T08:04:48+05:30",
+    "last_reviewed_on": "2026-11-30",
+    "release_gate_status": "INCOMPLETE: 30 unique pages are staged on atlas-batch/2026-11-27-am; 16 full-extraction holds and 7 partial reviews remain. GitHub Actions strict trial release validator and outcome visualization audit passed on current branch head 2a01cfae; local invocation, browser-rendered QA, PR checks, merge and production deployment are not verified.",
     "missing_dated_context_count": 53,
     "global_audit_complete": false,
     "status_counts": {
-      "open": 199,
-      "resolved_on_branch": 9,
-      "held": 42
+      "open": 200,
+      "held": 42,
+      "resolved_on_branch": 9
     }
   },
-  "updated_on": "2026-11-29",
-  "last_run_date": "2026-11-29",
-  "last_run_cycle": "evening continuation",
+  "updated_on": "2026-11-30T08:04:48+05:30",
+  "last_run_date": "2026-11-30",
+  "last_run_cycle": "morning",
   "last_partial_review": {
-    "date": "2026-11-29",
-    "cycle": "evening",
+    "date": "2026-11-30",
+    "cycle": "morning",
     "branch": "atlas-batch/2026-11-27-am",
     "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "branch_head_before": "2a01cfae1c85e3fa267ab8905bda2955cb7b4faf",
     "production_pages_re_read": 4,
-    "active_batch_pages_structurally_re_read": 30,
     "production_pages": [
       "checkmate-816",
       "keynote-a18",
       "lacc",
       "shape"
     ],
-    "primary_source_checks": 7,
-    "candidate_primary_publications_reviewed": 6,
+    "active_batch_pages_structurally_re_read": 30,
+    "active_batch_duplicate_reconciliation": 30,
+    "primary_source_reviews": 4,
+    "guideline_sources_rechecked": 3,
+    "repair_items_closed": 0,
     "full_roster_audit_complete": false,
-    "note": "Seven absolute-effect calculations and visible outcome bars verified on four requested pages; full-roster audit, remaining active-batch primary-source extraction and dated guideline context remain open."
+    "browser_rendered_qa_complete": false,
+    "note": "Reconciled all 30 active-batch roster IDs against main roster, page paths, aliases, primary DOI, registry IDs and prior daily-evidence files; no main-roster/page/archive/ToD duplicate found. Re-read four flagged production pages and primary sources. Full recursive clinical audit and browser-rendered QA remain incomplete."
   },
-  "last_partial_review_date": "2026-11-29",
+  "last_partial_review_date": "2026-11-30",
   "last_partial_review_scope": [
-    "CheckMate 816",
-    "KEYNOTE-A18",
-    "LACC",
-    "SHAPE",
-    "ROSEL redirect stub",
-    "30 active-batch trial pages"
+    "checkmate-816",
+    "keynote-a18",
+    "lacc",
+    "shape",
+    "active 30-page batch identity and duplicate reconciliation",
+    "repository path/index reconciliation"
   ],
-  "last_partial_review_note": "All four flagged production canonical pages and the ROSEL stub were re-read; all 30 staged page HTML files were structurally re-read and roster/index identity reconciled. Full primary-source verification of all 30 and browser-rendered QA remain incomplete.",
-  "last_reviewed_on": "2026-11-29"
+  "last_partial_review_note": "Reconciled all 30 active-batch roster IDs against main roster, page paths, aliases, primary DOI, registry IDs and prior daily-evidence files; no main-roster/page/archive/ToD duplicate found. Re-read four flagged production pages and primary sources. Full recursive clinical audit and browser-rendered QA remain incomplete.",
+  "last_reviewed_on": "2026-11-30"
 }
