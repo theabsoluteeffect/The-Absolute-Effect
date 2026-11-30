@@ -660,9 +660,26 @@
     "remote_outcome_visualization_audit": "passed static on prior commit 63cf; rerun required after page update",
     "local_validator": "not run — no local checkout",
     "browser_rendered_qa": "not run",
-    "pr_checks": "not run; no PR",
+    "pr_checks": "not run",
     "merge": "not attempted",
-    "deployment": "not verified"
+    "deployment": "not verified",
+    "remote_workflow_run_id": 46346565862,
+    "remote_workflow_url": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/46346565862",
+    "head_commit": "da71538a1917d8837a025e4d8e7a120f18370fc6",
+    "workflow_conclusion": "success",
+    "strict_release_validator": "passed",
+    "strict_release_validator_errors": 0,
+    "outcome_visualization_audit": "passed",
+    "audit_counts": {
+      "roster_pages_found": 490,
+      "roster_pages_missing": 0,
+      "renderer_missing": 0,
+      "manual_review_flags": 0,
+      "missing_dated_context": 49,
+      "missing_primary_source": 0,
+      "short_pages": 0,
+      "redirect_stub_count": 1
+    }
   },
   "uploaded_cases": [],
   "next_actions": [
@@ -671,5 +688,6 @@
     "Run local strict release validator in a network-enabled checkout and rerun remote checks after the CheckMate 816 update.",
     "Open a PR only when exactly 30 unique pages are fully verified and all checks pass.",
     "Verify main merge and Cloudflare production deployment only after successful PR checks."
-  ]
+  ],
+  "commit_sha": "12014d172ce804d77078181465af38d2048cda35"
 }
