@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:04:48+05:30",
+  "updated_at": "2026-11-30T08:32:16+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-23T19:28:00+05:30",
@@ -350,10 +350,10 @@
       "action": "Review current authoritative guideline/regulatory context and add a concise dated section with source links; do not infer staleness from publication year alone.",
       "status": "resolved_on_branch",
       "created_on": "2026-11-14",
-      "last_reviewed_on": "2026-11-28",
-      "verification": "Canonical page and primary publication inspected; ESMO full article/reference list directly checked.",
-      "resolved_on_branch_date": "2026-11-29",
-      "review_note": "Resolved on branch 2026-11-29: canonical page and primary CheckMate 816 sources reviewed; dated context added from ASCO Stage III NSCLC rapid update 2024 Recommendation 3.2 and IASLC 2024 consensus Recommendation 7. NCCN NSCLC v4.2026 full reference list remains a separate open freshness task."
+      "last_reviewed_on": "2026-11-30",
+      "verification": "Canonical page and primary CheckMate 816 reports re-read; visible EFS/pCR/OS bars and absolute-effect metadata checked. Dated context updated with AATS 2026 revised consensus (published 2026-09-25; DOI 10.1016/j.jtcvs.2026.08.024; Class IIa, Level B-R in accessible guideline summary), alongside ASCO 2024 Recommendation 3.2 and IASLC 2024 Recommendation 7. NCCN mapping remains a separate open task.",
+      "resolved_on_branch_date": "2026-11-30",
+      "review_note": "Dated current-practice context is resolved on this branch; do not claim NCCN provenance. Separate NCCN mapping issue remains open."
     },
     {
       "issue_id": "dated-context-checkmate-8hw",
@@ -4227,7 +4227,7 @@
       "verification": "Four additional pages source/visual reviewed; cumulative manually inspected 14/460; 52 dated-context tasks remain.",
       "action": "Continue page-by-page primary-source, visual, link, NNT/NNH and dated-guideline review; do not bulk-close by static audit.",
       "reason": "446 canonical content pages remain outside documented manual review; clinical freshness audit incomplete.",
-      "last_reviewed_on": "2026-11-29",
+      "last_reviewed_on": "2026-11-30",
       "partial_review_update": {
         "pages_re_read": [
           "checkmate-816",
@@ -4235,9 +4235,9 @@
           "lacc",
           "shape"
         ],
-        "visual_structure": "visible outcome bar components confirmed in all four canonical HTML pages",
+        "visual_structure": "Visible CSS outcome bars/metric blocks and source links were re-read in the canonical branch HTML for all four pages; no data-hook-only visualization was relied upon.",
         "absolute_effect_checks": 7,
-        "result": "source values and NNT/NNH arithmetic verified; no correction required; global page audit remains incomplete"
+        "result": "No additional correction to the four pages' existing endpoint-specific NNT/NNH values. CheckMate 816 dated context updated using AATS 2026; cervical ESMO 2026 references rechecked. Global page-by-page clinical audit remains incomplete; cumulative unique manual audit remains 14/460."
       }
     },
     {
@@ -6843,6 +6843,48 @@
       "action": "Retrieve the outcome-visual-audit artifact and compare its page-level dated-context IDs with every open queue item; close or merge only after page-by-page source/context verification.",
       "next_action": "Reconcile the 49-versus-53 discrepancy; keep both counts visible until the exact four records are identified.",
       "verification": "Workflow job log inspected directly; static count 49 confirmed. Queue summary count 53 confirmed. No clinical review items bulk-closed."
+    },
+    {
+      "issue_id": "dated-context-atomic",
+      "trial_id": "atomic",
+      "trial": "ATOMIC",
+      "path": "trial-pages/atomic/index.html",
+      "category": "dated_current_practice_context",
+      "severity": "low",
+      "evidence": "2026-11-30 Outcome visualization audit found the canonical ATOMIC page lacks an explicitly dated current-practice section. Page and primary DOI/registry links were re-read; FDA approval dated 2026-10-08 is recorded in the roster, but current guideline context is not yet mapped.",
+      "action": "Review the latest official colon-cancer guideline or complete accessible guideline summary; add a concise dated context with exact source/version and recommendation only when directly checked. Keep NCCN mapping separate if the full reference list is inaccessible.",
+      "status": "open",
+      "created_on": "2026-11-30",
+      "last_reviewed_on": "2026-11-30",
+      "next_action": "Check current NCCN Colon Cancer guideline/version and accessible ASCO/ESMO alternatives; do not infer NCCN references."
+    },
+    {
+      "issue_id": "dated-context-e4512",
+      "trial_id": "e4512",
+      "trial": "ECOG-ACRIN E4512 / ALCHEMIST-ALK",
+      "path": "trial-pages/e4512/index.html",
+      "category": "dated_current_practice_context",
+      "severity": "low",
+      "evidence": "2026-11-30 Outcome visualization audit found the canonical E4512 page lacks an explicitly dated current-practice section. Primary DOI 10.1016/S2213-2600(26)00192-X, PMID 42641639 and registry NCT02201992 are present; current guideline context not verified.",
+      "action": "Review the latest official early-stage NSCLC guideline/consensus for adjuvant ALK-directed therapy; add a dated context that distinguishes negative E4512 results from the positive ALINA evidence. Do not infer NCCN references.",
+      "status": "open",
+      "created_on": "2026-11-30",
+      "last_reviewed_on": "2026-11-30",
+      "next_action": "Check AATS 2026 and current NCCN NSCLC references for adjuvant ALK therapy; map exact citations only."
+    },
+    {
+      "issue_id": "nccn-mapping-checkmate-816-2026-11-30",
+      "trial_id": "checkmate-816",
+      "trial": "CheckMate 816",
+      "path": "trial-pages/checkmate-816/index.html",
+      "category": "nccn_guideline_mapping",
+      "severity": "low",
+      "evidence": "NCCN NSCLC v4.2026 metadata is available but the complete current guideline/reference list was not retrievable on 2026-11-30. AATS 2026 revised consensus and ASCO/IASLC alternatives were checked and explicitly labelled non-NCCN.",
+      "action": "When the complete official NCCN NSCLC v4.2026 guideline/reference list becomes accessible, map CheckMate 816 to the exact section, reference number and recommendation context/category. Do not infer these from ASCO, IASLC or secondary sources.",
+      "status": "open",
+      "created_on": "2026-11-30",
+      "last_reviewed_on": "2026-11-30",
+      "next_action": "Retry official NCCN guideline portal or complete NCCN-authored Insights reference list; keep NCCN provenance unverified until exact citation is visible."
     }
   ],
   "resolved_items": [
@@ -8536,6 +8578,45 @@
       "deployment_verified": false,
       "report_path": "data/daily-reports/2026-11-30-morning.json",
       "daily_evidence_path": "data/daily-evidence-2026-11-30-morning.json"
+    },
+    {
+      "run_date": "2026-11-30",
+      "cycle": "morning-continuation-2",
+      "timestamp": "2026-11-30T08:32:16+05:30",
+      "branch": "atlas-batch/2026-11-27-am",
+      "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+      "branch_head_before": "63cf338c1ed1698e007216b8098688d99ec66823",
+      "existing_main_pages_re_read": 4,
+      "pages_manually_re_read": [
+        "checkmate-816",
+        "keynote-a18",
+        "lacc",
+        "shape"
+      ],
+      "active_batch_candidates_duplicate_reconciled": 30,
+      "prior_daily_evidence_files_scanned": 44,
+      "new_candidates_screened": 0,
+      "new_unique_candidates": 0,
+      "duplicates_found": 0,
+      "source_verified_staged_pages": 7,
+      "partial_review_pages": 7,
+      "held_full_extraction": 16,
+      "page_repairs": 1,
+      "repair_items_opened": 3,
+      "repair_items_closed": 0,
+      "queue_open_items_after_update": 254,
+      "queue_resolved_items": 82,
+      "dated_context_page_flags": 49,
+      "dated_context_queue_open": 57,
+      "visual_markup_review": "four actual canonical pages; seven endpoint-specific NNT/NNH values checked",
+      "nccn_access": "official full guideline/reference list not retrievable; no NCCN citation inferred",
+      "browser_rendered_qa": false,
+      "local_validator": "not run — no local checkout",
+      "pr_opened": false,
+      "merged": false,
+      "deployment_verified": false,
+      "report_path": "data/daily-reports/2026-11-30-morning-continuation-2.json",
+      "daily_evidence_path": "data/daily-evidence-2026-11-30-morning-continuation-2.json"
     }
   ],
   "previous_partial_runs": [
@@ -8657,29 +8738,34 @@
     "blocker": "Active 30-page branch remains unreleased; 16 source-extraction holds and 7 partial reviews remain. Local checkout/validator and browser-rendered QA unavailable.",
     "next_action": "Complete active-batch primary-source extraction and visual QA; run the local validator in a network-enabled checkout; open a PR only after exactly 30 release-ready pages."
   },
-  "last_updated": "2026-11-30T08:04:48+05:30",
-  "last_run": "2026-11-30-morning",
+  "last_updated": "2026-11-30T08:32:16+05:30",
+  "last_run": "2026-11-30-morning-continuation-2",
   "generated_at": "2026-11-30T08:04:48+05:30",
   "summary": {
-    "open_items": 251,
+    "open_items": 254,
     "resolved_items": 82,
     "note": "250 records in open_items: 199 status=open, 42 held, 9 resolved_on_branch; 82 historical resolved_items.",
     "release_holds_in_active_batch": 16,
     "release_holds_in_last_merged_batch": 4,
-    "dated_context_items_open": 53,
-    "last_run_note": "2026-11-30 morning: no new candidate discovery because the serialized 30-page batch remains unresolved; 30 staged candidates reconciled against 44 prior daily-evidence files, main roster/page/archive/ToD, DOI and registry; zero duplicate matches; four production pages source-checked; no clinical items closed.",
-    "last_updated": "2026-11-30T08:04:48+05:30",
+    "dated_context_items_open": 57,
+    "last_run_note": "2026-11-30 morning continuation: re-read four production pages and primary records; visually inspected actual CSS bar/metric markup and seven endpoint-specific NNT/NNH values. Updated CheckMate 816 dated context with the 2026 AATS revised consensus; added separate NCCN mapping follow-up. Opened missing dated-context tasks for ATOMIC and E4512. Reconciled 49 page-level audit flags versus the stale 53 queue summary. Reconciled all 30 staged candidates against main and 44 prior daily-evidence files: zero duplicate matches; 7 source-verified, 7 partial, 16 held; zero new candidates selected and zero uploads. No clinical queue items closed.",
+    "last_updated": "2026-11-30T08:32:16+05:30",
     "last_reviewed_on": "2026-11-30",
-    "release_gate_status": "INCOMPLETE: 30 unique pages are staged on atlas-batch/2026-11-27-am; 16 full-extraction holds and 7 partial reviews remain. GitHub Actions strict trial release validator and outcome visualization audit passed on current branch head 2a01cfae; local invocation, browser-rendered QA, PR checks, merge and production deployment are not verified.",
-    "missing_dated_context_count": 53,
+    "release_gate_status": "INCOMPLETE: active 30-page batch remains on atlas-batch/2026-11-27-am; 7 source-verified, 7 partial and 16 held; remote static validator/audit previously passed but must be rerun after this page update; local validator, browser-rendered QA, PR, merge and production deployment are not verified.",
+    "missing_dated_context_count": 49,
     "global_audit_complete": false,
     "status_counts": {
-      "open": 200,
-      "held": 42,
-      "resolved_on_branch": 9
-    }
+      "open": 203,
+      "resolved_on_branch": 9,
+      "held": 42
+    },
+    "dated_context_items_resolved_on_branch": 4,
+    "dated_context_shared_anchor_records": 7,
+    "separate_guideline_freshness_tasks": 1,
+    "previous_reported_dated_context_count": 53,
+    "dated_context_reconciliation": "The earlier 53 count equals the 49 canonical page destinations in the 2026-11-30 audit artifact plus four dated-context tasks already resolved_on_branch (CheckMate 816, KEYNOTE-A18, LACC and SHAPE). Seven additional queue records (HILUS, LUSTRE, ROSEL, RTOG-0813, SPACE, STARS-Randomized and SUNSET) share the single lung-sabr-definitions page represented by CHISEL in the page-level audit; one separate EVERA guideline-freshness task is not a page-level visualization flag. ATOMIC and E4512 were the two page-level gaps missing from the queue and are now opened."
   },
-  "updated_on": "2026-11-30T08:04:48+05:30",
+  "updated_on": "2026-11-30T08:32:16+05:30",
   "last_run_date": "2026-11-30",
   "last_run_cycle": "morning",
   "last_partial_review": {
@@ -8710,9 +8796,10 @@
     "keynote-a18",
     "lacc",
     "shape",
-    "active 30-page batch identity and duplicate reconciliation",
-    "repository path/index reconciliation"
+    "atomic",
+    "e4512",
+    "30 active-batch candidate identities"
   ],
-  "last_partial_review_note": "Reconciled all 30 active-batch roster IDs against main roster, page paths, aliases, primary DOI, registry IDs and prior daily-evidence files; no main-roster/page/archive/ToD duplicate found. Re-read four flagged production pages and primary sources. Full recursive clinical audit and browser-rendered QA remain incomplete.",
+  "last_partial_review_note": "Four previously audited production pages were re-read with their primary publications and actual visible outcome markup. One existing page context update was staged on this branch. ATOMIC and E4512 page-level dated-context gaps were added to the queue. No items were closed; full 460-page clinical audit remains incomplete.",
   "last_reviewed_on": "2026-11-30"
 }
