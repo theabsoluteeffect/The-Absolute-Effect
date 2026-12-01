@@ -255,10 +255,11 @@
       "qol": "No mature PRO result verified in the primary publication; confirm whether collected in protocol/supplement.",
       "nnt_nnh_review": "Draft NNT 4 for 12-mo EFS: absolute difference 26.5 percentage points; ceil(1/0.265)=4.",
       "primary_publication": {
-        "title": "Neoadjuvant Ipilimumab and Nivolumab in Resectable Stage III Melanoma",
+        "title": "Neoadjuvant Nivolumab and Ipilimumab in Resectable Stage III Melanoma",
         "doi": "10.1056/NEJMoa2402604",
         "pmid": "38828984",
-        "publication_date": "2024-06-02"
+        "publication_date": "2024-06-02",
+        "issue_date": "2024-11-07"
       },
       "registry_id": "NCT04949113",
       "source_urls": [
@@ -282,8 +283,15 @@
         "disposition": "new unique; held"
       },
       "disposition": "held",
-      "hold_reason": "The existing draft has headline EFS/MPR and toxicity figures, but the primary full article/supplement and registry protocol were not directly retrievable in this run. Response-adapted postoperative treatment, surgery timing, complete grade 3–5 safety and denominator reconciliation remain incomplete; primary-source verification must be repeated before release.",
-      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+      "hold_reason": "The existing draft has headline EFS/MPR and toxicity figures, but the primary full article/supplement and registry protocol were not directly retrievable in this run. Response-adapted postoperative treatment, surgery timing, complete grade 3–5 safety and denominator reconciliation remain incomplete; primary-source verification must be repeated before release. Exact primary-title correction: the staged draft reversed the drug order; PubMed confirms 'Neoadjuvant Nivolumab and Ipilimumab in Resectable Stage III Melanoma'. Correct page/roster primary_title before any release.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged.",
+      "primary_title_verification": {
+        "verified_title": "Neoadjuvant Nivolumab and Ipilimumab in Resectable Stage III Melanoma",
+        "doi": "10.1056/NEJMoa2402604",
+        "pmid": "38828984",
+        "source": "PubMed",
+        "status": "exact match after correcting the draft title order"
+      }
     },
     {
       "trial_id": "swog-s1801",
@@ -301,10 +309,11 @@
       "qol": "No numerical PRO table verified in primary report or accessible supplement.",
       "nnt_nnh_review": "Draft NNT 5 for 2-y EFS: 23 percentage-point landmark difference; ceil(1/0.23)=5. The 3-y update is an abstract and should be separately labelled.",
       "primary_publication": {
-        "title": "Neoadjuvant–Adjuvant or Adjuvant-Only Pembrolizumab in Advanced Melanoma",
+        "title": "Neoadjuvant-Adjuvant or Adjuvant-Only Pembrolizumab in Advanced Melanoma",
         "doi": "10.1056/NEJMoa2211437",
         "pmid": "36856617",
-        "publication_date": "2023-04-27"
+        "publication_date": "2023-03-02",
+        "issue_date": "2023-03-02"
       },
       "registry_id": "NCT03698019",
       "source_urls": [
@@ -394,7 +403,8 @@
         "title": "Randomized Trial of Cytoreductive Surgery for Relapsed Ovarian Cancer",
         "doi": "10.1056/NEJMoa2103294",
         "pmid": "34874631",
-        "publication_date": "2021-11-25"
+        "publication_date": "2021-12-02",
+        "online_publication_date": "2021-11-25"
       },
       "registry_id": "NCT01166737",
       "source_urls": [

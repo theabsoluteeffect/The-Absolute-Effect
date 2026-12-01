@@ -259,7 +259,8 @@
       "DESKTOP III": "median OS/PFS alone",
       "OVHIPEC-1": "median outcomes only in draft; 3-year landmark requires endpoint/denominator reconciliation"
     },
-    "visual_status": "Static chart/status markup present in staged draft pages; browser-rendered QA not completed."
+    "visual_status": "Static chart/status markup present in staged draft pages; browser-rendered QA not completed.",
+    "note": "NNT arithmetic reviewed; browser rendering still unverified. NRG 48-month OS NNT is based on a non-peer-reviewed NRG release. AURELIA PRO NNT is a potential secondary endpoint but is not yet structured in the draft."
   },
   "release_gate": {
     "local_strict_validator": "not run; no ten-candidate release-ready batch",
@@ -282,6 +283,7 @@
     "main_branch_modified": false
   },
   "next_actions": [
+    "Correct NADINA primary_title on the staged canonical page/roster; its current draft reverses the drug order relative to PubMed.",
     "Resolve the strict release-validator 30-versus-10 batch-size mismatch and test legacy and 10-study batches.",
     "Retrieve full primary supplementary appendices, protocols and registry histories for the ten held trials; reconcile all safety, dose exposure, discontinuation and PRO data.",
     "Correct each staged draft page, including quantitative PRO for AURELIA, surgical outcomes for CheckMate 77T, and follow-up maturity labels for NRG-GY018, SWOG S1801 and OVHIPEC-1.",
@@ -294,5 +296,27 @@
     "remaining_by_roster_proxy": 533,
     "fully_reaudited_unique_underlying_count": null,
     "note": "467 is the live roster entry count; full alias-level clinical audit of all underlying studies is not complete."
-  }
+  },
+  "source_identity_corrections": [
+    {
+      "trial": "NADINA",
+      "issue": "staged draft reversed nivolumab/ipilimumab order in primary_title",
+      "correct_title": "Neoadjuvant Nivolumab and Ipilimumab in Resectable Stage III Melanoma",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38828984/",
+      "status": "logged as open page/roster correction"
+    },
+    {
+      "trial": "SWOG S1801",
+      "issue": "publication date corrected to PubMed publication date",
+      "publication_date": "2023-03-02",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36856617/"
+    },
+    {
+      "trial": "DESKTOP III",
+      "issue": "publication date clarified; PubMed issue date and online date retained separately",
+      "publication_date": "2021-12-02",
+      "online_publication_date": "2021-11-25",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34874631/"
+    }
+  ]
 }
