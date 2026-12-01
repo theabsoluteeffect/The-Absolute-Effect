@@ -42,7 +42,8 @@
     "historical_trial_of_the_day_files_checked": 12,
     "historical_trial_of_the_day_matches": 0,
     "prior_daily_evidence_files_compared_in_persisted_ledger": 44,
-    "note": "Current and previous ToD plus all 12 dated historical ToD JSON records were checked this run. Persisted backlog duplicate audit records comparison against 44 prior daily-evidence files; current main roster, page tree, archive and index were independently reconciled."
+    "note": "Current and previous ToD plus all 12 dated historical ToD JSON records were checked this run. Persisted backlog duplicate audit records comparison against 44 prior daily-evidence files; current main roster, page tree, archive and index were independently reconciled.",
+    "roster_entries": 467
   },
   "repair_queue": {
     "open": 164,
@@ -295,11 +296,13 @@
     "After this final backlog slot, begin held-candidate remediation or resume systematic NCCN discovery; do not re-screen the same 30 candidates as new."
   ],
   "cumulative_progress": {
-    "main_roster_entries": 467,
-    "roster_proxy_progress": "467/1000",
-    "remaining_by_roster_proxy": 533,
+    "roster_entries": 467,
+    "canonical_page_targets": 460,
+    "provisional_unique_study_proxy": 460,
+    "provisional_progress": "460/1000",
+    "remaining_by_canonical_target": 540,
     "fully_reaudited_unique_underlying_count": null,
-    "note": "467 is the live roster entry count; full alias-level clinical audit of all underlying studies is not complete."
+    "note": "Use 460 canonical page targets as the conservative proxy, not 467 roster entries. Seven additional roster records are alias/path variants. A full underlying-study alias audit remains incomplete, so the exact unique-study count is not claimed."
   },
   "source_identity_corrections": [
     {
