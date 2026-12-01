@@ -1390,7 +1390,37 @@
     "canonical_page_files_including_redirect": 461,
     "sitemap_trial_urls": 461,
     "last_batch_commit": "2989131abdf85395efba2c1c5bb13a6fb4a8e07d",
-    "last_batch_metadata_commit": "25c43365d9cdc2d89e5adde7f6af2fdda2499972"
+    "last_batch_metadata_commit": "25c43365d9cdc2d89e5adde7f6af2fdda2499972",
+    "latest_structural_reconciliation_2026_12_01": {
+      "checked_on": "2026-12-01",
+      "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+      "scope": "Structural reconciliation only; not full clinical page audit.",
+      "roster_entries": 467,
+      "unique_trial_ids": 467,
+      "unique_roster_page_targets": 460,
+      "page_index_files": 461,
+      "redirect_only_unrostered_stub": "trial-pages/rosel/index.html",
+      "shared_anchor_entries": 7,
+      "roster_targets_missing": 0,
+      "canonical_pages_missing_from_roster": 0,
+      "index_unique_links": 468,
+      "roster_paths_missing_from_index": 0,
+      "archive_entries": 16,
+      "archive_entries_missing_from_roster": 0,
+      "daily_evidence_files_on_main": 30,
+      "tod_history_files": 14,
+      "current_tod": "PANKU-Esophagus01 (2026-11-17)",
+      "previous_tod": "GemX (2026-11-08)",
+      "manual_page_reviews": [
+        "checkmate-816",
+        "keynote-a18",
+        "lacc",
+        "shape"
+      ],
+      "full_canonical_page_clinical_audit_complete": false,
+      "browser_rendered_qa_complete": false,
+      "note": "Four named pages are rostered/indexed. Seven visual/reference items manually resolved; four dated-context tasks remain open. ROSEL is a redirect-only stub."
+    }
   },
   "trials": [
     {
@@ -10992,7 +11022,7 @@
       "release_qa_status": "corrected_primary_source_reviewed"
     }
   ],
-  "last_updated": "2026-11-17",
+  "last_updated": "2026-12-01",
   "batch_date": "2026-11-17",
   "permanent_trial_pages_count_definition": "Unique roster page paths after stripping anchor fragments; shared-anchor studies count as separate underlying trials but share one canonical page. Redirect-only ROSEL wrapper is excluded.",
   "active_batch": {
@@ -11062,5 +11092,19 @@
     },
     "status": "30 unique new-to-main trial pages staged; all 30 release-ready pending strict validator and PR checks",
     "updated_at": "2026-11-17T17:37:17.330Z"
+  },
+  "latest_run": {
+    "run_id": "2026-12-01-am",
+    "branch": "atlas-batch/2026-12-01-am",
+    "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "screened": 10,
+    "new_unique": 10,
+    "duplicates": 0,
+    "held": 10,
+    "published": 0,
+    "cumulative_roster_trial_ids": 467,
+    "target_unique_studies": 1000,
+    "remaining_by_roster_count": 533,
+    "status": "INCOMPLETE — data/queue/audit updates only; no trial page passed the 10-case gate."
   }
 }
