@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-01-pm",
+  "run_timestamp": "2026-12-01T19:01:18+05:30",
+  "cycle": "evening",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+  "working_branch": "atlas-batch/2026-12-01-pm",
+  "backlog_source_branch": "atlas-batch/2026-11-27-am",
+  "backlog_slot": 3,
+  "backlog_total": 30,
+  "slot_target": 10,
+  "screened": 10,
+  "new_unique": 10,
+  "duplicates": 0,
+  "held": 10,
+  "rejected": 0,
+  "published": 0,
+  "candidates": [
+    {
+      "trial_id": "nrg-gy018",
+      "trial": "NRG-GY018",
+      "site": "Endometrial carcinoma",
+      "setting": "Primary advanced or recurrent; first-line systemic therapy",
+      "study_design": "Phase III, double-blind, placebo-controlled randomised trial; dMMR and pMMR cohorts analysed separately",
+      "population": "816 enrolled; dMMR efficacy n=225 and pMMR efficacy n=588; safety populations dMMR n=215 and pMMR n=550",
+      "intervention": "Pembrolizumab 200 mg IV q3w + paclitaxel 175 mg/m² + carboplatin AUC 5 for 6 cycles, then pembrolizumab 400 mg IV q6w for up to 14 maintenance cycles",
+      "comparator": "Placebo + the same carboplatin/paclitaxel and maintenance schedule",
+      "primary_endpoint": "Investigator-assessed PFS in each MMR cohort",
+      "follow_up": "Initial primary analysis; median follow-up about 12 months dMMR and 7.9 months pMMR; later OS update is non-peer-reviewed NRG/ASCO 2026 material",
+      "key_efficacy": "dMMR 12-mo PFS 74% vs 38%, HR 0.30 (95% CI 0.19–0.48), p<0.001; pMMR median PFS 13.1 vs 8.7 mo, HR 0.54 (95% CI 0.41–0.71), p<0.001. NRG 2026 release: 48-mo dMMR OS 79% vs 60%, HR 0.56 (95% CI 0.34–0.92); pMMR median OS 44.4 vs 35.1 mo, HR/p not supplied.",
+      "key_grade3_5_toxicity": "Grade ≥3 all-cause AEs: dMMR 69/109 (63.3%) vs 50/106 (47.2%); pMMR 152/276 (55.1%) vs 124/274 (45.3%). Grade 5: dMMR 1 vs 2; pMMR 6 vs 2.",
+      "qol": "FACT-En-TOI, FACT-GOG Neurotoxicity, PROMIS-Fatigue, PROMIS-Physical Function and treatment-distress assessed in pMMR cohort; numerical domain report not yet reconciled. No dMMR PRO assessment.",
+      "nnt_nnh_review": "Draft NNT 3 for 12-mo dMMR PFS (36-point KM difference). Draft NNT 6 for 48-mo dMMR OS is based on a 2026 NRG press release and must be labelled exploratory/non-peer-reviewed or omitted pending abstract reconciliation.",
+      "primary_publication": {
+        "title": "Pembrolizumab plus Chemotherapy in Advanced Endometrial Cancer",
+        "doi": "10.1056/NEJMoa2302312",
+        "pmid": "36972022",
+        "publication_date": "2023-03-27"
+      },
+      "registry_id": "NCT03914612",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2302312",
+        "https://pubmed.ncbi.nlm.nih.gov/36972022/",
+        "https://clinicaltrials.gov/study/NCT03914612",
+        "https://www.nrgoncology.org/Home/News/Post/addition-of-immunotherapy-continues-to-show-survival-benefit-in-prolonged-follow-up-in-nrg-oncology-trial-for-primary-advanced-stage-or-recurrent-endometrial-cancer/",
+        "https://doi.org/10.1200/JCO.2026.44.16_suppl.5502"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary identity and key PFS data are verified, but the NEJM protocol/appendix and numerical PRO report were not accessible/reconciled in this run. The 2026 OS estimates are from an official NRG release, not a peer-reviewed follow-up; the associated ASCO abstract was not readable. Full dose exposure, discontinuation and grade 3–5 table reconciliation plus browser QA remain open.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "checkmate-77t",
+      "trial": "CheckMate 77T",
+      "site": "Resectable non-small-cell lung cancer",
+      "setting": "Perioperative neoadjuvant chemoimmunotherapy and adjuvant nivolumab",
+      "study_design": "Phase III, double-blind, placebo-controlled randomised trial",
+      "population": "461 randomised patients with resectable stage IIA–IIIB NSCLC; EGFR/ALK-driven tumours excluded from intended population",
+      "intervention": "Nivolumab 360 mg IV q3w with platinum-doublet chemotherapy for 4 cycles, surgery, then nivolumab 480 mg IV q4w for up to 13 cycles",
+      "comparator": "Placebo + the same neoadjuvant platinum-doublet chemotherapy, surgery and adjuvant placebo",
+      "primary_endpoint": "Event-free survival (disease progression/recurrence, abandoned surgery or death)",
+      "follow_up": "Prespecified interim analysis; median follow-up 25.4 months; OS immature",
+      "key_efficacy": "18-mo EFS 70.2% vs 50.0%, HR 0.58 (97.36% CI 0.42–0.81), p<0.001; pCR 25.3% vs 4.7% (OR 6.64, 95% CI 3.40–12.97); MPR 35.4% vs 12.1% (OR 4.01, 95% CI 2.48–6.49).",
+      "key_grade3_5_toxicity": "Grade 3–4 treatment-related AEs 32.5% vs 25.2%. Grade 5 surgery-related AEs 3 (1.7%) vs 1 (0.6%), judged unrelated to trial treatment; AEs delaying surgery 3.5% vs 2.2%, cancelling surgery 3.1% vs 1.7%.",
+      "qol": "Numerical PRO/functional recovery tables not verified in the primary report or accessible supplement during this run.",
+      "nnt_nnh_review": "Draft 18-mo EFS landmark NNT 5 (20.2 percentage-point difference); do not interpret as lifetime NNT.",
+      "primary_publication": {
+        "title": "Perioperative Nivolumab in Resectable Lung Cancer",
+        "doi": "10.1056/NEJMoa2311926",
+        "pmid": "38749033",
+        "publication_date": "2024-05-16"
+      },
+      "registry_id": "NCT04025879",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2311926",
+        "https://pubmed.ncbi.nlm.nih.gov/38749033/",
+        "https://clinicaltrials.gov/study/NCT04025879",
+        "https://ascopubs.org/doi/10.1200/EDBK-26-519336"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary EFS/pCR and headline toxicity verified, but the NEJM supplement/protocol was inaccessible. Exact randomisation strata, complete grade 3–5 safety, adjuvant-treatment completion, surgical denominators and any PRO data require reconciliation before release.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "caravaggio",
+      "trial": "CARAVAGGIO",
+      "site": "Cancer-associated venous thromboembolism",
+      "setting": "Acute symptomatic or incidental proximal DVT/PE in active cancer",
+      "study_design": "Phase III, open-label, randomised non-inferiority trial with blinded central outcome adjudication",
+      "population": "1,170 randomised; modified intention-to-treat efficacy population n=1,155; active cancer with symptomatic/incidental proximal DVT or PE",
+      "intervention": "Apixaban 10 mg orally twice daily for 7 days, then 5 mg twice daily for 6 months",
+      "comparator": "Dalteparin 200 IU/kg SC daily for month 1, then 150 IU/kg daily for months 2–6",
+      "primary_endpoint": "Objectively confirmed recurrent VTE during 6-month treatment; major bleeding principal safety endpoint",
+      "follow_up": "6-month treatment and follow-up",
+      "key_efficacy": "Recurrent VTE 32/576 (5.6%) vs 46/579 (7.9%); HR 0.63 (95% CI 0.37–1.07); p<0.001 for non-inferiority; superiority p≈0.09. Major bleeding 22/576 (3.8%) vs 23/579 (4.0%); HR 0.82 (95% CI 0.40–1.69), p=0.60. Clinically relevant non-major bleeding 52/576 (9.0%) vs 35/579 (6.0%).",
+      "key_grade3_5_toxicity": "CRNMB was numerically higher with apixaban; full grade 3–5 treatment-emergent AE table and attribution require supplement review.",
+      "qol": "No validated QoL endpoint verified in primary report; confirm protocol/supplement before stating not collected.",
+      "nnt_nnh_review": "No NNT/NNH for primary endpoint: non-inferiority was demonstrated, superiority was not; CRNMB difference is not a proven harm excess.",
+      "primary_publication": {
+        "title": "Apixaban for the Treatment of Venous Thromboembolism Associated with Cancer",
+        "doi": "10.1056/NEJMoa1915103",
+        "pmid": "32223112",
+        "publication_date": "2020-04-23"
+      },
+      "registry_id": "NCT03045406",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa1915103",
+        "https://pubmed.ncbi.nlm.nih.gov/32223112/",
+        "https://clinicaltrials.gov/study/NCT03045406",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa1915103"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary efficacy and bleeding outcomes are verified, but the NEJM supplement/protocol was not accessible. Full grade 3–5 AE, CRNMB site-specific, dose interruption/discontinuation and treatment exposure tables remain unverified; PRO collection status requires confirmation.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "api-cat",
+      "trial": "API-CAT",
+      "site": "Cancer-associated venous thromboembolism",
+      "setting": "Extended anticoagulation after at least 6 months of initial treatment",
+      "study_design": "Phase III, double-blind, randomised non-inferiority trial",
+      "population": "1,766 randomised patients with active cancer and proximal DVT/PE after ≥6 months of anticoagulation; 866 reduced-dose and 900 full-dose",
+      "intervention": "Apixaban 2.5 mg orally twice daily for 12 months",
+      "comparator": "Apixaban 5 mg orally twice daily for 12 months",
+      "primary_endpoint": "Centrally adjudicated fatal/nonfatal recurrent VTE; clinically relevant bleeding key secondary endpoint",
+      "follow_up": "Median treatment duration 11.8 months; 12-month extended-treatment period",
+      "key_efficacy": "Recurrent VTE 18/866 (2.1%) vs 24/900 (2.8%); adjusted sub-HR 0.76 (95% CI 0.41–1.41), p=0.001 for non-inferiority. Clinically relevant bleeding 102/866 (12.1%) vs 136/900 (15.6%); adjusted sub-HR 0.75 (95% CI 0.58–0.97), p=0.03. Mortality 17.7% vs 19.6%; HR 0.96 (95% CI 0.86–1.06).",
+      "key_grade3_5_toxicity": "Major bleeding and grade 3–5 AE detail, treatment interruption and discontinuation need supplement-level extraction.",
+      "qol": "No QoL outcome verified in the primary report; confirm supplement/protocol before final wording.",
+      "nnt_nnh_review": "Draft NNT 29 for 12-mo clinically relevant bleeding reduction: absolute reduction 3.5 percentage points (15.6–12.1); ceil(1/0.035)=29. This is a secondary safety endpoint, not the primary VTE endpoint.",
+      "primary_publication": {
+        "title": "Extended Reduced-Dose Apixaban for Cancer-Associated Venous Thromboembolism",
+        "doi": "10.1056/NEJMoa2416112",
+        "pmid": "40162636",
+        "publication_date": "2025-03-29"
+      },
+      "registry_id": "NCT03692065",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2416112",
+        "https://pubmed.ncbi.nlm.nih.gov/40162636/",
+        "https://clinicaltrials.gov/study/NCT03692065",
+        "https://www.acc.org/latest-in-cardiology/journal-scans/2025/03/24/16/30/sat-930am-api-cat-acc-2025",
+        "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/07/20/14/38/API-CAT-Analysis"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary non-inferiority and bleeding estimates are verified, but full NEJM appendix/protocol and grade 3–5 safety, major-bleeding, dose interruption/discontinuation and subgroup tables were not retrieved. Browser-rendered visualization QA remains outstanding.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "hokusai-vte-cancer",
+      "trial": "Hokusai VTE Cancer",
+      "site": "Cancer-associated venous thromboembolism",
+      "setting": "Acute cancer-associated VTE; 6–12 months anticoagulation",
+      "study_design": "Phase III, open-label, randomised non-inferiority trial",
+      "population": "1,050 randomised; modified intention-to-treat n=1,046; active cancer with acute symptomatic/incidental VTE",
+      "intervention": "Edoxaban 60 mg orally once daily after ≥5 days LMWH; reduce to 30 mg for protocol-defined low weight, renal impairment or P-gp inhibitor criteria",
+      "comparator": "Dalteparin 200 IU/kg SC daily for month 1, then 150 IU/kg daily for months 2–12",
+      "primary_endpoint": "Composite recurrent VTE or major bleeding through 12 months after randomisation",
+      "follow_up": "Treatment 6–12 months; median duration 211 days edoxaban vs 184 days dalteparin",
+      "key_efficacy": "Composite 67/522 (12.8%) vs 71/524 (13.5%); HR 0.97 (95% CI 0.70–1.36); p=0.006 for non-inferiority, p=0.87 superiority. Recurrent VTE 41/522 (7.9%) vs 59/524 (11.3%); risk difference −3.4 pp (95% CI −7.0 to 0.2). Major bleeding 36/522 (6.9%) vs 21/524 (4.0%); risk difference +2.9 pp (95% CI 0.1–5.6).",
+      "key_grade3_5_toxicity": "Major bleeding excess was concentrated in GI cancer; full grade 3–5 AE and discontinuation tables not extracted. At least 80% prescribed treatment received before permanent discontinuation: 85.6% vs 88.7%.",
+      "qol": "No QoL endpoint verified in primary report; protocol/supplement status needs confirmation.",
+      "nnt_nnh_review": "No NNT/NNH: treatment exposure varied 6–12 months and median exposure differed; do not convert cumulative bleeding difference into fixed-horizon NNH.",
+      "primary_publication": {
+        "title": "Edoxaban for the Treatment of Cancer-Associated Venous Thromboembolism",
+        "doi": "10.1056/NEJMoa1711948",
+        "pmid": "29231094",
+        "publication_date": "2018-02-15"
+      },
+      "registry_id": "NCT02073682",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa1711948",
+        "https://pubmed.ncbi.nlm.nih.gov/29231094/",
+        "https://clinicaltrials.gov/study/NCT02073682",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa1711948"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary composite, recurrent VTE and major-bleeding estimates are verified, but complete NEJM supplement/protocol, AE event-level data and discontinuation reasons remain unavailable. Need reconcile exact fixed-time risk estimands and cancer-site safety before release.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "nadina",
+      "trial": "NADINA",
+      "site": "Cutaneous melanoma",
+      "setting": "Resectable macroscopic stage III; neoadjuvant response-adapted therapy",
+      "study_design": "Phase III, open-label, randomised trial",
+      "population": "423 patients with resectable macroscopic stage III melanoma and clinically detectable nodal disease",
+      "intervention": "Two neoadjuvant cycles ipilimumab 1 mg/kg + nivolumab 3 mg/kg q3w, then surgery; postoperative therapy response-adapted, with no adjuvant therapy for MPR and protocol-directed adjuvant therapy for lesser response",
+      "comparator": "Immediate surgery followed by adjuvant nivolumab 480 mg IV q4w for up to 12 cycles",
+      "primary_endpoint": "Event-free survival",
+      "follow_up": "Primary analysis; median follow-up approximately 9.9 months; long-term survival immature at initial report",
+      "key_efficacy": "12-mo EFS 83.7% vs 57.2%; HR 0.32 (99.9% CI 0.15–0.66), p<0.001. MPR in 59.0%; 12-mo RFS in MPR group 95.1%.",
+      "key_grade3_5_toxicity": "Grade ≥3 systemic treatment-related AEs 29.7% vs 14.7%; complete immune, surgical and grade 5 event table not extracted.",
+      "qol": "No mature PRO result verified in the primary publication; confirm whether collected in protocol/supplement.",
+      "nnt_nnh_review": "Draft NNT 4 for 12-mo EFS: absolute difference 26.5 percentage points; ceil(1/0.265)=4.",
+      "primary_publication": {
+        "title": "Neoadjuvant Ipilimumab and Nivolumab in Resectable Stage III Melanoma",
+        "doi": "10.1056/NEJMoa2402604",
+        "pmid": "38828984",
+        "publication_date": "2024-06-02"
+      },
+      "registry_id": "NCT04949113",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2402604",
+        "https://pubmed.ncbi.nlm.nih.gov/38828984/",
+        "https://clinicaltrials.gov/study/NCT04949113",
+        "https://onco.cc/trials/nadina/",
+        "https://onco.globaloutcomes.press/key-papers/paper-nadina-nejm-2024/",
+        "https://kolpulse.com/kol-pulse-trial-profile-nadina"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "The existing draft has headline EFS/MPR and toxicity figures, but the primary full article/supplement and registry protocol were not directly retrievable in this run. Response-adapted postoperative treatment, surgery timing, complete grade 3–5 safety and denominator reconciliation remain incomplete; primary-source verification must be repeated before release.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "swog-s1801",
+      "trial": "SWOG S1801",
+      "site": "Cutaneous melanoma",
+      "setting": "Resectable stage IIIB–IVC; neoadjuvant-adjuvant versus adjuvant-only pembrolizumab",
+      "study_design": "Phase II, open-label, randomised trial",
+      "population": "313 patients with clinically detectable, resectable stage IIIB–IVC melanoma; 154 neoadjuvant-adjuvant and 159 adjuvant-only",
+      "intervention": "Pembrolizumab 200 mg IV q3w for 3 preoperative doses, surgery, then 15 adjuvant doses",
+      "comparator": "Surgery followed by 18 doses pembrolizumab 200 mg IV q3w",
+      "primary_endpoint": "Event-free survival",
+      "follow_up": "Primary analysis median follow-up 14.7 months; 2-year EFS landmark; 3-year update presented in 2025 conference abstract",
+      "key_efficacy": "2-y EFS 72% vs 49%, p=0.004; HR about 0.58 (95% CI 0.39–0.87). 2025 update at median 44 mo: 3-y EFS 68% vs 55%, HR 0.67 (95% CI 0.47–0.94); 3-y OS 84% vs 73%, HR 0.65 (95% CI 0.42–1.02), not statistically significant.",
+      "key_grade3_5_toxicity": "Grade ≥3 treatment-related AEs 12% vs 14% in primary report; 2025 follow-up reported grade 3–4 toxicity 20% vs17% and one grade 5 myocarditis in adjuvant-only arm.",
+      "qol": "No numerical PRO table verified in primary report or accessible supplement.",
+      "nnt_nnh_review": "Draft NNT 5 for 2-y EFS: 23 percentage-point landmark difference; ceil(1/0.23)=5. The 3-y update is an abstract and should be separately labelled.",
+      "primary_publication": {
+        "title": "Neoadjuvant–Adjuvant or Adjuvant-Only Pembrolizumab in Advanced Melanoma",
+        "doi": "10.1056/NEJMoa2211437",
+        "pmid": "36856617",
+        "publication_date": "2023-04-27"
+      },
+      "registry_id": "NCT03698019",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2211437",
+        "https://pubmed.ncbi.nlm.nih.gov/36856617/",
+        "https://clinicaltrials.gov/study/NCT03698019",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2211437",
+        "https://www.annalsofoncology.org/article/S0923-7534%2825%2903149-7/abstract"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary EFS and toxicity and a 2025 conference follow-up are identified, but the NEJM supplement/protocol, exact safety denominators, surgery/adjuvant completion and any PRO data remain unverified. Updated 3-year results are conference-abstract level, not a peer-reviewed full follow-up.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "aurelia",
+      "trial": "AURELIA",
+      "site": "Platinum-resistant recurrent ovarian/fallopian tube/primary peritoneal carcinoma",
+      "setting": "Progression within 6 months of platinum; second-line or later",
+      "study_design": "Phase III, open-label, randomised trial with investigator-selected chemotherapy backbone",
+      "population": "361 patients with platinum-resistant recurrent ovarian, fallopian tube or primary peritoneal carcinoma; progression <6 months after platinum; refractory disease, prior bowel obstruction and >2 prior regimens excluded",
+      "intervention": "Investigator-selected weekly paclitaxel, pegylated liposomal doxorubicin or topotecan + bevacizumab 10 mg/kg IV q2w or 15 mg/kg q3w until progression/toxicity",
+      "comparator": "Same investigator-selected chemotherapy alone",
+      "primary_endpoint": "RECIST progression-free survival",
+      "follow_up": "Primary PFS analysis after 301 PFS events; OS follow-up continued",
+      "key_efficacy": "Median PFS 6.7 vs 3.4 mo; HR 0.48 (95% CI 0.38–0.60), p<0.001. ORR 27.3% vs 11.8%, p=0.001. Median OS 16.6 vs 13.3 mo; HR 0.85 (95% CI 0.66–1.08), p=0.174.",
+      "key_grade3_5_toxicity": "Grade ≥3 hypertension about 7% vs 1%; GI perforation 2.2% with bevacizumab vs 0; full grade 3–5 AE/discontinuation table needs source extraction.",
+      "qol": "Separate JCO PRO analysis: at week 8/9 ≥15-point QLQ-OV28 abdominal/GI improvement 21.9% vs 9.3%, difference 12.7 pp (95% CI 4.4–20.9), p=0.002; MMRM difference 6.4 points (95% CI 1.3–11.6), p=0.015; FOSI improvement 12.2% vs 3.1%, p=0.003.",
+      "nnt_nnh_review": "No NNT for median PFS/OS. A secondary PRO NNT of 8 could be calculated from the 12.7-pp week 8/9 abdominal/GI improvement difference, but is not present in the draft and needs structured endpoint-specific absolute_effect metadata before display.",
+      "primary_publication": {
+        "title": "Bevacizumab Combined With Chemotherapy for Platinum-Resistant Recurrent Ovarian Cancer: The AURELIA Open-Label Randomized Phase III Trial",
+        "doi": "10.1200/JCO.2013.51.4489",
+        "pmid": "24637997",
+        "publication_date": "2014-05-01"
+      },
+      "registry_id": "NCT00976911",
+      "source_urls": [
+        "https://doi.org/10.1200/JCO.2013.51.4489",
+        "https://pubmed.ncbi.nlm.nih.gov/24637997/",
+        "https://clinicaltrials.gov/study/NCT00976911",
+        "https://doi.org/10.1200/JCO.2013.51.4240",
+        "https://pubmed.ncbi.nlm.nih.gov/24687829/"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary efficacy and the separate PRO publication are verified, but the full JCO supplement, grade 3–5 toxicity, discontinuation and chemotherapy-backbone denominators remain incomplete. The existing draft omits the quantitative PRO findings and needs page-level update and browser QA.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "desktop-iii",
+      "trial": "DESKTOP III",
+      "site": "Epithelial ovarian carcinoma",
+      "setting": "First platinum-sensitive relapse; secondary cytoreductive surgery",
+      "study_design": "Phase III, open-label, randomised trial",
+      "population": "407 patients at first platinum-sensitive relapse after ≥6 months, positive AGO score (ECOG 0, ascites ≤500 mL, complete resection at primary surgery)",
+      "intervention": "Secondary cytoreductive surgery followed by platinum-based chemotherapy",
+      "comparator": "Platinum-based chemotherapy without secondary cytoreductive surgery",
+      "primary_endpoint": "Overall survival",
+      "follow_up": "Primary analysis; median follow-up approximately 35 months",
+      "key_efficacy": "206 surgery + chemotherapy vs 201 chemotherapy alone. Complete resection 75.5% among those undergoing surgery. Median OS 53.7 vs 46.0 mo; HR 0.75 (95% CI 0.59–0.96), p=0.02. Median PFS 18.4 vs 14.0 mo; HR 0.66 (95% CI 0.54–0.82), p<0.001.",
+      "key_grade3_5_toxicity": "No perioperative mortality within 30 days. Exact grade 3–5 surgical/systemic complication rates and reoperation details not extracted.",
+      "qol": "EORTC QLQ-C30 and FACT-O TOI assessed at baseline, 6 and 12 months; no significant between-arm differences in global health/quality of life or functional subscales; insomnia/constipation more frequent in surgery arm at 6 months while more patients remained on chemotherapy, with no difference at 12 months.",
+      "nnt_nnh_review": "No NNT from median OS/PFS or HR; no verified comparable fixed-time survival rates used.",
+      "primary_publication": {
+        "title": "Randomized Trial of Cytoreductive Surgery for Relapsed Ovarian Cancer",
+        "doi": "10.1056/NEJMoa2103294",
+        "pmid": "34874631",
+        "publication_date": "2021-11-25"
+      },
+      "registry_id": "NCT01166737",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2103294",
+        "https://pubmed.ncbi.nlm.nih.gov/34874631/",
+        "https://clinicaltrials.gov/study/NCT01166737",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11274640/",
+        "https://research.uni-luebeck.de/de/publications/randomized-trial-of-cytoreductive-surgery-for-relapsed-ovarian-ca/"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary OS/PFS and the headline QoL conclusion are verified, but the NEJM supplement/protocol, full grade 3–5 surgical morbidity, perioperative complications, chemotherapy delivery and detailed QoL domain estimates remain incomplete.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    },
+    {
+      "trial_id": "ovhipec-1",
+      "trial": "OVHIPEC-1",
+      "site": "Stage III epithelial ovarian carcinoma",
+      "setting": "Interval cytoreductive surgery after neoadjuvant chemotherapy",
+      "study_design": "Phase III, open-label, randomised trial",
+      "population": "245 patients with stage III epithelial ovarian cancer without progression after ≥3 cycles neoadjuvant carboplatin/paclitaxel and suitable for interval cytoreductive surgery; 123 surgery alone and 122 surgery + HIPEC",
+      "intervention": "Interval cytoreductive surgery + cisplatin 100 mg/m² heated intraperitoneally for approximately 90 minutes",
+      "comparator": "Interval cytoreductive surgery alone; both groups received additional adjuvant systemic chemotherapy",
+      "primary_endpoint": "Recurrence-free survival",
+      "follow_up": "Primary report median follow-up 4.7 years; 10.1-year survival update published as 2023 ASCO abstract, not a full peer-reviewed paper",
+      "key_efficacy": "Primary report: recurrence/death 110/123 (89%) vs 99/122 (81%), HR 0.66 (95% CI 0.50–0.87), p=0.003; median RFS 14.2 vs 10.7 mo; 3-y RFS 17% vs 8%. OS deaths 76/123 (62%) vs 61/122 (50%), HR 0.67 (95% CI 0.48–0.94), p=0.02; median OS 45.7 vs 33.9 mo; 3-y OS 62% vs 48%. 10.1-y ASCO abstract: median RFS 14.3 vs 10.7 mo, HR 0.63 (95% CI 0.48–0.83), p<0.001; median OS 44.9 vs 33.3 mo, HR 0.70 (95% CI 0.53–0.92), p=0.011.",
+      "key_grade3_5_toxicity": "Draft reports grade 3–4 AEs approximately 25% vs 27%; renal toxicity and postoperative morbidity tables require supplement verification.",
+      "qol": "No numerical QoL result verified from primary article/abstract in this run; confirm whether protocol included patient-reported outcomes.",
+      "nnt_nnh_review": "No NNT in draft; medians/HRs alone do not justify NNT. A 3-y RFS landmark difference (17% vs 8%) may support a separate fixed-time estimate only after exact source denominator/definition is rechecked.",
+      "primary_publication": {
+        "title": "Hyperthermic Intraperitoneal Chemotherapy in Ovarian Cancer",
+        "doi": "10.1056/NEJMoa1708618",
+        "pmid": "29342393",
+        "publication_date": "2018-01-18"
+      },
+      "registry_id": "NCT00426257",
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa1708618",
+        "https://pubmed.ncbi.nlm.nih.gov/29342393/",
+        "https://clinicaltrials.gov/study/NCT00426257",
+        "https://doi.org/10.1200/JCO.2023.41.16_suppl.5509",
+        "https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.5509"
+      ],
+      "duplicate_check": {
+        "matched_roster": [],
+        "matched_page": [],
+        "matched_archive": [],
+        "matched_current_previous_tod": [],
+        "prior_daily_evidence": [
+          "data/daily-evidence-2026-11-30-morning-continuation-2.json"
+        ],
+        "prior_mention_is_unpublished_backlog": true,
+        "same_underlying_study_as_existing": false,
+        "disposition": "new unique; held"
+      },
+      "disposition": "held",
+      "hold_reason": "Primary trial and 10.1-year ASCO abstract are identified, but full primary supplement/protocol, HIPEC temperature/perfusion details, sodium-thiosulfate use, grade 3–5 renal/surgical toxicity, discontinuation and QoL data remain incomplete. Ten-year update is conference-abstract level.",
+      "next_action": "Complete primary supplement/protocol/registry review and page QA; keep unmerged."
+    }
+  ],
+  "guideline_review": {
+    "families": [
+      {
+        "title": "Endometrial Carcinoma",
+        "version": null,
+        "subsets": [
+          "Primary advanced/recurrent, dMMR and pMMR first-line systemic therapy"
+        ],
+        "official_full_text_accessible": false,
+        "exact_reference_mappings": 0
+      },
+      {
+        "title": "Non-Small Cell Lung Cancer",
+        "version": null,
+        "subsets": [
+          "Resectable stage IIA–IIIB perioperative chemoimmunotherapy"
+        ],
+        "official_full_text_accessible": false,
+        "exact_reference_mappings": 0
+      },
+      {
+        "title": "Cancer-Associated Venous Thromboembolic Disease",
+        "version": null,
+        "subsets": [
+          "Acute VTE treatment and extended anticoagulation"
+        ],
+        "official_full_text_accessible": false,
+        "exact_reference_mappings": 0
+      },
+      {
+        "title": "Melanoma: Cutaneous",
+        "version": null,
+        "subsets": [
+          "Resectable macroscopic stage III neoadjuvant/response-adapted and perioperative pembrolizumab"
+        ],
+        "official_full_text_accessible": false,
+        "exact_reference_mappings": 0
+      },
+      {
+        "title": "Ovarian Cancer",
+        "version": null,
+        "subsets": [
+          "Platinum-resistant recurrence, secondary cytoreduction, interval cytoreduction with HIPEC"
+        ],
+        "official_full_text_accessible": false,
+        "exact_reference_mappings": 0
+      }
+    ],
+    "source_url": "https://www.nccn.org/guidelines/category_1",
+    "limitation": "Current full NCCN guideline/reference lists were not retrieved; no exact version, section, reference number or category claimed."
+  },
+  "duplicate_summary": {
+    "screened": 10,
+    "duplicates": 0,
+    "new_unique": 10,
+    "held": 10,
+    "uploaded": 0,
+    "all_new_unique_but_not_release_ready": true
+  },
+  "nnt_visualization_qa": {
+    "draft_pages_with_nnt_claims": [
+      "nrg-gy018",
+      "checkmate-77t",
+      "api-cat",
+      "nadina",
+      "swog-s1801"
+    ],
+    "pages_without_nnt": [
+      "caravaggio",
+      "hokusai-vte-cancer",
+      "aurelia",
+      "desktop-iii",
+      "ovhipec-1"
+    ],
+    "arithmetic_review": "Headline arithmetic is internally consistent where displayed: NRG dMMR 12-mo PFS 36 pp → NNT 3; CheckMate 77T 18-mo EFS 20.2 pp → NNT 5; API-CAT 12-mo clinically relevant bleeding reduction 3.5 pp → NNT 29; NADINA 12-mo EFS 26.5 pp → NNT 4; SWOG S1801 2-y EFS 23 pp → NNT 5. NRG 48-mo OS NNT 6 uses non-peer-reviewed NRG update and must be labelled separately or omitted. No NNH claims. Static markup inspected; browser rendering not verified."
+  },
+  "repository_reconciliation": {
+    "main_roster_entries": 467,
+    "main_roster_unique_canonical_paths": 460,
+    "canonical_trial_page_index_files": 461,
+    "redirect_stub": "trial-pages/rosel/index.html",
+    "legacy_flat_html_files": 135,
+    "evidence_index_unique_trial_links": 460,
+    "roster_missing_page_paths": 0,
+    "index_missing_roster_paths": 0,
+    "archive_entries": 16,
+    "archive_matches": 0,
+    "current_tod": {
+      "date": "2026-11-17",
+      "id": "panku-esophagus01"
+    },
+    "previous_tod": {
+      "date": "2026-11-08",
+      "id": "gemx"
+    },
+    "candidate_tod_matches": 0,
+    "main_branch_unchanged": true
+  },
+  "release_gate": {
+    "strict_validator_status": "not run — no release-ready ten-study batch; live validator currently hard-codes exactly 30 latest-batch entries, incompatible with 10-per-slot policy",
+    "outcome_visual_audit": "not run; no trial pages changed on this branch",
+    "pr": "not opened",
+    "merge": "not attempted",
+    "deployment": "not checked; no merge"
+  },
+  "next_actions": [
+    "Resolve strict release-validator 30-versus-10 batch-size mismatch without breaking historical batch validation.",
+    "Retrieve inaccessible primary supplementary appendices/protocols and registry histories for all 10 held candidates.",
+    "Complete candidate page corrections, browser-rendered visualization QA and current-practice/NCCN mapping.",
+    "Only create a PR after exactly 10 studies pass all source and page gates."
+  ]
+}
