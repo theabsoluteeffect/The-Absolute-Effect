@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:03:48+05:30",
+  "updated_at": "2026-12-02T19:31:04+05:30",
   "source_of_truth_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -13,11 +13,11 @@
     "next_slot_candidates": [],
     "remediation": {
       "date": "2026-12-02",
-      "candidates_reaudited": 20,
+      "candidates_reaudited": 30,
       "candidates_cleared_for_release": 0,
-      "candidates_still_held": 20,
+      "candidates_still_held": 30,
       "new_unique_candidates_screened": 0,
-      "note": "The first 10 backlog drafts were re-audited in the morning slot; candidates 11–20 (Chlorophyllin TNT through innovaTV 301) were re-audited in this evening slot. Primary publication/registry identities were confirmed and follow-up evidence added, but no candidate passed full supplement/protocol, page-update, browser QA and strict local release validation. The final 10 backlog candidates remain for the next remediation slot."
+      "note": "All 30 candidates in the original backlog have now been screened/re-audited across three ten-candidate slots: candidates 21–30 on 2026-12-01 evening, candidates 1–10 on 2026-12-02 morning, and candidates 11–20 on 2026-12-02 evening. All 30 remain held; 0 pages have been published; no backlog candidates remain unprocessed. The next slot must begin fresh candidate discovery or continue evidence/page remediation of held candidates; it must not claim that candidates 21–30 are still awaiting screening."
     }
   },
   "items": [
@@ -615,8 +615,8 @@
       },
       "registry_id": "NCT05469893",
       "status": "held",
-      "hold_reason": "Primary Nature Medicine article, DOI/PMID and NCT05469893 verified. The six-patient safety run-in, randomized denominators and dose amendment need reconciliation against the supplementary protocol; full grade 3–5 safety/discontinuation tables remain incomplete. The staged page lacks citation-title/og:url metadata.",
-      "next_action": "Retrieve the supplementary protocol and amendments; reconcile 64 enrolled, 59 treated, 6 safety-run-in and randomized 39:14 denominators; extract complete AE/discontinuation tables and then browser-QA the page.",
+      "hold_reason": "Primary full text, DOI/title and registry verified; supplement protocol/amendments and complete grade 3–5 tables remain to be reconciled, then page metadata and browser QA.",
+      "next_action": "Inspect supplementary protocol/amendments and complete AE tables; correct exact citation-title/og:url metadata; browser-QA the rendered page.",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/immunoprism/index.html",
       "source_verification": {
@@ -625,7 +625,8 @@
         "registry": "NCT05469893 identifier verified",
         "primary_efficacy": "verified",
         "supplement_protocol": "available with article but not fully inspected",
-        "follow_up": "no separate mature follow-up identified"
+        "follow_up": "no separate mature follow-up identified",
+        "primary_full_text": "reviewed 2026-12-02; dosing, protocol amendment, primary CR, safety and treatment disposition extracted"
       },
       "source_findings": {
         "design": "Randomized phase II study with 2:1 allocation after a six-patient teclistamab safety run-in.",
@@ -634,13 +635,15 @@
         "intervention": "Teclistamab step-up dosing followed by weekly dosing, then every 2 weeks and monthly; maximum duration was amended from 24 cycles to 12 cycles/15 months.",
         "comparator": "Lenalidomide 25 mg days 1–21 plus dexamethasone 40 mg weekly in 28-day cycles, with protocol-specified later lenalidomide dose reduction.",
         "primary_endpoint": "Complete response or better in the randomized cohort.",
-        "efficacy": "CR or better 29/39 (74.4%) versus 0/14; p-value not reported in the accessible abstract. Two-year PFS 92% versus 49% is an all-treated/exploratory comparison and must not be represented as a randomized-only estimate without checking the supplement.",
-        "toxicity": "CRS in 32/45 (71.1%), grade 1–2 only; no grade ≥3 CRS reported. Grade 3 infections 20% versus 21%; grade 3–4 neutropenia 35.6% versus 28.6%; no deaths reported in the accessible article summary. IVIG use was common/required in the teclistamab cohort.",
+        "efficacy": "Primary CR-or-better endpoint: 29/39 (74.4%) vs0/14. Two-year PFS 92% vs49% and HR0.15 (95% CI0.04–0.59), P=.007; the 59-treated set includes six safety-run-in patients, so do not call this randomized-only without supplement confirmation.",
+        "toxicity": "Grade 3–4 neutropenia 16/45 (35.6%) vs4/14 (28.6%); grade 3 infections 9/45 (20%) vs3/14 (21%); CRS 32/45 (71.1%), all grade1–2; no ICANS or grade4 infections; no deaths in the primary article.",
         "qol": "No validated QoL result identified in the retrieved primary report.",
-        "nnt": "Not calculated: primary response endpoint is not a fixed-time event rate and the reported 2-year PFS analysis requires randomized-only denominator confirmation."
+        "nnt": "Not calculated: primary response endpoint is not a fixed-time event rate and the reported 2-year PFS analysis requires randomized-only denominator confirmation.",
+        "randomized_denominators": "60 randomized (40 teclistamab, 20 Rd); 64 enrolled including six-patient safety run-in; 59 treated (45 teclistamab including run-in, 14 Rd); randomized treated efficacy set 39 versus 14.",
+        "discontinuation": "Teclistamab: 8 ongoing, 30 completed planned cycles, 7 early discontinuations (PD2, AE3, patient/physician2). Rd: 4 ongoing, 4 completed, 6 discontinuations (CRAB progression3, AE2, joint decision1)."
       },
       "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -659,8 +662,8 @@
       },
       "registry_id": "UMIN000033182",
       "status": "held",
-      "hold_reason": "Primary ESMO Open article, DOI/PMID and exact UMIN record are now verified. The official UMIN record (R000037839; UMIN000033182) includes the tumour-agnostic bTMB-high cohort and a ≥14 mutations/Mb threshold, resolving the prior registry-title mismatch. Full supplementary safety, discontinuation and protocol-history extraction remains incomplete; staged page metadata is missing.",
-      "next_action": "Update the page with the exact UMIN record URL and cohort amendment; inspect full supplement/protocol history and complete safety/discontinuation denominators; add citation metadata and browser-QA.",
+      "hold_reason": "Primary full text, exact DOI/title and UMIN registry are verified; supplement-level discontinuation/event tables and browser-QA remain outstanding.",
+      "next_action": "Inspect linked supplement/protocol history and treatment-discontinuation tables; correct citation metadata and browser-QA the page.",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/nivolumab-btmb-basket/index.html",
       "source_verification": {
@@ -669,21 +672,24 @@
         "registry": "exact UMIN record verified; last modified 2026-10-14",
         "primary_efficacy": "verified",
         "supplement_protocol": "not fully inspected",
-        "follow_up": "not identified"
+        "follow_up": "not identified",
+        "primary_full_text": "reviewed 2026-12-02; full methods/results, protocol amendment history and cohort-specific safety counts extracted"
       },
       "source_findings": {
         "design": "Single-arm phase II biomarker-selected nivolumab study with gastrointestinal and tumour-agnostic cohorts.",
         "denominators": "70 treated across four cohorts (28, 4, 19 and 19).",
         "intervention": "Nivolumab 360 mg IV every 3 weeks.",
         "primary_endpoint": "Objective response rate in the bTMB-high cohort.",
-        "efficacy": "bTMB-high cohort ORR 4/19 (21.1%); 90% CI 7.5–41.9, exceeding the prespecified 5% lower-bound threshold. Other cohort ORRs were 14.3%, 0%, and 21.1%. Early week-3 ctDNA decline was associated with longer PFS (HR 0.51; 95% CI 0.29–0.87).",
-        "toxicity": "Grade ≥3 treatment-related AEs 8.6% overall in the accessible report; complete cohort-specific event table not yet extracted.",
+        "efficacy": "bTMB-High cohort ORR 4/19 (21.1%; 90% CI7.5–41.9), meeting prespecified lower-bound >5% threshold. Cohort 1 4/28 (14.3%), cohort 2 0/4, ultrahigh GI 4/19 (21.1%). Week-3 ctDNA decline 26/65 (40%); median PFS 2.71 vs1.68 months, HR0.51 (95% CI0.29–0.87), P=.013; day-21 landmark HR0.53 (95% CI0.30–0.91), P=.020.",
+        "toxicity": "Treatment-related grade ≥3 AEs: 2/28 (7%), 1/4 (25%), 3/19 (16%), and 0/19; 6/70 (8.6%) overall. Five patients had six treatment-related serious AEs; no treatment-related deaths.",
         "registry_amendment": "UMIN000033182 record R000037839 includes a tumour-agnostic bTMB-high cohort defined by ≥14 mutations/Mb using FoundationOne Liquid CDx.",
         "qol": "No validated QoL result identified.",
-        "nnt": "Not applicable: single-arm phase II study."
+        "nnt": "Not applicable: single-arm phase II study.",
+        "follow_up": "Data cutoff 2024-06-30; median follow-up 7.5 months (range 0.9–63.2).",
+        "eligibility": "Age ≥20, ECOG 0–1, measurable unresectable advanced/recurrent solid tumour, refractory/intolerant to standard therapy, no prior PD-1/PD-L1/PD-L2/CTLA-4/CD137 therapy."
       },
       "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -702,8 +708,8 @@
       },
       "registry_id": "NCT05171647",
       "status": "held",
-      "hold_reason": "Primary JCO article, official ClinicalTrials.gov record/SAP and 2026 PRO publication are verified. The staged page contains an outdated grade ≥3 AE rate (58.5% versus 57.9%) from an earlier report; the primary JCO article reports any grade ≥3 AE in 64% versus 64% and treatment-related grade ≥3 AE in 54% versus 55%. Page correction, supplement reconciliation and browser QA remain outstanding.",
-      "next_action": "Replace the outdated safety percentages with primary JCO denominators; add the 2026 PRO paper; extract the remaining supplement/discontinuation tables; add citation metadata and browser-QA.",
+      "hold_reason": "Primary JCO efficacy/safety and 2026 PRO evidence are reconciled. Hold remains for page correction, structured 12-month PFS absolute_effect/NNT pictogram, remaining supplement checks and browser QA.",
+      "next_action": "Correct page grade ≥3 safety values, add structured 12-month PFS landmark NNT=4, attach PRO paper, complete supplement review and browser-QA.",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/sunmo/index.html",
       "source_verification": {
@@ -719,13 +725,13 @@
         "intervention": "Mosunetuzumab step-up dosing followed by 45 mg SC every 3 weeks for cycles 2–8 plus polatuzumab vedotin 1.8 mg/kg IV cycles 1–6.",
         "comparator": "R-GemOx every 2 weeks for up to eight cycles.",
         "endpoints": "Co-primary independent-review PFS and ORR.",
-        "efficacy": "Median PFS 11.5 versus 3.8 months; HR 0.41 (95% CI 0.30–0.60); p<0.0001. ORR 70.3% versus 40.0%; CR 51.4% versus 24.3%. OS remains immature/interim.",
-        "toxicity": "Any grade ≥3 AE 86/135 (64%) versus 41/64 (64%); treatment-related grade ≥3 AE 73/135 (54%) versus 35/64 (55%); grade 5 AE 7/135 (5.2%) versus 4/64 (6.3%). Grade ≥3 neutropenia 33% versus 31%; infections 16% versus 14%; CRS any grade 26%, grade 3 0.7%; AE-related treatment withdrawal 3/135 (2.2%) versus 3/64 (4.7%).",
+        "efficacy": "12-month KM PFS 48% vs18% (absolute benefit 30 pp; landmark NNT 4). Median PFS 11.5 vs3.8 months, HR0.41 (95% CI0.30–0.60), P<.0001; ORR70% vs40%; CR51% vs24%; interim OS18.7 vs13.6 months, HR0.80 (95% CI0.50–1.20), P=.28.",
+        "toxicity": "Any grade ≥3 AE 86/135 (64%) vs41/64 (64%); treatment-related grade ≥3 AE 73/135 (54%) vs35/64 (55%); grade5 AE 7/135 (5.2%) vs4/64 (6.3%); AE-related discontinuation 2.2% vs4.7%.",
         "qol": "2026 PRO publication: median time to deterioration in physical functioning 17.4 versus 5.3 months (HR 0.70); lymphoma symptoms 7.2 versus 4.6 months (HR 0.82); neuropathy 4.4 versus 2.0 months (HR 0.71).",
-        "nnt": "Not calculated from median PFS or ORR without a prespecified common fixed-time event rate."
+        "nnt": "Landmark NNT 4 for PFS at 12 months: 48% vs18%, absolute benefit 30 pp, ceil(1/0.30)=4; based on Kaplan–Meier landmark rates."
       },
       "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
