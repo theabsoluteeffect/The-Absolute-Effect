@@ -12,6 +12,7 @@ on:
       - 'assets/trial-page-template.js'
       - 'assets/trial-page-layout.js'
       - 'scripts/validate-trial-release.js'
+      - 'scripts/test-release-batch-size.js'
       - 'data/master-trial-roster.json'
       - 'data/doi-title-verification-cache.json'
       - 'scripts/audit-outcome-visuals.js'
@@ -23,6 +24,7 @@ on:
       - 'assets/trial-page-template.js'
       - 'assets/trial-page-layout.js'
       - 'scripts/validate-trial-release.js'
+      - 'scripts/test-release-batch-size.js'
       - 'data/master-trial-roster.json'
       - 'scripts/audit-outcome-visuals.js'
       - '.github/workflows/outcome-visual-audit.yml'
@@ -39,6 +41,9 @@ jobs:
           node-version: 20
       - name: Check shared renderer JavaScript syntax
         run: node --check assets/absolute-effect.js && node --check assets/trial-page-template.js && node --check assets/trial-page-layout.js
+      - name: Test release batch-size configuration
+        run: node --test scripts/test-release-batch-size.js
+
       - name: Strict trial release validator
         run: node scripts/validate-trial-release.js
       - name: Audit all roster and trial HTML pages
