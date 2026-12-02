@@ -9,6 +9,27 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const root = process.cwd();
+
+function resolveExpectedBatchSize(roster, latestDate, envOverride = process.env.ATLAS_EXPECTED_BATCH_SIZE) {
+  const activeBatch = roster.active_batch || {};
+  const activeDate = String(activeBatch.date || activeBatch.batch_date || '').trim();
+  if (activeDate && latestDate && activeDate !== latestDate) {
+    throw new Error(`active_batch date ${activeDate} does not match latest roster batch ${latestDate}`);
+  }
+  const configured = [
+    activeBatch.expected_new_unique_pages,
+    activeBatch.expected_new_unique_trials,
+    activeBatch.expected_batch_size,
+    activeBatch.batch_target_unique_trials,
+    envOverride
+  ].find(value => value !== undefined && value !== null && value !== '');
+  const expected = Number(configured === undefined ? 30 : configured);
+  if (!Number.isSafeInteger(expected) || expected < 1) {
+    throw new Error(`expected batch size must be a positive integer; received ${String(configured)}`);
+  }
+  return expected;
+}
+
 async function main() {
 const roster = JSON.parse(fs.readFileSync(path.join(root, 'data/master-trial-roster.json'), 'utf8'));
 const trials = roster.trials || [];
@@ -27,7 +48,19 @@ if (!rendererSource.includes('dataset.outcomeStatic="true"')) {
   fail('renderer', 'Generated outcome visualizations are not guarded against duplicate auto-rendering');
 }
 if (!latestDate) fail('roster', 'No batch_date found on roster entries');
-if (batch.length !== 30) fail('roster', `Latest batch ${latestDate} has ${batch.length} entries; expected exactly 30`);
+let expectedBatchSize = 30;
+try {
+  expectedBatchSize = resolveExpectedBatchSize(roster, latestDate);
+} catch (error) {
+  fail('roster', `Invalid active_batch release configuration: ${error.message}`);
+}
+if (batch.length !== expectedBatchSize) fail('roster', `Latest batch ${latestDate} has ${batch.length} entries; expected exactly ${expectedBatchSize}`);
+const activeBatch = roster.active_batch || {};
+const activeBatchDate = String(activeBatch.date || activeBatch.batch_date || '').trim();
+const stagedCount = activeBatch.staged_new_page_count ?? activeBatch.staged_new_unique_count;
+if (activeBatchDate === latestDate && stagedCount !== undefined && stagedCount !== null && Number(stagedCount) !== batch.length) {
+  fail('roster', `active_batch staged count (${stagedCount}) does not match latest batch count (${batch.length})`);
+}
 if (new Set(trials.map(t => t.id)).size !== trials.length) fail('roster', 'Duplicate trial IDs');
 if (new Set(batch.map(t => t.path)).size !== batch.length) fail('roster', 'Duplicate paths in latest batch');
 
@@ -255,4 +288,8 @@ fs.writeFileSync(path.join(root, 'data/trial-release-validation.json'), JSON.str
 console.log(JSON.stringify({ latest_batch_date: latestDate, latest_batch_count: batch.length, error_count: errors.length, errors }, null, 2));
 if (errors.length) process.exitCode = 1;
 }
-main().catch(error => { console.error(error); process.exitCode = 1; });
+if (require.main === module) {
+  main().catch(error => { console.error(error); process.exitCode = 1; });
+}
+
+module.exports = { resolveExpectedBatchSize };
