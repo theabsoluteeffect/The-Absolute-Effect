@@ -1,13 +1,13 @@
 {
   "run_timestamp": "2026-12-02T20:20:00+05:30",
   "cycle": "evening",
-  "status": "STAGED — AWAITING PR CHECKS",
+  "status": "PR OPEN — VALIDATOR REMEDIATION PUSHED; AWAITING REQUIRED CHECKS",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "branch": "atlas-batch/2026-12-02-pm",
     "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
     "branch_head_before": "dc3c9aaed229d8dd3081b238940f73767a259a52",
-    "branch_commit_sha": "f78aaaa22ae2c29cd56bdd468e3f75b4675c9fb5",
+    "branch_commit_sha": "37ab622447e0350a3f4670b5bd0ffa24bc8278cd",
     "main_unchanged": true
   },
   "existing_canonical_pages": {
@@ -236,14 +236,15 @@
   },
   "validation": {
     "local_release_validator": "not run — no local repository checkout; manual checks performed against live branch files",
-    "branch_push_ci": "no workflow runs returned for content commit; PR checks required",
-    "outcome_visualization_audit": "pending PR checks",
+    "branch_push_ci": "PR run #46913161583 first pass failed; remediation commit pushed; rerun pending",
+    "outcome_visualization_audit": "pending rerun after remediation",
     "browser_preview": "pending",
-    "PR": "not opened",
+    "PR": "open; awaiting rerun of required checks",
     "merge": "not attempted",
     "deployment": "not checked",
-    "manual_static_page_checks": "10/10 passed after FIND no-NNT explanation correction",
-    "manual_static_validation": "10/10 exact title/H1, trial ID, DOI, registry, required sections, static chart, structured NNT/NNH consistency and page length checks passed"
+    "manual_static_page_checks": "10/10 passed; FIND current-practice heading dated; no-NNT metadata corrected",
+    "manual_static_validation": "10/10 title/H1, identity, DOI, registry, required sections, chart, page length and NNT consistency pass",
+    "strict_release_validator": "first PR run failed; 15 findings remediated in follow-up commit; rerun pending"
   },
   "cumulative": {
     "published_unique_canonical_pages": 460,
@@ -263,5 +264,10 @@
     "Open PR only after branch CI passes; wait for all PR checks.",
     "Merge only after all checks pass; verify main page count, roster/index/archive and Cloudflare production deployment.",
     "After merge, update this report with the uploaded-case table and verified merge/deployment details."
-  ]
+  ],
+  "validator_first_run": {
+    "run_id": 46913161583,
+    "failed_findings": 15,
+    "remediation": "10 primary_title cache mismatches; 4 non-applicable NNT structured-effect metadata records; 1 undated FIND current-practice heading. All remediated on branch; rerun required."
+  }
 }
