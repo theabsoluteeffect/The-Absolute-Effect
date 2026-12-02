@@ -4,7 +4,7 @@
   "run_timestamp": "2026-12-02T19:03:48+05:30",
   "cycle": "evening",
   "status": "INCOMPLETE",
-  "summary": "Ten candidates (11–20) from the existing 30-study backlog were re-audited. All ten are unique against current main and their primary publication/registry identities were verified, but none passed full supplement/protocol reconciliation, page-update, browser QA and strict local release validation. No pages were published.",
+  "summary": "Ten candidates (11–20) remain unique and held. A follow-up source review now reconciles the full ImmunoPRISM and nivolumab bTMB primary articles and corrects SUNMO primary safety values; a valid 12-month PFS landmark NNT=4 is identified. No trial page has been changed or uploaded; the slot remains INCOMPLETE at 0/10.",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "base_branch": "main",
@@ -197,12 +197,13 @@
   "nnt_nnh_visualisation_qa": {
     "existing_nnt_records_reviewed": 2,
     "arithmetic_passed": 2,
-    "proposed_nnt_records": 2,
-    "proposed_nnt_arithmetic_passed": 2,
+    "proposed_nnt_records": 3,
+    "proposed_nnt_arithmetic_passed": 3,
     "nnh_claims": 0,
     "browser_visualisation_qa": "not completed",
     "existing_chlorophyllin_nnt_horizon": "confirmed from full primary article: treatment initiation through 3 months after completion of treatment",
-    "caveats": "Chlorophyllin NNT horizons now confirmed from full article. PANOVA-3 and innovaTV 301 landmark survival NNTs remain proposed and not yet added to page markup."
+    "caveats": "Chlorophyllin NNT horizons now confirmed from full article. PANOVA-3 and innovaTV 301 landmark survival NNTs remain proposed and not yet added to page markup.",
+    "note": "SUNMO 12-month PFS KM landmark rates 48% vs18% support NNT=4 (30 pp absolute benefit; ceil[1/0.30]); this must be added to the page as a structured absolute_effect record and pictogram. PANOVA-3 and innovaTV 301 NNT candidates remain pending source/denominator checks."
   },
   "integration": {
     "master_roster": "unchanged; 467 entries / 460 unique canonical page paths",
@@ -221,7 +222,8 @@
     "pr_checks": "not run",
     "pull_request": "not opened",
     "merge": "not attempted",
-    "cloudflare_deployment": "not checked; no merge occurred"
+    "cloudflare_deployment": "not checked; no merge occurred",
+    "batch_size_unit_tests": "6/6 equivalent helper tests passed locally; full repository validator not run"
   },
   "cumulative_progress": {
     "canonical_page_proxy": 460,
@@ -236,7 +238,9 @@
     "Four staged drafts have missing citation_title/og:url metadata; SUNMO safety values require correction.",
     "PANOVA-3 and innovaTV 301 require structured landmark NNT records and page updates.",
     "Browser-rendered QA was not completed.",
-    "The strict local release validator could not be run because a network-enabled local checkout was unavailable; no PR was opened."
+    "The strict local release validator could not be run because a network-enabled local checkout was unavailable; no PR was opened.",
+    "No candidate page files were updated in this follow-up; browser-rendered QA remains outstanding.",
+    "The 10-trial release remains blocked by uninspected supplements/protocols and page-level corrections, including SUNMO's NNT pictogram."
   ],
   "next_actions": [
     "Inspect Chlorophyllin Supplement 1 protocol and Supplement 2 eTables; correct 76 randomized/73 treated denominator, acute toxicity window, exploratory 1-year outcomes, death/discontinuation and false ToD label.",
@@ -246,8 +250,39 @@
     "Attach PANOVA-3 PRO paper and structured 12-month OS NNT; inspect full device-related safety/discontinuation supplement.",
     "Retrieve PARADIGM Supplement 3 and exact discontinuation/dose-intensity tables.",
     "Complete GOG-240, EMPOWER-Cervical 1 and innovaTV 301 supplement-level safety/PRO reconciliation; update exact guideline provenance.",
-    "Run browser-render QA and the full strict release validator locally; do not open a PR until all ten pages pass."
+    "Run browser-render QA and the full strict release validator locally; do not open a PR until all ten pages pass.",
+    "Add SUNMO structured absolute_effect for 12-month PFS 48% vs18% (30 pp; NNT=4) and correct the primary JCO grade ≥3 AE denominators on the page.",
+    "Complete remaining supplements/protocols for all ten candidates, repair citation-title/og:url metadata, and browser-QA all ten pages before PR."
   ],
   "persistent_evidence_path": "data/daily-evidence-2026-12-02-pm.json",
-  "persistent_report_path": "data/daily-reports/2026-12-02-evening.json"
+  "persistent_report_path": "data/daily-reports/2026-12-02-evening.json",
+  "follow_up_timestamp": "2026-12-02T19:31:04+05:30",
+  "source_follow_up": {
+    "reviewed_at": "2026-12-02T19:31:04+05:30",
+    "trials": [
+      "ImmunoPRISM",
+      "Nivolumab ctDNA/bTMB basket",
+      "SUNMO"
+    ],
+    "details": [
+      "ImmunoPRISM: full Nature Medicine article rechecked for 60 randomized, 64 enrolled, 59 treated, run-in and randomized denominators, dose amendment, primary CR, treatment discontinuation and selected grade 3–4 toxicity; supplement still pending.",
+      "Nivolumab bTMB: full ESMO Open methods/results rechecked for protocol phases, eligibility, dosing, cohort denominators, 2024-06-30 data cutoff, 7.5-month median follow-up, cohort-specific grade ≥3 treatment-related AEs, serious AEs and ctDNA landmark analysis; supplement still pending.",
+      "SUNMO: primary JCO safety denominators confirmed as 64% vs64% any grade ≥3 and 54% vs55% treatment-related grade ≥3; 12-month KM PFS 48% vs18% supports landmark NNT=4."
+    ],
+    "evidence_commit_sha": "3b4b26d7b440f7840c5412dc9f042f094d25a28c",
+    "review_queue_commit_sha": "d0e50ac5fdc2b2485a46edc0ef8bbe83b359b39b",
+    "repair_queue_commit_sha": "5c53767ef8805f88f7931e4cbfbb09852f94418c",
+    "infrastructure_patch": {
+      "branch": "atlas-batch/2026-12-02-pm",
+      "validator_commit_sha": "aa687e1f748e2e024e803a603a79c3be9ea049db",
+      "batch_size_test_commit_sha": "46abef376293ca57ee572b31ed33597fabe343ac",
+      "unit_tests": "6/6 equivalent batch-size logic tests passed locally; full repository release validator not run"
+    },
+    "disposition": "All ten remain held; no pages uploaded."
+  },
+  "page_qa": {
+    "nnt_updates_required": [
+      "sunmo 12-month PFS landmark NNT 4"
+    ]
+  }
 }
