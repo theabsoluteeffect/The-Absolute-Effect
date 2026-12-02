@@ -10,7 +10,9 @@
     "base_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
     "working_branch": "atlas-batch/2026-12-02-am",
     "main_unchanged": true,
-    "trial_page_commit_count": 0
+    "trial_page_commit_count": 0,
+    "work_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48",
+    "branch_head_before_report_update": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
   },
   "summary": {
     "new_candidates_screened": 0,
@@ -476,10 +478,11 @@
     "validator_patch": "staged; metadata-driven batch size with historical 30 fallback and explicit 10 support",
     "tests_added": "scripts/test-release-batch-size.js (6 Node built-in tests)",
     "local_validator": "not run — network-disabled local environment",
-    "remote_workflow": "pending",
+    "remote_workflow": "not independently verifiable for this push commit through the available status/workflow-run endpoints; no passing result claimed.",
     "pr": "not opened; no ten-trial release-ready batch",
     "merge": "not attempted",
-    "production_deployment": "not checked"
+    "production_deployment": "not checked",
+    "local_helper_tests": "6/6 passed locally with Node 22.16.0; full repository release validator not run locally."
   },
   "next_actions": [
     "Run the remote Node test and strict validator workflow; keep the validator issue open until results are verified.",

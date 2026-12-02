@@ -2646,9 +2646,9 @@
       "severity": "high",
       "status": "in_progress",
       "created_on": "2026-12-01",
-      "evidence": "The live strict release validator contains a hard-coded latest-batch requirement of exactly 30 roster entries (batch.length !== 30), while the current authorised workflow is 10 new unique studies per slot. A 10-study batch would fail the current validator even if all trial pages passed scientific QA. On 2026-12-02 a metadata-driven resolver was staged in scripts/validate-trial-release.js: it reads active_batch.expected_new_unique_pages (or supported legacy aliases), preserves the legacy default of 30, rejects stale active_batch dates, and checks staged_new_page_count. Node built-in tests and a workflow step were added; remote branch checks are pending. The official validator has not been run locally because the container has no GitHub network access.",
+      "evidence": "The live strict release validator contains a hard-coded latest-batch requirement of exactly 30 roster entries (batch.length !== 30), while the current authorised workflow is 10 new unique studies per slot. A 10-study batch would fail the current validator even if all trial pages passed scientific QA. On 2026-12-02 a metadata-driven resolver was staged in scripts/validate-trial-release.js: it reads active_batch.expected_new_unique_pages (or supported legacy aliases), preserves the legacy default of 30, rejects stale active_batch dates, and checks staged_new_page_count. Node built-in tests and a workflow step were added; remote branch checks are pending. The official validator has not been run locally because the container has no GitHub network access. Local Node unit tests for the new resolver passed 6/6 on 2026-12-02 (Node v22.16.0). The full repository release validator remains unrun locally; no remote status/check result was independently retrieved.",
       "action": "Validate the metadata-driven batch-size resolver with the new Node test suite and remote CI; future ten-trial roster updates must set active_batch.date to the latest batch date and expected_new_unique_pages/staged_new_page_count to 10.",
-      "verification": "patch_staged_remote_checks_pending_local_validator_blocked",
+      "verification": "batch_size_resolver_unit_tests_passed_6_of_6; full_release_validator_and_remote_workflow_unverified",
       "source_urls": [
         "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/scripts/validate-trial-release.js",
         "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/.github/workflows/outcome-visual-audit.yml"
@@ -3772,7 +3772,8 @@
       "published": 0,
       "issues_added": 4,
       "issues_closed": 0,
-      "note": "No trial page, roster, index or archive entry changed; full 460-page clinical audit remains incomplete."
+      "note": "No trial page, roster, index or archive entry changed; full 460-page clinical audit remains incomplete.",
+      "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
     }
   ],
   "previous_partial_runs": [
@@ -3865,7 +3866,9 @@
     "repairs_closed": 0,
     "validator_patch_staged": true,
     "local_validator": "blocked — no network-enabled local checkout",
-    "main_unchanged": true
+    "main_unchanged": true,
+    "local_helper_tests": "6/6 passed locally with Node 22.16.0",
+    "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
