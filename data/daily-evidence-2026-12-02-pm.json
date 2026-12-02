@@ -163,40 +163,44 @@
       },
       "design": "Double-blind placebo-controlled randomized phase II",
       "population": "73 patients with nonmetastatic mid/low rectal adenocarcinoma (37 chlorophyllin; 36 placebo)",
-      "intervention": "Sodium copper chlorophyllin 750 mg orally daily from 10–14 days before TNT to 3 months after TNT; TNT included short-course RT, ~18 weeks chemotherapy and brachytherapy boost",
+      "intervention": "Chlorophyllin 750 mg/day, 10–14 days before any therapy until 3 months after completion of cytotoxic treatment; TNT included SCRT, 18 weeks chemotherapy and brachytherapy boost.",
       "comparator": "Placebo with same TNT backbone",
-      "primary_endpoint": "CTCAE v5.0 grade ≥2 combined acute GI, haematologic or GU toxicity during TNT",
+      "primary_endpoint": "Acute CTCAE v5.0 grade ≥2 combined GI, haematologic or GU toxicity from treatment initiation through 3 months after treatment completion.",
       "efficacy": {
         "primary": "24/37 (64.9%) vs 34/36 (94.4%); absolute reduction 29.6 pp (90% CI 15.2–43.9); RR 0.69 (90% CI 0.56–0.86); p=.003",
         "grade3plus": "10/37 (27.0%) vs 19/36 (52.8%); absolute reduction 25.8 pp (90% CI 7.5–44.0); RR 0.51 (90% CI 0.30–0.86); p=.03"
       },
-      "toxicity": "Grade 3 GI toxicity 1/37 vs 8/36 (p=.01); all completed RT; chemotherapy dose reduction 4/37 vs 10/36 (p=.07); no unexpected serious drug-related AEs reported in abstract",
-      "qol": "No validated QoL result in retrieved primary abstract",
+      "toxicity": "No grade 4 toxicities. Three discontinuations were non-treatment-related. Two deaths: one cardiac during TNT in chlorophyllin arm, one postoperative urinary infection/sepsis in placebo; no unexpected serious drug-related AEs. All 73 completed RT; chemotherapy dose reductions 4/37 vs10/36 (p=.07).",
+      "qol": "No PRO collected/reported; explicitly listed as limitation.",
       "nnt": [
         {
           "endpoint": "Grade ≥2 combined acute toxicity",
-          "horizon": "During TNT; exact ascertainment window to confirm in full text",
+          "horizon": "Treatment initiation through 3 months after completion of treatment",
           "absolute_benefit_pp": 29.6,
           "nnt": 4,
           "calculation": "ceil(1/0.296)=4",
-          "status": "draft arithmetic verified; horizon confirmation pending"
+          "status": "primary article confirms horizon and arithmetic"
         },
         {
           "endpoint": "Grade ≥3 combined acute toxicity",
-          "horizon": "During TNT; exact ascertainment window to confirm in full text",
+          "horizon": "Treatment initiation through 3 months after completion of treatment",
           "absolute_benefit_pp": 25.8,
           "nnt": 4,
           "calculation": "ceil(1/0.258)=4",
-          "status": "draft arithmetic verified; horizon confirmation pending"
+          "status": "primary article confirms horizon and arithmetic"
         }
       ],
-      "hold_reason": "Full article/supplement and full protocol not retrieved; exact toxicity ascertainment window and false ToD banner need correction.",
+      "hold_reason": "Supplements still need inspection; page needs denominator/horizon/ToD/meta corrections and browser QA.",
       "sources": [
         "https://doi.org/10.1001/jamaoncol.2026.4843",
         "https://pubmed.ncbi.nlm.nih.gov/43084277/",
-        "https://clinicaltrials.gov/study/NCT05856305"
+        "https://clinicaltrials.gov/study/NCT05856305",
+        "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857374"
       ],
-      "disposition": "held"
+      "disposition": "held",
+      "denominators": "115 screened; 76 randomized; 73 initiated treatment and formed the primary analysis (36 placebo, 37 chlorophyllin).",
+      "exploratory_oncologic_outcomes": "1-year DFS94% (34/36) placebo vs97% (36/37) chlorophyllin (p=.77); OS97% (35/36) vs97% (36/37) (p=.70); not powered for oncologic outcomes.",
+      "source_status": "full primary article inspected; Supplement 1 protocol and Supplement 2 toxicity tables identified but not independently inspected"
     },
     {
       "trial_id": "immunoprism",

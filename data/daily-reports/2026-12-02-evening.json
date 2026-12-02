@@ -200,7 +200,9 @@
     "proposed_nnt_records": 2,
     "proposed_nnt_arithmetic_passed": 2,
     "nnh_claims": 0,
-    "browser_visualisation_qa": "not completed"
+    "browser_visualisation_qa": "not completed",
+    "existing_chlorophyllin_nnt_horizon": "confirmed from full primary article: treatment initiation through 3 months after completion of treatment",
+    "caveats": "Chlorophyllin NNT horizons now confirmed from full article. PANOVA-3 and innovaTV 301 landmark survival NNTs remain proposed and not yet added to page markup."
   },
   "integration": {
     "master_roster": "unchanged; 467 entries / 460 unique canonical page paths",
@@ -230,14 +232,14 @@
     "caveat": "460 is the unique canonical-page proxy; the exact underlying-study count still requires alias-level reconciliation."
   },
   "blockers": [
-    "Full publisher supplements/protocols and event-level safety/discontinuation tables remain incomplete for several candidates.",
+    "Full supplements/protocols and event-level safety/discontinuation tables remain incomplete for several candidates; Chlorophyllin full article is inspected but its Supplement 1/2 are still pending.",
     "Four staged drafts have missing citation_title/og:url metadata; SUNMO safety values require correction.",
     "PANOVA-3 and innovaTV 301 require structured landmark NNT records and page updates.",
     "Browser-rendered QA was not completed.",
     "The strict local release validator could not be run because a network-enabled local checkout was unavailable; no PR was opened."
   ],
   "next_actions": [
-    "Retrieve full Chlorophyllin and ImmunoPRISM supplements/protocols and confirm endpoint windows/denominators.",
+    "Inspect Chlorophyllin Supplement 1 protocol and Supplement 2 eTables; correct 76 randomized/73 treated denominator, acute toxicity window, exploratory 1-year outcomes, death/discontinuation and false ToD label.",
     "Inspect the Nivolumab UMIN protocol history and complete supplement-level safety/discontinuation tables.",
     "Correct SUNMO primary grade ≥3 AE rates and attach the 2026 PRO paper.",
     "Attach ROSEWOOD final analysis; extract full original safety/discontinuation tables.",
