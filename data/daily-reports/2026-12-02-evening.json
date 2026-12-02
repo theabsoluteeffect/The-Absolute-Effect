@@ -19,7 +19,9 @@
     "trial_of_the_day_changes": 0,
     "evidence_commit_sha": "cc8ad46e7c6a2ef7625b4507d5d59799fa5ff3f8",
     "branch_head_commit_at_evidence_commit": "cc8ad46e7c6a2ef7625b4507d5d59799fa5ff3f8",
-    "note": "The evidence/report commit SHA is recorded here. A subsequent report-pointer commit may advance the branch head; the final branch head is independently verified in the ChatGPT completion report."
+    "note": "The evidence/report commit SHA is recorded here. A subsequent report-pointer commit may advance the branch head; the final branch head is independently verified in the ChatGPT completion report.",
+    "latest_verified_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "latest_working_branch_commit_before_report_update": "8d4a1c80b773db0172fccdf292140fbfc184e557"
   },
   "existing_pages_audited": {
     "staged_candidate_pages_manually_inspected": 10,
@@ -49,7 +51,14 @@
     "exact_historical_nccn_insights_mappings": 3,
     "exact_esmo_mappings": 3,
     "current_full_nccn_mappings": 0,
-    "pending_nccn_mappings": 69
+    "pending_nccn_mappings": 69,
+    "coverage_ledger_after_follow_up": {
+      "guideline_metadata_entries": 18,
+      "source_access_records": 41,
+      "pending_trial_mappings": 69,
+      "alternative_guideline_sources": 2,
+      "full_current_nccn_guidelines_accessible_in_this_slot": 0
+    }
   },
   "candidates": {
     "new_candidates_screened": 0,
@@ -223,7 +232,15 @@
     "pull_request": "not opened",
     "merge": "not attempted",
     "cloudflare_deployment": "not checked; no merge occurred",
-    "batch_size_unit_tests": "6/6 equivalent helper tests passed locally; full repository validator not run"
+    "batch_size_unit_tests": "6/6 equivalent helper tests passed locally; full repository validator not run",
+    "batch_size_patch": {
+      "status": "committed to the working branch only",
+      "validator_commit_sha": "aa687e1f748e2e024e803a603a79c3be9ea049db",
+      "regression_test_commit_sha": "46abef376293ca57ee572b31ed33597fabe343ac",
+      "isolated_unit_test_result": "6/6 pass",
+      "full_release_validator": "not run",
+      "note": "The validator now resolves an explicit active_batch expected_new_unique_pages/expected_batch_size, defaults historical batches to 30, and rejects stale active_batch dates. It has not been merged or run as the full repository release validator."
+    }
   },
   "cumulative_progress": {
     "canonical_page_proxy": 460,
@@ -284,5 +301,42 @@
     "nnt_updates_required": [
       "sunmo 12-month PFS landmark NNT 4"
     ]
+  },
+  "main_reconciliation": {
+    "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "roster_entries": 467,
+    "unique_roster_ids": 467,
+    "unique_canonical_roster_paths": 460,
+    "roster_page_paths_found": 460,
+    "canonical_trial_pages": 460,
+    "physical_trial_page_index_files": 461,
+    "redirect_or_stub_pages": 1,
+    "redirect_or_stub_paths": [
+      "trial-pages/rosel/index.html"
+    ],
+    "evidence_index_unique_links": 460,
+    "missing_roster_index_links": 0,
+    "extra_index_links": 0,
+    "archive_entries": 16,
+    "archive_entries_missing_from_roster": 0,
+    "current_trial_of_day": {
+      "date": "2026-11-17",
+      "id": "panku-esophagus01",
+      "trial": "PANKU-Esophagus01"
+    },
+    "previous_trial_of_day": {
+      "date": "2026-11-08",
+      "id": "gemx",
+      "trial": "GemX"
+    },
+    "dated_trial_of_day_history_files": 12,
+    "candidate_exact_matches_in_current_previous_or_dated_tod": 0,
+    "manual_clinical_audit_complete": false,
+    "audit_note": "All 460 unique roster page targets were reconciled against the tree and evidence index. The 461st physical index.html is the ROSEL redirect/stub, not a separate canonical study. This is structural reconciliation, not a full manual clinical audit of 460 pages."
+  },
+  "deferred_negative_queue": {
+    "items": 21,
+    "new_items_added_this_follow_up": 0,
+    "status": "unchanged; existing contrary-evidence items preserved"
   }
 }
