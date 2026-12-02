@@ -1,13 +1,13 @@
 {
   "run_timestamp": "2026-12-02T20:20:00+05:30",
   "cycle": "evening",
-  "status": "STAGED — NOT YET UPLOADED",
+  "status": "STAGED — AWAITING PR CHECKS",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "branch": "atlas-batch/2026-12-02-pm",
     "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
     "branch_head_before": "dc3c9aaed229d8dd3081b238940f73767a259a52",
-    "branch_commit_sha": "pending",
+    "branch_commit_sha": "f78aaaa22ae2c29cd56bdd468e3f75b4675c9fb5",
     "main_unchanged": true
   },
   "existing_canonical_pages": {
@@ -235,13 +235,15 @@
     "nccn_pending_mappings_added": 2
   },
   "validation": {
-    "local_release_validator": "not run — no local repository checkout/network access",
-    "branch_push_ci": "pending",
-    "outcome_visualization_audit": "pending",
+    "local_release_validator": "not run — no local repository checkout; manual checks performed against live branch files",
+    "branch_push_ci": "no workflow runs returned for content commit; PR checks required",
+    "outcome_visualization_audit": "pending PR checks",
     "browser_preview": "pending",
     "PR": "not opened",
     "merge": "not attempted",
-    "deployment": "not checked"
+    "deployment": "not checked",
+    "manual_static_page_checks": "10/10 passed after FIND no-NNT explanation correction",
+    "manual_static_validation": "10/10 exact title/H1, trial ID, DOI, registry, required sections, static chart, structured NNT/NNH consistency and page length checks passed"
   },
   "cumulative": {
     "published_unique_canonical_pages": 460,
