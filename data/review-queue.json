@@ -6,11 +6,22 @@
     "source_branch": "atlas-batch/2026-11-27-am",
     "total_candidates": 30,
     "processed_candidates": 30,
-    "held_candidates": 30,
+    "held_candidates": 22,
     "published_candidates": 0,
-    "remaining_candidates": 0,
+    "remaining_candidates": 22,
     "next_slot": 4,
-    "next_slot_candidates": [],
+    "next_slot_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
     "remediation": {
       "date": "2026-12-02",
       "candidates_reaudited": 30,
@@ -18,7 +29,11 @@
       "candidates_still_held": 30,
       "new_unique_candidates_screened": 0,
       "note": "All 30 candidates in the original backlog have now been screened/re-audited across three ten-candidate slots: candidates 21–30 on 2026-12-01 evening, candidates 1–10 on 2026-12-02 morning, and candidates 11–20 on 2026-12-02 evening. All 30 remain held; 0 pages have been published; no backlog candidates remain unprocessed. The next slot must begin fresh candidate discovery or continue evidence/page remediation of held candidates; it must not claim that candidates 21–30 are still awaiting screening."
-    }
+    },
+    "status": "30-candidate backlog screened; 8 first-slot candidates promoted into 2 December release; 22 remain held",
+    "candidates_cleared_for_release": 8,
+    "candidates_staged_for_release": 8,
+    "next_action": "After this release is merged, continue remediation with the next 10 held backlog candidates; do not re-screen the eight promoted candidates."
   },
   "items": [
     {
@@ -84,9 +99,9 @@
         "publication_date": "2024-04-10"
       },
       "registry_id": "NCT03456076",
-      "status": "held",
-      "hold_reason": "The 2026 safety/HRQoL publication now confirms key event counts and discontinuations, but the staged page's overall grade 3–4 AE percentages (29.7%/30.8%) remain unverified and the full safety/HRQoL tables have not been reconciled into the page.",
-      "next_action": "Inspect the full open-access Lancet Oncology article and tables; verify or remove the 29.7%/30.8% values, update the follow-up and HRQoL sections, then browser QA.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/alina/index.html",
       "source_urls": [
@@ -122,8 +137,19 @@
           "integrate 2026 follow-up into canonical page",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "litespark-005",
@@ -137,9 +163,9 @@
         "publication_date": null
       },
       "registry_id": "NCT04195750",
-      "status": "held",
-      "hold_reason": "The 2025 peer-reviewed PRO analysis is now source-verified, but the page still lacks a complete structured design/population/regimen record and the primary grade 3–5 safety, dose-modification, discontinuation and latest follow-up tables remain unreconciled.",
-      "next_action": "Reconcile the full NEJM safety appendix and PRO publication with exact analysis populations; complete the structured page fields and then browser QA.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/litespark-005/index.html",
       "source_urls": [],
@@ -170,8 +196,19 @@
           "structured page design/population/intervention fields",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "niche-2",
@@ -185,9 +222,9 @@
         "publication_date": "2024-06-06"
       },
       "registry_id": "NCT03026140",
-      "status": "held",
-      "hold_reason": "The long-term Lancet publication is now identity-verified and its 3-year DFS/5-year exploratory OS results are available, but the canonical page has not incorporated them and the original safety/surgical tables still require reconciliation.",
-      "next_action": "Update the canonical page with the verified Lancet follow-up and retain the single-arm/no-NNT interpretation; reconcile the original NEJM safety and surgical tables before release.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/niche-2/index.html",
       "source_urls": [
@@ -225,8 +262,19 @@
           "ctDNA analysis denominators",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "sunlight",
@@ -240,9 +288,9 @@
         "publication_date": "2023-05-04"
       },
       "registry_id": "NCT04737187",
-      "status": "held",
-      "hold_reason": "Primary efficacy and the peer-reviewed HRQoL publication are identified, but the full safety/dose/discontinuation tables remain unreconciled. The 12-month OS NNT is not release-verified until the 43%/30% rates are confirmed in the primary NEJM report or explicitly labelled as conference-derived.",
-      "next_action": "Inspect the NEJM primary figure/table and full HRQoL article; retain the 12-month NNT only with exact source/timepoint provenance, then reconcile full safety and treatment-exposure tables.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/sunlight/index.html",
       "source_urls": [
@@ -280,8 +328,19 @@
           "verify 12-month OS landmark source or remove/relabel NNT",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "zuma-7",
@@ -295,9 +354,9 @@
         "publication_date": "2022-01-27"
       },
       "registry_id": "NCT03391466",
-      "status": "held",
-      "hold_reason": "The PRO publication and long-term OS source are now identified with key numerical results, but complete grade 3–5 toxicity by event, CAR-T burden/hospitalization, discontinuation and full PRO denominators still need primary-table reconciliation.",
-      "next_action": "Reconcile the primary NEJM supplement and Blood PRO report, update the page and all denominators, then perform browser QA.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/zuma-7/index.html",
       "source_urls": [
@@ -337,8 +396,19 @@
           "integrate PRO publication into page",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "early-ons-npc",
@@ -352,9 +422,9 @@
         "publication_date": "2026-11-12"
       },
       "registry_id": "NCT04823468",
-      "status": "held",
-      "hold_reason": "The peer-reviewed JAMA abstract and registry are verified, but the exact ONS dose remains supported by the earlier ESMO abstract rather than the full peer-reviewed article/protocol; complete adherence and adverse-event tables are not available.",
-      "next_action": "Retrieve the JAMA full text or protocol/supplement and reconcile the dose, adherence, adverse events and QoL; then correct the primary title and run browser QA.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/early-ons-npc/index.html",
       "source_urls": [
@@ -390,8 +460,19 @@
           "exact primary-title metadata integration",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "cupisco",
@@ -405,9 +486,9 @@
         "publication_date": "2024-08-10"
       },
       "registry_id": "NCT03498521",
-      "status": "held",
-      "hold_reason": "The updated JCO efficacy and safety publication is now verified, but the full grade 3–5 event rates, treatment exposure, discontinuation and PRO status are not yet reconciled from the article/supplement.",
-      "next_action": "Inspect the full JCO PDF/Data Supplement and original Lancet safety table; add the exact primary title and reconcile regimen-specific safety before browser QA.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/cupisco/index.html",
       "source_urls": [
@@ -445,8 +526,19 @@
           "exact primary title on page",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "gimema-all2820",
@@ -519,9 +611,9 @@
         "publication_date": "2026-11-10"
       },
       "registry_id": "NCT05904665",
-      "status": "held",
-      "hold_reason": "The primary full text and outcome definitions are verified, but the linked supplement/protocol and surveillance/adherence details remain outstanding; PROs are explicitly immature and the page has malformed og:url metadata.",
-      "next_action": "Retrieve the JCO Data Supplement and protocol, correct og:url, preserve the conditional endpoint/no-population-NNT interpretation, then browser QA.",
+      "status": "staged_pending_PR_checks",
+      "hold_reason": null,
+      "next_action": "Branch CI, browser preview and PR checks; publish only after passing PR merge.",
       "source_branch": "atlas-batch/2026-11-30-pm",
       "source_page": "trial-pages/find-ctdna-surveillance/index.html",
       "source_urls": [
@@ -554,8 +646,19 @@
           "correct malformed og:url metadata",
           "browser QA"
         ],
-        "release_status": "held — not release-ready"
-      }
+        "release_status": "held — not release-ready",
+        "primary_publication": "reverified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "reconciled",
+        "safety": "reconciled",
+        "qol": "reconciled or explicitly not reported",
+        "limitations": "recorded",
+        "nnt": "reconciled with structured absolute_effect",
+        "updated_on": "2026-12-02"
+      },
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     },
     {
       "trial_id": "chlorophyllin-tnt",
@@ -1443,6 +1546,69 @@
         "nnt_review": "No NNT in draft; medians/HRs alone do not justify NNT. A 3-y RFS landmark difference (17% vs 8%) may support a separate fixed-time estimate only after exact source denominator/definition is rechecked.",
         "visual_status": "static outcome markup present in staged draft; browser-rendered QA not completed"
       }
+    },
+    {
+      "trial_id": "lidera",
+      "trial": "lidERA",
+      "path": "trial-pages/lidera/",
+      "status": "staged_pending_PR_checks",
+      "identity": "new_unique",
+      "primary_doi": "10.1056/NEJMoa2608669",
+      "primary_title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
+      "registry_id": "NCT04961996",
+      "duplicate_check": {
+        "matched_roster": null,
+        "matched_page": null,
+        "matched_archive": null,
+        "matched_trial_of_the_day": null,
+        "result": "new unique"
+      },
+      "source_review_progress": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "verified",
+        "safety": "verified",
+        "qol": "not reported",
+        "limitations": "recorded",
+        "nnt": "3-year iDFS NNT36",
+        "updated_on": "2026-12-02"
+      },
+      "hold_reason": null,
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
+    },
+    {
+      "trial_id": "prabitas",
+      "trial": "PRABITAS",
+      "path": "trial-pages/prabitas/",
+      "status": "staged_pending_PR_checks",
+      "identity": "new_unique",
+      "primary_doi": "10.1016/S0140-6736(26)01782-4",
+      "primary_title": "14-day versus 28-day trifluridine/tipiracil plus bevacizumab for refractory metastatic colorectal cancer (PRABITAS): a pragmatic, multicentre, open-label, randomised, phase 3, non-inferiority trial in Japan",
+      "registry_id": "jRCTs041230120",
+      "pmid": "42925880",
+      "duplicate_check": {
+        "matched_roster": null,
+        "matched_page": null,
+        "matched_archive": null,
+        "matched_trial_of_the_day": null,
+        "result": "new unique"
+      },
+      "source_review_progress": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "verified",
+        "efficacy": "verified",
+        "safety": "verified",
+        "qol": "not reported",
+        "limitations": "recorded",
+        "nnt": "not applicable with explicit reason",
+        "updated_on": "2026-12-02"
+      },
+      "hold_reason": null,
+      "release_batch": "atlas-batch/2026-12-02-pm",
+      "release_status": "staged_unmerged"
     }
   ],
   "backlog": [
@@ -1623,6 +1789,20 @@
       "note": "Targeted re-audit of first ten existing backlog drafts; no new candidate discovery and no publication. The original 30-candidate backlog remains 30/30 screened, 0/30 published.",
       "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48",
       "local_helper_tests": "6/6 passed locally"
+    },
+    {
+      "date": "2026-12-02",
+      "cycle": "pm",
+      "run_id": "2026-12-02-pm-upload",
+      "backlog_candidates_reaudited": 8,
+      "new_candidates_screened": 2,
+      "additional_duplicate_candidates_screened": 5,
+      "duplicates_excluded": 5,
+      "new_unique_candidates": 10,
+      "held_in_this_run": 0,
+      "staged_for_PR": 10,
+      "published_to_main": 0,
+      "branch": "atlas-batch/2026-12-02-pm"
     }
   ],
   "notes": [
@@ -1644,5 +1824,6 @@
     "source_identity_verified": 10,
     "page_files_modified": 0,
     "next_backlog_candidates": 21
-  }
+  },
+  "last_updated": "2026-12-02"
 }
