@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:03:48+05:30",
+  "updated_at": "2026-12-02T19:31:04+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -2229,11 +2229,11 @@
       "created_on": "2026-12-01",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_run": "2026-12-01-am",
-      "evidence": "Primary Nature Medicine DOI/PMID and NCT record verified. Supplementary protocol/amendments and full grade 3–5/discontinuation table not yet reconciled; denominators must distinguish six-patient run-in, 39 randomized teclistamab and 14 randomized Rd.",
-      "action": "Retrieve the supplementary protocol and amendments; reconcile 64 enrolled, 59 treated, 6 safety-run-in and randomized 39:14 denominators; extract complete AE/discontinuation tables and then browser-QA the page.",
-      "verification": "Primary publication/registry identity rechecked; exact evidence and unresolved release actions recorded in data/daily-evidence-2026-12-02-pm.json. Candidate remains held; no publication or page correction merged.",
+      "evidence": "Nature Medicine full text rechecked: 60 randomized (40:20), 64 enrolled including six-patient run-in, 59 treated (45:14), randomized treated primary CR set 39:14; CR-or-better 29/39 vs0/14; protocol amended from 24 cycles to maximum 12 cycles/15 months; 7/45 early teclistamab discontinuations (2 PD,3 AE,2 patient/physician); grade 3–4 neutropenia 35.6% vs28.6%, grade 3 infections20% vs21%, CRS only grade1–2. Supplement still not fully reviewed.",
+      "action": "Inspect supplementary protocol/amendments and complete grade 3–5 event table; repair citation-title/og:url; browser-QA before release.",
+      "verification": "Primary full text re-reviewed 2026-12-02. Candidate remains held; no trial page was changed or uploaded.",
       "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening"
+      "last_reviewed_cycle": "evening-follow-up"
     },
     {
       "issue_id": "candidate-release-hold-nivolumab-btmb-basket-2026-12-01-am",
@@ -2246,11 +2246,11 @@
       "created_on": "2026-12-01",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_run": "2026-12-01-am",
-      "evidence": "Exact UMIN record R000037839 for UMIN000033182 verified; record includes tumour-agnostic bTMB-high cohort and ≥14 mutations/Mb threshold, last modified 2026-10-14. Prior registry-title mismatch is resolved; complete supplement/safety and page metadata still open.",
-      "action": "Update the page with the exact UMIN record URL and cohort amendment; inspect full supplement/protocol history and complete safety/discontinuation denominators; add citation metadata and browser-QA.",
-      "verification": "Primary publication/registry identity rechecked; exact evidence and unresolved release actions recorded in data/daily-evidence-2026-12-02-pm.json. Candidate remains held; no publication or page correction merged.",
+      "evidence": "Full ESMO Open article rechecked: nonrandomized multi-basket phase II; 70 treated; data cutoff 2024-06-30, median follow-up 7.5 months; bTMB-High ORR4/19 (21.1%; 90% CI7.5–41.9), prespecified threshold met; treatment-related grade≥3 AEs by cohort 7%,25%,16%,0%; 5 patients had six treatment-related serious AEs; no treatment-related deaths. UMIN000033182/R000037839 exact record and ≥14 mutations/Mb cohort verified.",
+      "action": "Inspect linked supplement for discontinuation and event-level safety tables; update page registry/metadata and browser-QA.",
+      "verification": "Primary full text re-reviewed 2026-12-02. Candidate remains held; no trial page was changed or uploaded.",
       "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening"
+      "last_reviewed_cycle": "evening-follow-up"
     },
     {
       "issue_id": "candidate-release-hold-sunmo-2026-12-01-am",
@@ -2263,11 +2263,11 @@
       "created_on": "2026-12-01",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_run": "2026-12-01-am",
-      "evidence": "Primary JCO safety correction: any grade ≥3 AE 64% vs 64%; treatment-related grade ≥3 AE 54% vs 55%. Staged page's 58.5% vs 57.9% is an earlier-report value and must be replaced. 2026 PRO article DOI/PMID verified.",
-      "action": "Replace the outdated safety percentages with primary JCO denominators; add the 2026 PRO paper; extract the remaining supplement/discontinuation tables; add citation metadata and browser-QA.",
-      "verification": "Primary publication/registry identity rechecked; exact evidence and unresolved release actions recorded in data/daily-evidence-2026-12-02-pm.json. Candidate remains held; no publication or page correction merged.",
+      "evidence": "Primary JCO full text confirms any grade≥3 AE 64% vs64%, treatment-related grade≥3 AE 54% vs55%, grade5 5.2% vs6.3%, AE-related discontinuation2.2% vs4.7%, 12-month KM PFS48% vs18% (absolute benefit30 pp; landmark NNT4). 2026 PRO paper also identified.",
+      "action": "Correct outdated page safety values, add structured 12-month PFS absolute_effect and NNT=4 pictogram, attach PRO analysis, finish supplement review and browser-QA.",
+      "verification": "Primary full text re-reviewed 2026-12-02. Candidate remains held; no trial page was changed or uploaded.",
       "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening"
+      "last_reviewed_cycle": "evening-follow-up"
     },
     {
       "issue_id": "candidate-release-hold-rosewood-2026-12-01-am",
