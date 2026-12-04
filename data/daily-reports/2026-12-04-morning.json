@@ -3,7 +3,7 @@
   "run_id": "2026-12-04-morning-publication-finalization",
   "run_timestamp": "2026-12-04T08:01:11+05:30",
   "cycle": "morning",
-  "status": "10 pages merged and deployed; post-merge consistency checks passed; next held-candidate slot not release-ready",
+  "status": "10 trial pages published and deployed; metadata/Trial-of-the-Day reconciliation PR #8 open pending required checks",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "branch": "main",
@@ -11,7 +11,10 @@
     "latest_main_head": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
     "pull_request": 7,
     "release_branch": "atlas-batch/2026-12-02-pm",
-    "release_branch_head": "fa01382036fd87c59fb2f66a0dcad481383d21b2"
+    "release_branch_head": "fa01382036fd87c59fb2f66a0dcad481383d21b2",
+    "metadata_reconciliation_pr": 8,
+    "metadata_reconciliation_branch": "atlas-reconcile/2026-12-04-am",
+    "metadata_reconciliation_head": "3f68621683d78911f503aa6d03c45026f8ed3a07"
   },
   "summary": {
     "uploaded_unique_trials": 10,
@@ -466,7 +469,8 @@
     "representative_live_page_browser_open": "not independently verified; browser access to pages.dev failed",
     "main_tree_page_count": 471,
     "expected_added_pages": 10,
-    "actual_added_pages": 10
+    "actual_added_pages": 10,
+    "metadata_reconciliation_pr": "open; earlier strict-validator attempt failed because the 10-page active_batch expected size was absent; active_batch configuration corrected; latest audit check not yet verified; do not merge while pending"
   },
   "integration": {
     "roster": "10 entries reconciled as published on reconciliation branch",
@@ -506,6 +510,7 @@
     "The 10 uploaded roster entries and prior upload report were stale after merge; corrected on this reconciliation branch, pending its own PR checks and merge.",
     "NCCN exact citation mapping remains unavailable for the newly published studies.",
     "Full manual clinical and guideline-freshness audit remains incomplete.",
-    "Representative live page browser-open was not possible in this run; Cloudflare deployment check confirms successful production deployment."
+    "Representative live page browser-open was not possible in this run; Cloudflare deployment check confirms successful production deployment.",
+    "Post-merge metadata/Trial-of-the-Day reconciliation is in PR #8; its latest audit/Cloudflare checks are not yet verified as passing."
   ]
 }
