@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-02-evening",
+  "run_timestamp": "2026-12-02T19:03:48+05:30",
+  "cycle": "evening",
+  "status": "INCOMPLETE",
+  "summary": "Ten candidates (11–20) remain unique and held. A follow-up source review now reconciles the full ImmunoPRISM and nivolumab bTMB primary articles and corrects SUNMO primary safety values; a valid 12-month PFS landmark NNT=4 is identified. No trial page has been changed or uploaded; the slot remains INCOMPLETE at 0/10.",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "working_branch": "atlas-batch/2026-12-02-pm",
+    "branch_head_commit": "cc8ad46e7c6a2ef7625b4507d5d59799fa5ff3f8",
+    "main_changed": false,
+    "new_trial_pages": 0,
+    "roster_changes": 0,
+    "evidence_index_changes": 0,
+    "archive_changes": 0,
+    "trial_of_the_day_changes": 0,
+    "evidence_commit_sha": "cc8ad46e7c6a2ef7625b4507d5d59799fa5ff3f8",
+    "branch_head_commit_at_evidence_commit": "cc8ad46e7c6a2ef7625b4507d5d59799fa5ff3f8",
+    "note": "The evidence/report commit SHA is recorded here. A subsequent report-pointer commit may advance the branch head; the final branch head is independently verified in the ChatGPT completion report.",
+    "latest_verified_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "latest_working_branch_commit_before_report_update": "96e3b6a0d584ba123ac3966a9efa6a7f3da4ed46"
+  },
+  "existing_pages_audited": {
+    "staged_candidate_pages_manually_inspected": 10,
+    "canonical_main_pages_manually_reaudited_this_run": 0,
+    "total_canonical_main_pages": 460,
+    "full_manual_clinical_audit_complete": false,
+    "repairs_made": 0,
+    "note": "The ten staged candidate drafts were read and compared with primary evidence; this is not a full audit of the 460 canonical main pages."
+  },
+  "repair_queue": {
+    "open_before": 168,
+    "open_after": 168,
+    "resolved_before": 54,
+    "resolved_after": 54,
+    "new_items_added": 0,
+    "items_closed": 0,
+    "candidate_holds_updated": 10
+  },
+  "nccn_guideline_review": {
+    "nccn_full_guideline_attempts": 1,
+    "nccn_full_guideline_accessible": 0,
+    "nccn_insights_articles_with_full_reference_list_reviewed": 1,
+    "nccn_insights_version": "Cervical Cancer v1.2024 (historical; not the full current guideline)",
+    "current_nccn_metadata_record": "Cervical Cancer v2.2026; metadata only",
+    "alternative_guideline_full_texts_reviewed": 1,
+    "alternative_guideline": "ESMO Cervical Cancer CPG, last update July 2026; online 24 September 2026",
+    "exact_historical_nccn_insights_mappings": 3,
+    "exact_esmo_mappings": 3,
+    "current_full_nccn_mappings": 0,
+    "pending_nccn_mappings": 69,
+    "coverage_ledger_after_follow_up": {
+      "guideline_metadata_entries": 18,
+      "source_access_records": 41,
+      "pending_trial_mappings": 69,
+      "alternative_guideline_sources": 2,
+      "full_current_nccn_guidelines_accessible_in_this_slot": 0
+    }
+  },
+  "candidates": {
+    "new_candidates_screened": 0,
+    "backlog_candidates_reaudited": 10,
+    "unique_underlying_studies": 10,
+    "primary_publication_and_registry_identity_verified": 10,
+    "duplicates": 0,
+    "held": 10,
+    "rejected": 0,
+    "published": 0
+  },
+  "uploaded_cases": [],
+  "duplicate_check": [
+    {
+      "trial_id": "chlorophyllin-tnt",
+      "candidate": "Chlorophyllin TNT toxicity prevention",
+      "primary_doi": "10.1001/jamaoncol.2026.4843",
+      "primary_pmid": "43084277",
+      "registry_id": "NCT05856305; CTRI/2023/04/051458",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "immunoprism",
+      "candidate": "ImmunoPRISM",
+      "primary_doi": "10.1038/s41591-026-04642-w",
+      "primary_pmid": "42728379",
+      "registry_id": "NCT05469893",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "nivolumab-btmb-basket",
+      "candidate": "Nivolumab ctDNA/bTMB basket study",
+      "primary_doi": "10.1016/j.esmoop.2026.108578",
+      "primary_pmid": "42854587",
+      "registry_id": "UMIN000033182",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "sunmo",
+      "candidate": "SUNMO",
+      "primary_doi": "10.1200/JCO-25-01957",
+      "primary_pmid": "41037766",
+      "registry_id": "NCT05171647",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "rosewood",
+      "candidate": "ROSEWOOD",
+      "primary_doi": "10.1200/JCO.23.00775",
+      "primary_pmid": "37506346",
+      "registry_id": "NCT03332017",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "panova-3",
+      "candidate": "PANOVA-3",
+      "primary_doi": "10.1200/JCO-25-00746",
+      "primary_pmid": "40448572",
+      "registry_id": "NCT03377491",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "paradigm",
+      "candidate": "PARADIGM",
+      "primary_doi": "10.1001/jama.2023.4428",
+      "primary_pmid": "37071094",
+      "registry_id": "NCT02394795",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "gog-240",
+      "candidate": "GOG-240",
+      "primary_doi": "10.1056/NEJMoa1309748",
+      "primary_pmid": "24552320",
+      "registry_id": "NCT00803062",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "empower-cervical1",
+      "candidate": "EMPOWER-Cervical 1",
+      "primary_doi": "10.1056/NEJMoa2112187",
+      "primary_pmid": "35139273",
+      "registry_id": "NCT03257267",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    },
+    {
+      "trial_id": "innovatv-301",
+      "candidate": "innovaTV 301",
+      "primary_doi": "10.1056/NEJMoa2313811",
+      "primary_pmid": "38959480",
+      "registry_id": "NCT04697628",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "note": "Current main roster/archive/ToD exact-identity check found no match. Prior 44-file daily-evidence cross-run reconciliation is retained; this slot did not re-fetch all daily-evidence files."
+    }
+  ],
+  "nnt_nnh_visualisation_qa": {
+    "existing_nnt_records_reviewed": 2,
+    "arithmetic_passed": 2,
+    "proposed_nnt_records": 3,
+    "proposed_nnt_arithmetic_passed": 3,
+    "nnh_claims": 0,
+    "browser_visualisation_qa": "not completed",
+    "existing_chlorophyllin_nnt_horizon": "confirmed from full primary article: treatment initiation through 3 months after completion of treatment",
+    "caveats": "Chlorophyllin NNT horizons now confirmed from full article. PANOVA-3 and innovaTV 301 landmark survival NNTs remain proposed and not yet added to page markup.",
+    "note": "Two existing Chlorophyllin toxicity NNT calculations have correct arithmetic but their event window needs primary-source confirmation. Three proposed landmark NNT calculations have correct arithmetic: PANOVA-3 12-month OS NNT13 and innovaTV 301 12-month OS NNT8 remain source/denominator-pending; SUNMO 12-month PFS 48% vs18% is verified in the primary JCO article (30 pp; NNT4). None is integrated into page markup or browser-verified.",
+    "page_markup_integrated": 0,
+    "browser_render_qa": "not completed"
+  },
+  "integration": {
+    "master_roster": "unchanged; 467 entries / 460 unique canonical page paths",
+    "evidence_index": "unchanged; 460 unique trial links, 0 missing/extra links",
+    "archive": "unchanged; 16/16 entries resolve",
+    "trial_of_the_day": "unchanged; no candidate added",
+    "review_queue": "updated with second-slot source findings and precise holds",
+    "repair_queue": "updated with candidate-specific evidence and next actions; counts unchanged",
+    "nccn_coverage_ledger": "updated with NCCN Insights v1.2024 and ESMO 2026 exact cervical references; current NCCN v2.2026 mapping remains pending",
+    "deferred_negative_queue": "unchanged; no new negative/contrary trial identified"
+  },
+  "validation": {
+    "json_structure": "validated in authoring runtime before commit",
+    "local_strict_release_validator": "not run — no network-enabled local checkout",
+    "browser_render_qa": "not completed",
+    "pr_checks": "not run",
+    "pull_request": "not opened",
+    "merge": "not attempted",
+    "cloudflare_deployment": "not checked; no merge occurred",
+    "batch_size_unit_tests": "6/6 equivalent helper tests passed locally; full repository validator not run",
+    "batch_size_patch": {
+      "status": "committed to the working branch only",
+      "validator_commit_sha": "aa687e1f748e2e024e803a603a79c3be9ea049db",
+      "regression_test_commit_sha": "46abef376293ca57ee572b31ed33597fabe343ac",
+      "isolated_unit_test_result": "6/6 pass",
+      "full_release_validator": "not run",
+      "note": "The validator now resolves an explicit active_batch expected_new_unique_pages/expected_batch_size, defaults historical batches to 30, and rejects stale active_batch dates. It has not been merged or run as the full repository release validator."
+    }
+  },
+  "cumulative_progress": {
+    "canonical_page_proxy": 460,
+    "target": 1000,
+    "remaining": 540,
+    "percent": 46,
+    "new_pages_this_run": 0,
+    "caveat": "460 is the unique canonical-page proxy; the exact underlying-study count still requires alias-level reconciliation."
+  },
+  "blockers": [
+    "Full supplements/protocols and event-level safety/discontinuation tables remain incomplete for several candidates; Chlorophyllin full article is inspected but its Supplement 1/2 are still pending.",
+    "Four staged drafts have missing citation_title/og:url metadata; SUNMO safety values require correction.",
+    "PANOVA-3 and innovaTV 301 require structured landmark NNT records and page updates.",
+    "Browser-rendered QA was not completed.",
+    "The strict local release validator could not be run because a network-enabled local checkout was unavailable; no PR was opened.",
+    "No candidate page files were updated in this follow-up; browser-rendered QA remains outstanding.",
+    "The 10-trial release remains blocked by uninspected supplements/protocols and page-level corrections, including SUNMO's NNT pictogram."
+  ],
+  "next_actions": [
+    "Inspect Chlorophyllin Supplement 1 protocol and Supplement 2 eTables; correct 76 randomized/73 treated denominator, acute toxicity window, exploratory 1-year outcomes, death/discontinuation and false ToD label.",
+    "Inspect the Nivolumab UMIN protocol history and complete supplement-level safety/discontinuation tables.",
+    "Correct SUNMO primary grade ≥3 AE rates and attach the 2026 PRO paper.",
+    "Attach ROSEWOOD final analysis; extract full original safety/discontinuation tables.",
+    "Attach PANOVA-3 PRO paper and structured 12-month OS NNT; inspect full device-related safety/discontinuation supplement.",
+    "Retrieve PARADIGM Supplement 3 and exact discontinuation/dose-intensity tables.",
+    "Complete GOG-240, EMPOWER-Cervical 1 and innovaTV 301 supplement-level safety/PRO reconciliation; update exact guideline provenance.",
+    "Run browser-render QA and the full strict release validator locally; do not open a PR until all ten pages pass.",
+    "Add SUNMO structured absolute_effect for 12-month PFS 48% vs18% (30 pp; NNT=4) and correct the primary JCO grade ≥3 AE denominators on the page.",
+    "Complete remaining supplements/protocols for all ten candidates, repair citation-title/og:url metadata, and browser-QA all ten pages before PR."
+  ],
+  "persistent_evidence_path": "data/daily-evidence-2026-12-02-pm.json",
+  "persistent_report_path": "data/daily-reports/2026-12-02-evening.json",
+  "follow_up_timestamp": "2026-12-02T19:31:04+05:30",
+  "source_follow_up": {
+    "reviewed_at": "2026-12-02T19:31:04+05:30",
+    "trials": [
+      "ImmunoPRISM",
+      "Nivolumab ctDNA/bTMB basket",
+      "SUNMO"
+    ],
+    "details": [
+      "ImmunoPRISM: full Nature Medicine article rechecked for 60 randomized, 64 enrolled, 59 treated, run-in and randomized denominators, dose amendment, primary CR, treatment discontinuation and selected grade 3–4 toxicity; supplement still pending.",
+      "Nivolumab bTMB: full ESMO Open methods/results rechecked for protocol phases, eligibility, dosing, cohort denominators, 2024-06-30 data cutoff, 7.5-month median follow-up, cohort-specific grade ≥3 treatment-related AEs, serious AEs and ctDNA landmark analysis; supplement still pending.",
+      "SUNMO: primary JCO safety denominators confirmed as 64% vs64% any grade ≥3 and 54% vs55% treatment-related grade ≥3; 12-month KM PFS 48% vs18% supports landmark NNT=4."
+    ],
+    "evidence_commit_sha": "96e3b6a0d584ba123ac3966a9efa6a7f3da4ed46",
+    "review_queue_commit_sha": "d0e50ac5fdc2b2485a46edc0ef8bbe83b359b39b",
+    "repair_queue_commit_sha": "5c53767ef8805f88f7931e4cbfbb09852f94418c",
+    "infrastructure_patch": {
+      "branch": "atlas-batch/2026-12-02-pm",
+      "validator_commit_sha": "aa687e1f748e2e024e803a603a79c3be9ea049db",
+      "batch_size_test_commit_sha": "46abef376293ca57ee572b31ed33597fabe343ac",
+      "unit_tests": "6/6 equivalent batch-size logic tests passed locally; full repository release validator not run"
+    },
+    "disposition": "All ten remain held; no pages uploaded."
+  },
+  "page_qa": {
+    "nnt_updates_required": [
+      "sunmo 12-month PFS landmark NNT 4"
+    ]
+  },
+  "main_reconciliation": {
+    "main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+    "roster_entries": 467,
+    "unique_roster_ids": 467,
+    "unique_canonical_roster_paths": 460,
+    "roster_page_paths_found": 460,
+    "canonical_trial_pages": 460,
+    "physical_trial_page_index_files": 461,
+    "redirect_or_stub_pages": 1,
+    "redirect_or_stub_paths": [
+      "trial-pages/rosel/index.html"
+    ],
+    "evidence_index_unique_links": 460,
+    "missing_roster_index_links": 0,
+    "extra_index_links": 0,
+    "archive_entries": 16,
+    "archive_entries_missing_from_roster": 0,
+    "current_trial_of_day": {
+      "date": "2026-11-17",
+      "id": "panku-esophagus01",
+      "trial": "PANKU-Esophagus01"
+    },
+    "previous_trial_of_day": {
+      "date": "2026-11-08",
+      "id": "gemx",
+      "trial": "GemX"
+    },
+    "dated_trial_of_day_history_files": 12,
+    "candidate_exact_matches_in_current_previous_or_dated_tod": 0,
+    "manual_clinical_audit_complete": false,
+    "audit_note": "All 460 unique roster page targets were reconciled against the tree and evidence index. The 461st physical index.html is the ROSEL redirect/stub, not a separate canonical study. This is structural reconciliation, not a full manual clinical audit of 460 pages."
+  },
+  "deferred_negative_queue": {
+    "items": 21,
+    "new_items_added_this_follow_up": 0,
+    "status": "unchanged; existing contrary-evidence items preserved"
+  }
+}
