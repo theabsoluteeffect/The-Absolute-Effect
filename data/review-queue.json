@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
-  "source_of_truth_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
+  "updated_at": "2026-12-04T08:01:00+05:30",
+  "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
     "total_candidates": 30,
     "processed_candidates": 30,
     "held_candidates": 22,
-    "published_candidates": 0,
+    "published_candidates": 8,
     "remaining_candidates": 22,
     "next_slot": 4,
     "next_slot_candidates": [
@@ -28,12 +28,12 @@
       "candidates_cleared_for_release": 0,
       "candidates_still_held": 30,
       "new_unique_candidates_screened": 0,
-      "note": "All 30 candidates in the original backlog have now been screened/re-audited across three ten-candidate slots: candidates 21–30 on 2026-12-01 evening, candidates 1–10 on 2026-12-02 morning, and candidates 11–20 on 2026-12-02 evening. All 30 remain held; 0 pages have been published; no backlog candidates remain unprocessed. The next slot must begin fresh candidate discovery or continue evidence/page remediation of held candidates; it must not claim that candidates 21–30 are still awaiting screening."
+      "note": "All 30 original backlog candidates have been screened/re-audited across three ten-candidate slots. Eight original-backlog candidates are now published through PR #7; 22 remain held. The next remediation slot is the ten candidates listed in next_slot_candidates."
     },
-    "status": "30-candidate backlog screened; 8 first-slot candidates promoted into 2 December release; 22 remain held",
+    "status": "30-candidate backlog screened; 8 original-backlog candidates published in PR #7; 22 remain held for remediation",
     "candidates_cleared_for_release": 8,
-    "candidates_staged_for_release": 8,
-    "next_action": "After this release is merged, continue remediation with the next 10 held backlog candidates; do not re-screen the eight promoted candidates."
+    "candidates_staged_for_release": 0,
+    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies."
   },
   "items": [
     {

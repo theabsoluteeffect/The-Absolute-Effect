@@ -1,14 +1,17 @@
 {
   "run_timestamp": "2026-12-02T20:20:00+05:30",
   "cycle": "evening",
-  "status": "PR OPEN — VALIDATOR REMEDIATION PUSHED; AWAITING REQUIRED CHECKS",
+  "status": "MERGED AND DEPLOYED — POST-MERGE AUDIT PASSED",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "branch": "atlas-batch/2026-12-02-pm",
     "base_main_commit": "8315e5e5dda454ab83d62911a1c22e0dac5f732c",
     "branch_head_before": "dc3c9aaed229d8dd3081b238940f73767a259a52",
     "branch_commit_sha": "37ab622447e0350a3f4670b5bd0ffa24bc8278cd",
-    "main_unchanged": true
+    "main_unchanged": true,
+    "merge_commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+    "main_head_after_postmerge_workflow": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
+    "main_changed": true
   },
   "existing_canonical_pages": {
     "total_on_main": 460,
@@ -45,12 +48,164 @@
     "duplicates": 5,
     "held_this_run": 0,
     "staged_for_PR": 10,
-    "uploaded": 0,
+    "uploaded": 10,
     "backlog_candidates_promoted": 8,
     "new_candidates": 2,
-    "remaining_backlog_held": 22
+    "remaining_backlog_held": 22,
+    "published": 10
   },
-  "uploaded_cases": [],
+  "uploaded_cases": [
+    {
+      "trial": "ALINA",
+      "id": "alina",
+      "primary_title": "Alectinib in Resected ALK-Positive Non–Small-Cell Lung Cancer",
+      "doi": "10.1056/NEJMoa2310532",
+      "pmid": "38598794",
+      "registry_id": "NCT03456076",
+      "page_path": "trial-pages/alina/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/alina/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "LITESPARK-005",
+      "id": "litespark-005",
+      "primary_title": "Belzutifan versus Everolimus for Advanced Renal-Cell Carcinoma",
+      "doi": "10.1056/NEJMoa2313906",
+      "pmid": "39167807",
+      "registry_id": "NCT04195750",
+      "page_path": "trial-pages/litespark-005/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/litespark-005/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "NICHE-2",
+      "id": "niche-2",
+      "primary_title": "Neoadjuvant Immunotherapy in Locally Advanced Mismatch Repair–Deficient Colon Cancer",
+      "doi": "10.1056/NEJMoa2400634",
+      "pmid": "38838311",
+      "registry_id": "NCT03026140",
+      "page_path": "trial-pages/niche-2/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/niche-2/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "SUNLIGHT",
+      "id": "sunlight",
+      "primary_title": "Trifluridine–Tipiracil and Bevacizumab in Refractory Metastatic Colorectal Cancer",
+      "doi": "10.1056/NEJMoa2214963",
+      "pmid": "37133585",
+      "registry_id": "NCT04737187",
+      "page_path": "trial-pages/sunlight/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/sunlight/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "ZUMA-7",
+      "id": "zuma-7",
+      "primary_title": "Axicabtagene Ciloleucel as Second-Line Therapy for Large B-Cell Lymphoma",
+      "doi": "10.1056/NEJMoa2116133",
+      "pmid": "34891224",
+      "registry_id": "NCT03391466",
+      "page_path": "trial-pages/zuma-7/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/zuma-7/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "Early vs routine ONS in NPC",
+      "id": "early-ons-npc",
+      "primary_title": "Early vs Routine Oral Nutritional Supplementation During Concurrent Chemoradiotherapy for Nasopharyngeal Carcinoma: A Randomized Clinical Trial",
+      "doi": "10.1001/jamaoncol.2026.4535",
+      "pmid": "43018988",
+      "registry_id": "NCT04823468",
+      "page_path": "trial-pages/early-ons-npc/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/early-ons-npc/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "CUPISCO",
+      "id": "cupisco",
+      "primary_title": "Molecularly guided therapy versus chemotherapy after disease control in unfavourable cancer of unknown primary (CUPISCO): an open-label, randomised, phase 2, multicentre, international trial",
+      "doi": "10.1016/S0140-6736(24)00814-6",
+      "pmid": "39096924",
+      "registry_id": "NCT03498521",
+      "page_path": "trial-pages/cupisco/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/cupisco/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "FIND",
+      "id": "find-ctdna-surveillance",
+      "primary_title": "Dynamic Circulating Tumor DNA Methylation Monitoring Guiding Postoperative Surveillance in Nonmetastatic Colorectal Cancer: A Prospective, Randomized, Phase III FIND Trial",
+      "doi": "10.1200/JCO-25-03009",
+      "pmid": "42525894",
+      "registry_id": "NCT05904665",
+      "page_path": "trial-pages/find-ctdna-surveillance/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/find-ctdna-surveillance/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "lidERA",
+      "id": "lidera",
+      "primary_title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
+      "doi": "10.1056/NEJMoa2608669",
+      "pmid": null,
+      "registry_id": "NCT04961996",
+      "page_path": "trial-pages/lidera/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/lidera/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    },
+    {
+      "trial": "PRABITAS",
+      "id": "prabitas",
+      "primary_title": "14-day versus 28-day trifluridine/tipiracil plus bevacizumab for refractory metastatic colorectal cancer (PRABITAS): a pragmatic, multicentre, open-label, randomised, phase 3, non-inferiority trial in Japan",
+      "doi": "10.1016/S0140-6736(26)01782-4",
+      "pmid": "42925880",
+      "registry_id": "jRCTs041230120",
+      "page_path": "trial-pages/prabitas/index.html",
+      "page_url": "https://theabsoluteeffect.pages.dev/trial-pages/prabitas/",
+      "status": "published",
+      "uploaded": true,
+      "merged": true,
+      "commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
+      "deployment_status": "success"
+    }
+  ],
   "staged_cases": [
     {
       "trial": "ALINA",
@@ -236,22 +391,24 @@
   },
   "validation": {
     "local_release_validator": "not run — no local repository checkout; manual checks performed against live branch files",
-    "branch_push_ci": "PR run #46913161583 first pass failed; remediation commit pushed; rerun pending",
-    "outcome_visualization_audit": "pending rerun after remediation",
-    "browser_preview": "pending",
+    "branch_push_ci": "passed on final PR head fa01382036fd87c59fb2f66a0dcad481383d21b2",
+    "outcome_visualization_audit": "passed on final PR head fa01382036fd87c59fb2f66a0dcad481383d21b2",
+    "browser_preview": "Cloudflare preview deployment successful; production page browser-open not independently available",
     "PR": "open; awaiting rerun of required checks",
-    "merge": "not attempted",
+    "merge": "merged as bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
     "deployment": "not checked",
     "manual_static_page_checks": "10/10 passed; FIND current-practice heading dated; no-NNT metadata corrected",
     "manual_static_validation": "10/10 title/H1, identity, DOI, registry, required sections, chart, page length and NNT consistency pass",
-    "strict_release_validator": "first PR run failed; 15 findings remediated in follow-up commit; rerun pending"
+    "strict_release_validator": "passed",
+    "pr": "PR #7 merged",
+    "cloudflare_deployment": "production deployment successful for main commit 27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3"
   },
   "cumulative": {
-    "published_unique_canonical_pages": 460,
+    "published_unique_canonical_pages": 471,
     "staged_unique_pages": 10,
     "target": 1000,
-    "published_progress_percent": 46,
-    "remaining_published_gap": 540
+    "published_progress_percent": 47.1,
+    "remaining_published_gap": 529
   },
   "blockers": [
     "Branch-push strict release validator and outcome-visualization audit must pass before PR creation.",
@@ -259,11 +416,10 @@
     "NCCN exact citation mapping remains open because official full guideline/reference lists were inaccessible."
   ],
   "next_actions": [
-    "Push branch commit and inspect strict release validator and outcome-visualization audit.",
-    "Fix any CI failures on the same branch; inspect preview.",
-    "Open PR only after branch CI passes; wait for all PR checks.",
-    "Merge only after all checks pass; verify main page count, roster/index/archive and Cloudflare production deployment.",
-    "After merge, update this report with the uploaded-case table and verified merge/deployment details."
+    "Continue remediation of the next ten held candidates in data/review-queue.json; retrieve remaining supplements/protocols and complete source-level tables.",
+    "Correct and browser-QA held candidate pages only after complete primary-source reconciliation.",
+    "Maintain exact NCCN provenance as pending where full official guideline/reference lists remain inaccessible.",
+    "Complete the full page-by-page clinical freshness audit; static workflow success is not a substitute."
   ],
   "validator_first_run": {
     "run_id": 46913161583,
