@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-04T19:01:00+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -1825,5 +1825,31 @@
     "page_files_modified": 0,
     "next_backlog_candidates": 21
   },
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-02",
+  "last_attempt": {
+    "date": "2026-12-04",
+    "cycle": "pm",
+    "branch": "atlas-batch/2026-12-04-pm",
+    "base_main_commit": "d0d2a512cdd4c65c37d97b5577a767b119d09a09",
+    "status": "incomplete — no trial pages cleared for release",
+    "candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "staged_page_files_retrieved": 8,
+    "staged_page_files_missing": 2,
+    "primary_source_lookups_with_relevant_results": 9,
+    "new_unique_trials_verified": 0,
+    "uploads": 0,
+    "duplicate_checks": "No fresh full-roster/archive/ToD duplicate reconciliation performed in this slot; retain prior queue dispositions only.",
+    "note": "Eight held canonical page drafts were retrievable from atlas-batch/2026-11-27-am. The empower-cervical-1 and innovativ-301 page paths were not present on that branch. Primary-source lookups retrieved useful material for nine candidates, but supplement/protocol-level review, complete page reconciliation and browser QA remain incomplete. Do not advance the backlog pointer."
+  }
 }
