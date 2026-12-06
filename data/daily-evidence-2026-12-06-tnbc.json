@@ -3,8 +3,10 @@
     "date": "2026-12-06",
     "cycle": "user_requested_individual_addition",
     "branch": "atlas-breast-tnbc-2026-12-06",
-    "status": "staged_for_PR",
-    "run_at": "2026-12-06T17:05:00+05:30"
+    "status": "published_and_deployed",
+    "run_at": "2026-12-06T17:05:00+05:30",
+    "merge_commit_sha": "cb050be1517096514ddaf2407b794b80bba5f074",
+    "main_head_after_merge": "79b0f6415e8cfcad679ed8a340a6f6985e5b6b15"
   },
   "summary": {
     "new_unique": 2,
@@ -13,7 +15,9 @@
       "keynote-522"
     ],
     "duplicates": 0,
-    "staged": 2
+    "staged": 0,
+    "uploaded_to_main": 2,
+    "published": 2
   },
   "candidates": [
     {
@@ -24,7 +28,7 @@
       "source_verified": true,
       "doi_title_verified": true,
       "uploaded_to_branch": true,
-      "published_to_main": false,
+      "published_to_main": true,
       "classification": "Randomized, open-label phase II trial",
       "evidence_maturity": "Full primary publication, Annals of Oncology 2026",
       "absolute_effect": {
@@ -40,7 +44,10 @@
         "source_doi": "10.1016/j.annonc.2025.12.015",
         "source_type": "Randomized phase II primary publication"
       },
-      "source": "https://doi.org/10.1016/j.annonc.2025.12.015"
+      "source": "https://doi.org/10.1016/j.annonc.2025.12.015",
+      "uploaded_to_main": true,
+      "main_commit_sha": "cb050be1517096514ddaf2407b794b80bba5f074",
+      "deployment_status": "Cloudflare Pages production deployment successful"
     },
     {
       "trial_id": "thomas-ultra-low-dose-nivolumab",
@@ -50,7 +57,7 @@
       "source_verified": true,
       "doi_title_verified": true,
       "uploaded_to_branch": true,
-      "published_to_main": false,
+      "published_to_main": true,
       "classification": "Retrospective matched case-control cohort; not randomized",
       "evidence_maturity": "Conference abstract, SABCS 2023; published in Cancer Research 2024",
       "absolute_effect": {
@@ -64,7 +71,10 @@
         "source_doi": "10.1158/1538-7445.SABCS23-PO5-03-11",
         "source_type": "Retrospective matched case-control conference abstract"
       },
-      "source": "https://doi.org/10.1158/1538-7445.SABCS23-PO5-03-11"
+      "source": "https://doi.org/10.1158/1538-7445.SABCS23-PO5-03-11",
+      "uploaded_to_main": true,
+      "main_commit_sha": "cb050be1517096514ddaf2407b794b80bba5f074",
+      "deployment_status": "Cloudflare Pages production deployment successful"
     },
     {
       "trial_id": "keynote-522",
