@@ -27,10 +27,10 @@
     "NSCLC-specific primary-setting taxonomy: use only Early, Metastatic, Adjuvant, Neoadjuvant, or Consolidation. Do not use Relapsed / Refractory, Advanced / Metastatic, Locally Advanced, Perioperative, or other primary-setting labels for NSCLC. Classify previously treated/progressed advanced NSCLC as Metastatic and retain relapse/progression/prior-line context in separate metadata or setting_detail. Use Neoadjuvant for perioperative trials whose treatment begins preoperatively; use Consolidation for post-definitive CRT systemic therapy; use Early for localized/locally advanced non-metastatic definitive-treatment trials."
   ],
   "audit": {
-    "permanent_trial_pages": 460,
+    "permanent_trial_pages": 462,
     "unique_archive_additions": 4,
     "unique_trial_of_day_records_already_in_trial_pages": 4,
-    "total_unique_trials": 467,
+    "total_unique_trials": 469,
     "trial_pages_checked_from_recursive_git_tree": true,
     "evidence_index_checked": true,
     "trial_archive_checked": true,
@@ -90,7 +90,7 @@
       "LACC trial",
       "SHAPE"
     ],
-    "last_quality_check": "2026-12-02",
+    "last_quality_check": "2026-12-06",
     "dropdown_questions_rewritten": "2026-09-23",
     "dropdown_questions_rewritten_count": 66,
     "current_trial_of_the_day": "lidERA",
@@ -1390,7 +1390,14 @@
       "pr5_merge_commit": "8c521b631056b3eca7f01b613cf54e6db336bee6",
       "cloudflare_deployment": "success"
     },
-    "last_publication_metadata_reconciliation": "2026-12-04"
+    "last_publication_metadata_reconciliation": "2026-12-04",
+    "last_individual_addition": {
+      "date": "2026-12-06",
+      "new_pages": 2,
+      "existing_keynote_522_reused": true,
+      "archive_and_current_tod_checked": true,
+      "duplicate_audit": "PASS: PLANeT and Thomas cohort absent from roster/archive/current ToD; KEYNOTE-522 already present and not duplicated."
+    }
   },
   "trials": [
     {
@@ -11885,9 +11892,91 @@
       "main_commit_sha": "bc6e4ddd0cd8127141d7046004083fd8771f1b6f",
       "deployment_status": "Cloudflare Pages deployment successful",
       "published_on": "2026-12-04"
+    },
+    {
+      "id": "planet",
+      "trial": "PLANeT",
+      "site": "Breast Cancer",
+      "source": "trial-pages/planet/",
+      "path": "trial-pages/planet/",
+      "discipline": "Medical",
+      "setting": "Neoadjuvant / Preoperative",
+      "setting_detail": "Stage II–III localized TNBC · low-dose pembrolizumab plus dose-dense AC→paclitaxel",
+      "question": "In previously untreated stage II–III TNBC, does pembrolizumab 50 mg every 6 weeks added to dose-dense neoadjuvant AC→paclitaxel improve pCR versus chemotherapy alone?",
+      "aliases": [
+        "PLANeT",
+        "PLANeT trial",
+        "Pembrolizumab Low dose in Addition to NACT in TNBC",
+        "PMID 41443410",
+        "DOI 10.1016/j.annonc.2025.12.015"
+      ],
+      "primary": "https://doi.org/10.1016/j.annonc.2025.12.015",
+      "primary_title": "A phase II, randomized, open-label study to evaluate low-dose pembrolizumab plus chemotherapy versus chemotherapy as neoadjuvant therapy for localized triple-negative breast cancer (TNBC) (PLANeT trial-Pembrolizumab Low dose in Addition to NACT in TNBC)",
+      "pmid": "41443410",
+      "study_design": "Randomized, open-label phase II trial",
+      "evidence_maturity": "Full primary publication, Annals of Oncology 2026",
+      "sample_size": "157 enrolled; intention-to-treat analysis",
+      "population": "Previously untreated stage II–III TNBC patients lacking access to standard-dose pembrolizumab",
+      "intervention": "Dose-dense doxorubicin–cyclophosphamide x4 followed by paclitaxel x4 plus pembrolizumab 50 mg every 6 weeks for 3 cycles",
+      "comparator": "Same dose-dense AC→paclitaxel chemotherapy without pembrolizumab",
+      "primary_endpoint": "Pathological complete response in the intention-to-treat population",
+      "follow_up": "pCR at surgery; mature EFS/OS benefit not established",
+      "absolute_effect": {
+        "endpoint": "Pathological complete response",
+        "horizon": "At surgery",
+        "treatment_rate_pct": 53.8,
+        "control_rate_pct": 40.5,
+        "benefit_percentage_points": 13.3,
+        "nnt": 8,
+        "ci": "90% CI 0.3–26.3 percentage points",
+        "p_value": "one-sided P=0.047",
+        "calculation": "ceil(100 / 13.3) = 8",
+        "source_doi": "10.1016/j.annonc.2025.12.015",
+        "source_type": "Randomized phase II primary publication"
+      },
+      "safety": "Grade ≥3 toxicities 50.0% vs 59.5%; descriptive arm rates",
+      "limitations": "Single-centre phase II; small sample; pCR primary endpoint; no mature survival evidence; chemotherapy backbone differs from KEYNOTE-522; pembrolizumab, not nivolumab.",
+      "freshness_review_status": "Primary publication checked 2026-12-06; guideline-level and mature survival review pending.",
+      "outcome_visual_review_status": "Source-reported pCR visualization and absolute-effect display included; browser-rendered QA pending.",
+      "quality_check_date": "2026-12-06"
+    },
+    {
+      "id": "thomas-ultra-low-dose-nivolumab",
+      "trial": "Thomas Z et al. ultra-low-dose nivolumab",
+      "site": "Breast Cancer",
+      "source": "trial-pages/thomas-ultra-low-dose-nivolumab/",
+      "path": "trial-pages/thomas-ultra-low-dose-nivolumab/",
+      "discipline": "Medical",
+      "setting": "Neoadjuvant / Preoperative",
+      "setting_detail": "Predominantly stage III locally advanced/borderline-operable TNBC · ddDCEP with or without ultra-low-dose nivolumab",
+      "question": "In locally advanced/borderline-operable TNBC, is ultra-low-dose nivolumab added to dose-dense cisplatin-based neoadjuvant chemotherapy associated with improved pCR versus chemotherapy alone?",
+      "aliases": [
+        "Thomas Z et al.",
+        "Ultra-low dose nivolumab ddDCEP TNBC",
+        "SABCS23-PO5-03-11",
+        "DOI 10.1158/1538-7445.SABCS23-PO5-03-11"
+      ],
+      "primary": "https://doi.org/10.1158/1538-7445.SABCS23-PO5-03-11",
+      "primary_title": "Abstract PO5-03-11: Ultra-low dose nivolumab added to dose-dense, cisplatin-based neoadjuvant chemotherapy in locally advanced, borderline operable triple negative breast cancer: A matched case-control study",
+      "study_design": "Retrospective matched case-control cohort; not randomized",
+      "evidence_maturity": "Conference abstract, SABCS 2023; published in Cancer Research 2024",
+      "sample_size": "132 source cohort (105 ddDCEP alone; 27 ddDCEP+nivolumab); 26 matched pairs in primary matched comparison",
+      "population": "Locally advanced/borderline-operable TNBC; approximately 85% stage III in matched cohort",
+      "intervention": "Dose-dense DCEP alternating docetaxel/cyclophosphamide with epirubicin/cisplatin every 2 weeks for 8 cycles plus nivolumab <0.6 mg/kg every 2 weeks; median 0.27 mg/kg",
+      "comparator": "Dose-dense DCEP alone",
+      "primary_endpoint": "Pathological complete response in matched surgical cohort",
+      "follow_up": "Median follow-up 9 months",
+      "exploratory_subgroup": "Within nivolumab cases, pCR 69.2% above-median dose versus 15.4% below-median dose (P=0.015); small, non-randomized exploratory dose subgroup, not a treatment-control comparison.",
+      "safety": "Hypothyroidism 11.5% among nivolumab cases; early median follow-up 9 months.",
+      "limitations": "Retrospective, single-centre, 26 matched pairs, short follow-up, confounding; no overall pCR benefit; dose subgroup hypothesis-generating only.",
+      "freshness_review_status": "Primary abstract checked 2026-12-06; full publication and guideline review pending.",
+      "outcome_visual_review_status": "Matched-cohort pCR rates visualized; exploratory subgroup separately labelled; no NNT; browser-rendered QA pending.",
+      "quality_check_date": "2026-12-06",
+      "descriptive_outcome": true,
+      "nnt_not_calculated_reason": "No NNT is calculated: overall matched-cohort pCR was identical and the exploratory dose subgroup is non-randomized."
     }
   ],
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "batch_date": "2026-11-17",
   "permanent_trial_pages_count_definition": "Unique roster page paths after stripping anchor fragments; shared-anchor studies count as separate underlying trials but share one canonical page. Redirect-only ROSEL wrapper is excluded.",
   "active_batch": {
@@ -11955,5 +12044,17 @@
     "merged_on": "2026-12-04",
     "cloudflare_deployment_status": "success",
     "verification": "PR #7 required checks passed; main tree contains all ten canonical pages; post-merge audit and deployment checks succeeded."
+  },
+  "last_individual_addition": {
+    "date": "2026-12-06",
+    "new_trials": [
+      "planet",
+      "thomas-ultra-low-dose-nivolumab"
+    ],
+    "existing_trial_updated": "keynote-522",
+    "existing_trial_not_duplicated": true,
+    "source_review": "PLANeT primary PubMed/Annals of Oncology record verified; Thomas Z et al. AACR/Cancer Research abstract verified; KEYNOTE-522 existing page and roster entry confirmed.",
+    "upload_branch": "atlas-breast-tnbc-2026-12-06",
+    "status": "staged_for_PR"
   }
 }
