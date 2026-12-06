@@ -1,0 +1,84 @@
+{
+  "run": {
+    "date": "2026-12-06",
+    "cycle": "user_requested_individual_addition",
+    "branch": "atlas-breast-tnbc-2026-12-06",
+    "status": "staged_for_PR",
+    "run_at": "2026-12-06T17:05:00+05:30"
+  },
+  "summary": {
+    "new_unique": 2,
+    "existing_trials_updated": 0,
+    "existing_trials_reused": [
+      "keynote-522"
+    ],
+    "duplicates": 0,
+    "staged": 2
+  },
+  "candidates": [
+    {
+      "trial_id": "planet",
+      "trial": "PLANeT",
+      "path": "trial-pages/planet/index.html",
+      "identity": "new_unique",
+      "source_verified": true,
+      "doi_title_verified": true,
+      "uploaded_to_branch": true,
+      "published_to_main": false,
+      "classification": "Randomized, open-label phase II trial",
+      "evidence_maturity": "Full primary publication, Annals of Oncology 2026",
+      "absolute_effect": {
+        "endpoint": "Pathological complete response",
+        "horizon": "At surgery",
+        "treatment_rate_pct": 53.8,
+        "control_rate_pct": 40.5,
+        "benefit_percentage_points": 13.3,
+        "nnt": 8,
+        "ci": "90% CI 0.3–26.3 percentage points",
+        "p_value": "one-sided P=0.047",
+        "calculation": "ceil(100 / 13.3) = 8",
+        "source_doi": "10.1016/j.annonc.2025.12.015",
+        "source_type": "Randomized phase II primary publication"
+      },
+      "source": "https://doi.org/10.1016/j.annonc.2025.12.015"
+    },
+    {
+      "trial_id": "thomas-ultra-low-dose-nivolumab",
+      "trial": "Thomas Z et al. ultra-low-dose nivolumab",
+      "path": "trial-pages/thomas-ultra-low-dose-nivolumab/index.html",
+      "identity": "new_unique",
+      "source_verified": true,
+      "doi_title_verified": true,
+      "uploaded_to_branch": true,
+      "published_to_main": false,
+      "classification": "Retrospective matched case-control cohort; not randomized",
+      "evidence_maturity": "Conference abstract, SABCS 2023; published in Cancer Research 2024",
+      "absolute_effect": {
+        "endpoint": "Pathological complete response",
+        "horizon": "At surgery in matched cohort",
+        "treatment_rate_pct": 42.3,
+        "control_rate_pct": 42.3,
+        "benefit_percentage_points": 0,
+        "nnt": null,
+        "calculation": "No NNT: retrospective matched comparison showed identical overall pCR rates; no overall benefit demonstrated.",
+        "source_doi": "10.1158/1538-7445.SABCS23-PO5-03-11",
+        "source_type": "Retrospective matched case-control conference abstract"
+      },
+      "source": "https://doi.org/10.1158/1538-7445.SABCS23-PO5-03-11"
+    },
+    {
+      "trial_id": "keynote-522",
+      "trial": "KEYNOTE-522",
+      "path": "trial-pages/keynote-522/index.html",
+      "identity": "existing_trial_reused",
+      "uploaded_to_branch": false,
+      "published_to_main": true,
+      "duplicate_check": "Existing canonical page and roster entry verified; not duplicated."
+    }
+  ],
+  "notes": [
+    "PLANeT evaluates low-dose pembrolizumab, not nivolumab.",
+    "Thomas Z et al. is a retrospective matched cohort; overall matched pCR was identical, and the dose subgroup is exploratory.",
+    "KEYNOTE-522 was already present and remains the phase III benchmark."
+  ]
+}
