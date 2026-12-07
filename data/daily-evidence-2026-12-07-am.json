@@ -488,5 +488,46 @@
       "Run exact DOI-to-title checks, strict release validator, browser-render QA and outcome visualization audit after page corrections."
     ],
     "release_status": "HELD — 0/10 release-ready; do not create a release PR yet."
+  },
+  "evening_continuation": {
+    "reviewed_at": "2026-12-07T19:02:44+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "source_retrieval": {
+      "rosewood": {
+        "primary_full_text": "retrieved",
+        "accompanying_content": "Data Supplement and Protocol links confirmed on ASCO/JCO article page; supplement contents not fully extracted",
+        "external_regulatory_crosscheck": "EMA assessment report provides randomized denominators, ORR 100/145 (69.0%) vs 33/72 (45.8%), risk difference 22.7 pp (95% CI 9.0–36.0), p=.0012; PFS medians 28.0 vs 10.4 months",
+        "sources": [
+          "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.23.00775",
+          "https://www.ema.europa.eu/en/documents/variation-report/brukinsa-h-c-004978-ii-0014-epar-assessment-report-variation_en.pdf"
+        ],
+        "remaining": "Full JCO supplement grade 3–5, dose modification and discontinuation tables; attach 2026 final analysis; browser QA"
+      },
+      "chlorophyllin_tnt": {
+        "pubmed_primary_record": "rechecked; PMC full-text identifier surfaced",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+        "pmc": "PMC13810319",
+        "findings": "n=73; grade ≥2 composite acute toxicity 34/36 (94%) placebo vs 24/37 (65%) chlorophyllin; absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69, p=.003; grade ≥3 19/36 (53%) vs 10/37 (27%), absolute reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51, p=.03; all completed RT; chemotherapy dose reductions 10/36 (28%) vs 4/37 (11%), p=.07",
+        "remaining": "Inspect complete PMC article and any supplement/protocol for detailed AE and adherence/QoL reporting; update page and verify DOI title"
+      },
+      "empower_cervical_1": {
+        "final_os_analysis": "verified",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39798514/",
+        "findings": "final OS analysis median follow-up 47.3 months; median OS 11.7 vs 8.5 months; HR 0.67 (95% CI 0.56–0.80), p<.00001",
+        "remaining": "Full NEJM appendix and PRO domains/denominators; page update and browser QA"
+      },
+      "innovatv_301": {
+        "external_disposition_and_ocular_safety": "rechecked",
+        "sources": [
+          "https://www.nice.org.uk/guidance/GID-TA10620/documents/1",
+          "https://filer.medicinraadet.dk/media/ifiagug3/bilag-til-medicinradets-vurdering-af-tisotumab-vedotin-til-recidiverende-eller-metastatisk-livmoderhalskraeft-vers-1-0-x.pdf"
+        ],
+        "findings": "tisotumab safety population n=250; any ocular TEAE 132/250 (52.8%) vs 15/239 (6.3%); grade 3 ocular 10/250 (4.0%) vs 0; ocular AE permanent discontinuation 14/250 (5.6%). Tisotumab treatment discontinuation: 40/253 (15.8%) due to AE, 177/253 (70.0%) progression.",
+        "remaining": "Extract full NEJM supplement and comparator disposition; reconcile full grade 3–5 toxicity, PRO and update canonical page"
+      }
+    },
+    "unresolved": "SUNMO, PANOVA-3, PARADIGM, GOG-240 and ImmunoPRISM supplements/protocols remain incompletely extracted; Nivolumab bTMB basket detailed discontinuation and grade 3–5 tables unresolved. No page-level edits, browser QA or 10-page validator completed.",
+    "release_ready": 0,
+    "do_not_notify_as_ready": true
   }
 }
