@@ -375,21 +375,23 @@
   "next_action": "Continue supplement/protocol extraction, update all ten staged pages, inspect browser-rendered output, run exact-ten release validator and PR checks; do not publish until all ten pass.",
   "supplemental_review_update": {
     "reviewed_at": "2026-12-07",
-    "scope": "Follow-up source review after the initial morning reconciliation; no trial page released.",
-    "new_findings": [
+    "status": "continued source-level reconciliation; all ten remain held",
+    "additional_primary_or_followup_findings": [
       {
         "trial_id": "chlorophyllin-tnt",
-        "status": "primary full text rechecked",
-        "details": "PubMed record confirms phase II double-blind placebo-controlled RCT; 73 treated (36 placebo, 37 chlorophyllin), acute grade >=2 toxicity 94% vs 65% (absolute reduction 29.6 pp), grade >=3 53% vs 27% (absolute reduction 25.8 pp), 14/73 chemotherapy dose reductions (10 placebo, 4 chlorophyllin), all completed radiotherapy. Supplementary protocol/eTables still require direct inspection. Staged HTML has an erroneous Trial-of-the-Day label and needs citation metadata.",
+        "publication": "JAMA Oncology full text",
+        "doi": "10.1001/jamaoncol.2026.4843",
+        "details": "Full article now accessible. Confirms phase II double-blind RCT at two sister centres, n=73 (36 placebo, 37 chlorophyllin); 750 mg/day started 10–14 days pre-TNT through 3 months post-TNT; grade ≥2 combined acute GI/haematologic/GU toxicity 94% vs 65%, absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69, p=.003; grade ≥3 53% vs 27%, absolute reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51, p=.03; grade 3 GI toxicity 22% vs 3%; all completed RT; chemo dose reductions 28% vs 11%, p=.07. No unexpected serious drug-related AEs. No PRO or long-term oncologic outcomes; modest sample, two sister institutions, short follow-up. Full text notes signal strongest in GI events during chemotherapy phase. Article accepted 26 Sep 2026, online 25 Nov 2026.",
         "source_urls": [
-          "https://pubmed.ncbi.nlm.nih.gov/43084277/",
-          "https://doi.org/10.1001/jamaoncol.2026.4843"
+          "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857374",
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/"
         ]
       },
       {
         "trial_id": "immunoprism",
-        "status": "primary full text rechecked",
-        "details": "Nature Medicine text confirms 64 enrolled, 59 treated/primary analysis (45 teclistamab including six safety run-in; 14 Rd), 24.5-month median follow-up, protocol amendment limiting teclistamab to 12 cycles/15 months, and treatment disposition. Supplementary protocol and full grade 3-5 tables remain to be inspected.",
+        "publication": "Nature Medicine primary full text",
+        "doi": "10.1038/s41591-026-04642-w",
+        "details": "Rechecked full text: 64 enrolled; 59 treated (45 teclistamab including 6 safety run-in, 14 Rd); randomized primary endpoint population 39 vs 14; 29/39 (74%) achieved CR or better vs 0/14; all-treated 35/45 (77.8%) is not randomized denominator. Median follow-up 24.5 months; teclistamab median PFS NR vs 20.3 months, HR 0.15 (95% CI 0.04–0.59), p=.007. Teclistamab arm 8 ongoing, 30 completed assigned cycles, 7 early discontinuations (2 PD, 3 AEs, 2 patient/physician choice); Rd 4 ongoing, 4 completed, 6 discontinued (3 progression, 2 AEs, 1 decision). Need complete Supplementary protocol and grade 3–5 safety tables; page's CR primary endpoint and PFS populations must remain distinguished.",
         "source_urls": [
           "https://www.nature.com/articles/s41591-026-04642-w",
           "https://doi.org/10.1038/s41591-026-04642-w"
@@ -397,52 +399,60 @@
       },
       {
         "trial_id": "nivolumab-btmb-basket",
-        "status": "full text rechecked",
-        "details": "PMC full text confirms 70 treated across four cohorts, cohort-specific ORR 14.3%, 0%, 21.1%, 21.1%; bTMB-High cohort met its prespecified ORR threshold; median follow-up 7.5 months; treatment-related grade >=3 AEs 8.6%; no treatment-related deaths. Supplementary Tables S1-S5 are cited but still require direct inspection. Single-arm study: no NNT.",
+        "publication": "ESMO Open primary full text",
+        "doi": "10.1016/j.esmoop.2026.108578",
+        "details": "70 treated across cohorts 1 (n=28), 2 (n=4), ultrahigh GI (n=19), tumour-agnostic bTMB-high (n=19); ORR 14.3%, 0%, 21.1%, 21.1%. Only final bTMB-high cohort had prespecified inferential testing; ORR 4/19 (21.1%), lower bound of 90% CI exceeded 5% threshold. Nivolumab 360 mg q3w. Grade ≥3 treatment-related AEs 6/70 (8.6%) overall; no randomized comparator, no NNT. Supplementary tables still not independently extracted; full cohort-specific discontinuation and all-cause grade 3–5 table unresolved.",
         "source_urls": [
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/",
-          "https://doi.org/10.1016/j.esmoop.2026.108578"
+          "https://pubmed.ncbi.nlm.nih.gov/42854587/"
         ]
       },
       {
         "trial_id": "sunmo",
-        "status": "primary article safety/disposition rechecked",
-        "details": "JCO article confirms randomized phase III 208 patients (138 vs 70), median follow-up 23.2 months, median PFS 11.5 vs 3.8 months (HR 0.41, 95% CI 0.30-0.60; P<.0001); grade >=3 AEs 64% in both arms; treatment withdrawal due to AEs 2.2% vs 4.7%; full supplement and structured landmark absolute-effect QA remain outstanding.",
+        "publication": "JCO primary report",
+        "doi": "10.1200/JCO-25-01957",
+        "details": "Randomized phase III, n=208 (138 vs 70), median follow-up 23.2 months; median PFS 11.5 vs 3.8 months, HR 0.41 (95% CI 0.28–0.61), p<.0001; ORR 70.3% vs 40.0%, CR 51.4% vs 24.3%; interim OS HR 0.80 (95% CI 0.54–1.20). Primary JCO report and associated Data Supplement/Protocol are identified, but full supplement remains to be extracted. Do not derive NNT from medians or HR. Quantitative PRO instrument/timepoint/effect estimates require linked PRO publication extraction.",
         "source_urls": [
-          "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+          "https://ascopubs.org/doi/pdfdirect/10.1200/JCO-25-01957",
           "https://doi.org/10.1200/JCO-25-01957"
         ]
       },
       {
         "trial_id": "rosewood",
-        "status": "primary article safety rechecked",
-        "details": "Primary JCO PDF confirms grade >=3 treatment-emergent AEs 63% vs 48%; full supplementary dose modification/discontinuation and mature follow-up reconciliation remain outstanding.",
+        "publication": "ROSEWOOD 2026 final analysis",
+        "doi": "10.1007/s11523-026-01268-3",
+        "details": "New final analysis (online 3 Nov 2026; PMID 42975620) is same underlying NCT03332017 trial, not a separate trial page. Median follow-up 34.6 months; ZO vs obinutuzumab ORR 70.3% vs 44.4%, risk difference 25.5 pp (95% CI 11.8–39.3), p=.0003; CR 42.1% vs 19.4%; median DoR 32.9 vs 14.0 months; PFS 22.1 vs 10.3 months, HR 0.54 (95% CI 0.37–0.79); TTNT 51.7 vs 12.1 months, HR 0.37 (95% CI 0.25–0.55); OS HR 0.66 (95% CI 0.43–1.04), not significant; 36-month OS 66.7% vs 56.3%. Half of O arm crossed over (36/72). Grade ≥3 TEAEs 72.0% vs 47.9%; serious TEAEs 52.4% vs 31.0%; TEAE discontinuation 21.7% vs 12.7%; TEAE deaths 10.5% vs 9.9%; longer exposure ZO 12.4 vs O 6.5 months. The final-analysis paper supersedes earlier abstract-only follow-up and must be attached to canonical page. It is not a new unique study.",
         "source_urls": [
-          "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.23.00775",
-          "https://doi.org/10.1200/JCO.23.00775"
+          "https://link.springer.com/article/10.1007/s11523-026-01268-3",
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+          "https://ascopubs.org/doi/pdf/10.1200/JCO.23.00775"
         ]
       },
       {
         "trial_id": "panova-3",
-        "status": "primary article safety and absolute outcomes rechecked",
-        "details": "JCO full text confirms 1-year OS 68.1% vs 60.2% (7.9 pp absolute difference; descriptive landmark NNT 13), median OS 16.2 vs 14.2 months (HR 0.82; P=.039), PFS HR 0.85 (P=.137), grade >=3 AEs 88.7% vs 84.2%, device-related AE discontinuation 8.4%, chemotherapy AE discontinuation 17.2% vs 15.8%. Supplementary device-AE table and page's structured absolute_effect remain to be updated/QA'd.",
+        "publication": "JCO primary report and Data Supplement availability",
+        "doi": "10.1200/JCO-25-00746",
+        "details": "Primary ITT n=571 randomized (285 vs 286); primary mITT after ≥1 cycle 198 vs 207; safety n=274 vs 273. ITT median OS 16.2 vs 14.2 months, HR 0.82 (95% CI 0.68–0.99), p=.039; 1-y OS 68.1% vs 60.2% (7.9 pp, p=.029); PFS 10.6 vs 9.3 months, HR 0.85 (95% CI 0.68–1.05), p=.137; 1-y PFS 43.9% vs 34.1% (p=.026); pain-free survival 15.2 vs 9.1 months, HR 0.74 (95% CI 0.56–0.97), p=.027. Grade ≥3 AEs 88.7% vs 84.3%; serious AEs 53.6% vs 48.0%; device-related AEs 76.3%, grade ≥3 7.7%, device discontinuation 8.4%; chemo AE discontinuation 17.2% vs 15.8%; chemo-related deaths 0.7% overall, none due to TTFields. Primary page must clearly distinguish ITT vs mITT and not use mITT OS values as ITT. Data Supplement, Protocol and Appendix are explicitly accompanying content; supplement tables S2–S5 not fully extracted.",
         "source_urls": [
-          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://ascopubs.org/doi/pdfdirect/10.1200/JCO-25-00746",
           "https://doi.org/10.1200/JCO-25-00746"
         ]
       },
       {
         "trial_id": "paradigm",
-        "status": "not newly supplemented",
-        "details": "Primary publication identity and main efficacy were previously verified; complete Supplement 3 safety/discontinuation extraction remains outstanding.",
+        "publication": "JAMA primary report",
+        "doi": "10.1001/jama.2023.4428",
+        "details": "Primary report and trial protocol/supplement need retrieval. Existing page reports 823 RAS WT randomized and left-sided population n=604; key safety currently incomplete (grade ≥3 71.8% vs 64.9%; treatment-related deaths 10 vs 2 are cited in draft but require exact source table/denominator verification). No PRO claim should be made until full primary and supplement review.",
         "source_urls": [
-          "https://jamanetwork.com/journals/jama/fullarticle/2803803"
+          "https://jamanetwork.com/journals/jama/fullarticle/2803803",
+          "https://pubmed.ncbi.nlm.nih.gov/37071094/"
         ]
       },
       {
         "trial_id": "gog-240",
-        "status": "primary article safety/disposition rechecked",
-        "details": "NEJM full text confirms grade >=3 AEs 45.0% vs 53.4%, treatment discontinuation due to AEs 8.7% vs 5.2%, and AE-related deaths 1.7% vs 0.7%; full supplement and arm-level details still need reconciliation.",
+        "publication": "NEJM primary report and final Lancet follow-up",
+        "doi": "10.1056/NEJMoa1309748",
+        "details": "Primary report includes protocol and Supplementary Appendix; final Lancet follow-up and separate PRO publication need to be attached. Current draft includes event-specific safety and QoL, but complete arm-level grade 3–5, discontinuation and denominator cross-check still required against appendix.",
         "source_urls": [
           "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
           "https://doi.org/10.1056/NEJMoa1309748"
@@ -450,23 +460,33 @@
       },
       {
         "trial_id": "empower-cervical-1",
-        "status": "staging path unresolved",
-        "details": "The previously recorded staging path trial-pages/empower-cervical-1/index.html returned NOT_FOUND on the staging branch. Locate canonical draft before any page QA or publication. Primary NEJM article remains available for safety and discontinuation review.",
+        "publication": "NEJM primary report and PRO publication",
+        "doi": "10.1056/NEJMoa2112187",
+        "details": "Primary NEJM report confirms 608 randomized, cemiplimab 350 mg q3w vs investigator-choice single-agent chemotherapy, median OS 12.0 vs 8.5 months, HR 0.69 (95% CI 0.56–0.84), p<.001; PFS HR 0.75 (95% CI 0.63–0.89), ORR 16.4% vs 6.3%, grade ≥3 AEs 45.0% vs 53.4%. Separate PRO report (PMID 35922251; DOI 10.1016/j.ejca.2022.03.016) shows ~90% questionnaire completion, QoL/GHS and physical functioning favoured cemiplimab; SCC between-group differences 8.49 and 8.35 points. Staging page path still unresolved and must be located before QA. Supplementary appendix available with NEJM article.",
         "source_urls": [
           "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187",
-          "https://doi.org/10.1056/NEJMoa2112187"
+          "https://pubmed.ncbi.nlm.nih.gov/35922251/"
         ]
       },
       {
         "trial_id": "innovatv-301",
-        "status": "not newly supplemented",
-        "details": "Existing staging HTML exists, but full supplement/arm-specific safety and structured absolute-effect validation remain incomplete.",
+        "publication": "NEJM primary report and FDA/NICE safety sources",
+        "doi": "10.1056/NEJMoa2313811",
+        "details": "Primary NEJM report confirms n=502 randomized (253 vs 249); safety treated n=250 vs 239; median OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54–0.89), p=.004; PFS 4.2 vs 2.9 months, HR 0.67 (95% CI 0.54–0.82), p<.001; ORR 17.8% vs 5.2%; grade ≥3 AEs 52.0% vs 62.3%. FDA label: grade 3–4 peripheral neuropathy 6%, corneal AEs 3.2%, dose reduction due to AEs 30%; NICE ocular AEs 52.8% vs 6.3%, grade 3 ocular 4%, ocular AE permanent discontinuation 5.6%. Study-treatment discontinuation and full supplement still need reconciliation.",
         "source_urls": [
           "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
-          "https://doi.org/10.1056/NEJMoa2313811"
+          "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761208s010lbl.pdf",
+          "https://www.nice.org.uk/guidance/GID-TA10620/documents/1"
         ]
       }
     ],
-    "release_gate": "0/10 release-ready; no trial page has been added to this PR or main. Browser-rendered QA and all required PR checks remain mandatory."
+    "outstanding_cross_candidate_gaps": [
+      "Directly inspect all publisher supplements/protocols and complete event-by-event grade 3–5 safety/discontinuation tables for all ten.",
+      "Locate the missing EMPOWER-Cervical 1 staged canonical page/draft and verify its branch/path identity.",
+      "Reconcile the latest 2026 ROSEWOOD final analysis against the canonical 2023 primary page; preserve one underlying trial identity.",
+      "Inspect full NCCN guideline source only where accessible; no unsupported NCCN reference claims.",
+      "Run exact DOI-to-title checks, strict release validator, browser-render QA and outcome visualization audit after page corrections."
+    ],
+    "release_status": "HELD — 0/10 release-ready; do not create a release PR yet."
   }
 }
