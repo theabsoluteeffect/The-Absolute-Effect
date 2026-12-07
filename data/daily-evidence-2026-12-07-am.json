@@ -372,5 +372,101 @@
     "outcome_visualization_audit": "not run for new batch",
     "nnt_nnh_page_qa": "not passed; structured effect records and source endpoint/time-horizon verification outstanding for SUNMO, PANOVA-3 and innovaTV 301"
   },
-  "next_action": "Continue supplement/protocol extraction, update all ten staged pages, inspect browser-rendered output, run exact-ten release validator and PR checks; do not publish until all ten pass."
+  "next_action": "Continue supplement/protocol extraction, update all ten staged pages, inspect browser-rendered output, run exact-ten release validator and PR checks; do not publish until all ten pass.",
+  "supplemental_review_update": {
+    "reviewed_at": "2026-12-07",
+    "scope": "Follow-up source review after the initial morning reconciliation; no trial page released.",
+    "new_findings": [
+      {
+        "trial_id": "chlorophyllin-tnt",
+        "status": "primary full text rechecked",
+        "details": "PubMed record confirms phase II double-blind placebo-controlled RCT; 73 treated (36 placebo, 37 chlorophyllin), acute grade >=2 toxicity 94% vs 65% (absolute reduction 29.6 pp), grade >=3 53% vs 27% (absolute reduction 25.8 pp), 14/73 chemotherapy dose reductions (10 placebo, 4 chlorophyllin), all completed radiotherapy. Supplementary protocol/eTables still require direct inspection. Staged HTML has an erroneous Trial-of-the-Day label and needs citation metadata.",
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+          "https://doi.org/10.1001/jamaoncol.2026.4843"
+        ]
+      },
+      {
+        "trial_id": "immunoprism",
+        "status": "primary full text rechecked",
+        "details": "Nature Medicine text confirms 64 enrolled, 59 treated/primary analysis (45 teclistamab including six safety run-in; 14 Rd), 24.5-month median follow-up, protocol amendment limiting teclistamab to 12 cycles/15 months, and treatment disposition. Supplementary protocol and full grade 3-5 tables remain to be inspected.",
+        "source_urls": [
+          "https://www.nature.com/articles/s41591-026-04642-w",
+          "https://doi.org/10.1038/s41591-026-04642-w"
+        ]
+      },
+      {
+        "trial_id": "nivolumab-btmb-basket",
+        "status": "full text rechecked",
+        "details": "PMC full text confirms 70 treated across four cohorts, cohort-specific ORR 14.3%, 0%, 21.1%, 21.1%; bTMB-High cohort met its prespecified ORR threshold; median follow-up 7.5 months; treatment-related grade >=3 AEs 8.6%; no treatment-related deaths. Supplementary Tables S1-S5 are cited but still require direct inspection. Single-arm study: no NNT.",
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/",
+          "https://doi.org/10.1016/j.esmoop.2026.108578"
+        ]
+      },
+      {
+        "trial_id": "sunmo",
+        "status": "primary article safety/disposition rechecked",
+        "details": "JCO article confirms randomized phase III 208 patients (138 vs 70), median follow-up 23.2 months, median PFS 11.5 vs 3.8 months (HR 0.41, 95% CI 0.30-0.60; P<.0001); grade >=3 AEs 64% in both arms; treatment withdrawal due to AEs 2.2% vs 4.7%; full supplement and structured landmark absolute-effect QA remain outstanding.",
+        "source_urls": [
+          "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+          "https://doi.org/10.1200/JCO-25-01957"
+        ]
+      },
+      {
+        "trial_id": "rosewood",
+        "status": "primary article safety rechecked",
+        "details": "Primary JCO PDF confirms grade >=3 treatment-emergent AEs 63% vs 48%; full supplementary dose modification/discontinuation and mature follow-up reconciliation remain outstanding.",
+        "source_urls": [
+          "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.23.00775",
+          "https://doi.org/10.1200/JCO.23.00775"
+        ]
+      },
+      {
+        "trial_id": "panova-3",
+        "status": "primary article safety and absolute outcomes rechecked",
+        "details": "JCO full text confirms 1-year OS 68.1% vs 60.2% (7.9 pp absolute difference; descriptive landmark NNT 13), median OS 16.2 vs 14.2 months (HR 0.82; P=.039), PFS HR 0.85 (P=.137), grade >=3 AEs 88.7% vs 84.2%, device-related AE discontinuation 8.4%, chemotherapy AE discontinuation 17.2% vs 15.8%. Supplementary device-AE table and page's structured absolute_effect remain to be updated/QA'd.",
+        "source_urls": [
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://doi.org/10.1200/JCO-25-00746"
+        ]
+      },
+      {
+        "trial_id": "paradigm",
+        "status": "not newly supplemented",
+        "details": "Primary publication identity and main efficacy were previously verified; complete Supplement 3 safety/discontinuation extraction remains outstanding.",
+        "source_urls": [
+          "https://jamanetwork.com/journals/jama/fullarticle/2803803"
+        ]
+      },
+      {
+        "trial_id": "gog-240",
+        "status": "primary article safety/disposition rechecked",
+        "details": "NEJM full text confirms grade >=3 AEs 45.0% vs 53.4%, treatment discontinuation due to AEs 8.7% vs 5.2%, and AE-related deaths 1.7% vs 0.7%; full supplement and arm-level details still need reconciliation.",
+        "source_urls": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
+          "https://doi.org/10.1056/NEJMoa1309748"
+        ]
+      },
+      {
+        "trial_id": "empower-cervical-1",
+        "status": "staging path unresolved",
+        "details": "The previously recorded staging path trial-pages/empower-cervical-1/index.html returned NOT_FOUND on the staging branch. Locate canonical draft before any page QA or publication. Primary NEJM article remains available for safety and discontinuation review.",
+        "source_urls": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187",
+          "https://doi.org/10.1056/NEJMoa2112187"
+        ]
+      },
+      {
+        "trial_id": "innovatv-301",
+        "status": "not newly supplemented",
+        "details": "Existing staging HTML exists, but full supplement/arm-specific safety and structured absolute-effect validation remain incomplete.",
+        "source_urls": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
+          "https://doi.org/10.1056/NEJMoa2313811"
+        ]
+      }
+    ],
+    "release_gate": "0/10 release-ready; no trial page has been added to this PR or main. Browser-rendered QA and all required PR checks remain mandatory."
+  }
 }
