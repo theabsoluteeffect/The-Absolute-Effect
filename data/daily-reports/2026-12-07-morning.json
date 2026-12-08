@@ -486,5 +486,40 @@
     "unresolved": "SUNMO, PANOVA-3, PARADIGM, GOG-240 and ImmunoPRISM supplements/protocols remain incompletely extracted; Nivolumab bTMB basket detailed discontinuation and grade 3–5 tables unresolved. No page-level edits, browser QA or 10-page validator completed.",
     "release_ready": 0,
     "do_not_notify_as_ready": true
+  },
+  "continuation_2026_12_08_am": {
+    "reviewed_at": "2026-12-08T07:57:00+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "release_ready": 0,
+    "published": 0,
+    "work_completed": [
+      "Rechecked live main at 84c97677846454e04fb72ac3e480cab7eab8a2d4 and confirmed PR #12 remains open and unmerged.",
+      "Fetched and inspected the current repair queue and NCCN coverage ledger; clinical freshness and guideline-provenance tasks remain open.",
+      "Added primary-source methods detail for ImmunoPRISM and rechecked Chlorophyllin TNT primary denominators/outcomes.",
+      "Added NICE appendix ocular safety and treatment-disposition values for innovaTV 301; confirmed PANOVA-3 ITT denominators and accompanying material listing.",
+      "Persisted these source findings and exact outstanding tasks in the daily evidence file."
+    ],
+    "checks": {
+      "pr12": "OPEN; metadata/remediation PR only, not the ten-trial publication PR",
+      "workflow_runs_for_pr_head": 0,
+      "commit_status": "pending; total_count 0; no contexts reported",
+      "release_validator": "not run for the ten-trial batch",
+      "browser_rendered_qa": "not completed",
+      "cloudflare_deployment": "not checked; no trial publication"
+    },
+    "blockers": [
+      "All ten candidate supplements/protocols and complete grade 3-5 safety/discontinuation tables are not yet reconciled.",
+      "EMPOWER-Cervical 1 canonical staging page remains unresolved.",
+      "Ten canonical pages have not yet been corrected and re-read.",
+      "Exact DOI-title batch validation, release validator, browser QA and outcome-visualization audit remain outstanding.",
+      "PR checks are unavailable on the current remediation PR head; do not merge."
+    ],
+    "next_actions": [
+      "Continue direct supplement/protocol extraction for all ten candidates.",
+      "Resolve EMPOWER-Cervical 1 page path and attach same-trial follow-up/PRO evidence.",
+      "Correct all pages and structured absolute-effect visualisations, then run the complete local and browser QA suite.",
+      "Only when all ten pass, create a separate atlas-batch/2026-12-08-am release branch and PR."
+    ],
+    "upload_statement": "0/10 uploaded; 10 not uploaded."
   }
 }
