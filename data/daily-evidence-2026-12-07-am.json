@@ -566,5 +566,38 @@
       "Run exact DOI-to-title checks, release validator, browser-rendered QA and outcome-visualization audit."
     ],
     "release_status": "HELD — 0/10 release-ready; no ten-trial publication PR."
+  },
+  "automation_continuation_2026_12_08_pm": {
+    "reviewed_at": "2026-12-08T19:04:06+05:30",
+    "cycle": "evening continuation",
+    "scope": "Additional authoritative source retrieval; not a release-readiness sign-off.",
+    "findings": [
+      {
+        "trial_id": "panova-3",
+        "source": "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+        "detail": "Publisher full text rechecked. Safety population n=274 vs 273; grade ≥3 any AE 88.7% vs 84.2%; serious AEs 53.6% vs 47.6%; chemotherapy-related discontinuation 17.2% vs 15.8%; device-related discontinuation 8.4%; grade ≥3 device-related AEs 7.7%. Preserve ITT efficacy denominator separately from safety population."
+      },
+      {
+        "trial_id": "panova-3",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13768972/",
+        "detail": "A separate 2026 JAMA Network Open quality-of-life publication is available and explicitly identifies Supplement 1 as the PANOVA-3 protocol. Attach as secondary analysis of the same NCT03377491 study; extract PRO outcomes and supplement tables before closing."
+      },
+      {
+        "trial_id": "empower-cervical-1",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35922251/",
+        "detail": "PRO report confirms 608 randomized (304/arm), ~90% questionnaire completion, and in SCC between-arm differences favouring cemiplimab for GHS/QoL 8.49 (95% CI 3.77–13.21; P=.0003) and physical functioning 8.35 (95% CI 4.08–12.62; P<.0001). Attach to NCT03257267; this does not resolve the missing canonical staging page."
+      },
+      {
+        "trial_id": "innovatv-301",
+        "source": "https://www.nice.org.uk/guidance/GID-TA10620/documents/1",
+        "detail": "NICE evidence appendix reports ocular TEAEs 132/250 (52.8%) vs 15/239 (6.3%); grade 3 ocular events 10/250 (4.0%) vs 0; permanent discontinuation due to ocular AEs 14/250 (5.6%) vs 0. Secondary regulatory assessment, not a substitute for primary NEJM supplement extraction."
+      },
+      {
+        "trial_id": "sunmo",
+        "source": "https://cdn.clinicaltrials.gov/large-docs/47/NCT05171647/Prot_000.pdf",
+        "detail": "Official registry protocol PDF retrieved; adverse-event reporting sections identified. Full protocol/SAP and primary supplement still require systematic extraction; do not mark complete."
+      }
+    ],
+    "remaining": "No candidate promoted to release-ready. Still missing complete supplement/protocol reconciliation across the ten candidates, final page edits, visual/browser QA and PR checks."
   }
 }
