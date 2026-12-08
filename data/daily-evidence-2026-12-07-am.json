@@ -529,5 +529,42 @@
     "unresolved": "SUNMO, PANOVA-3, PARADIGM, GOG-240 and ImmunoPRISM supplements/protocols remain incompletely extracted; Nivolumab bTMB basket detailed discontinuation and grade 3–5 tables unresolved. No page-level edits, browser QA or 10-page validator completed.",
     "release_ready": 0,
     "do_not_notify_as_ready": true
+  },
+  "automation_continuation_2026_12_08_am": {
+    "reviewed_at": "2026-12-08T07:57:00+05:30",
+    "status": "continued evidence reconciliation; no candidate promoted to release-ready",
+    "verified_additions": [
+      {
+        "trial_id": "immunoprism",
+        "source": "Nature Medicine primary full-text methods",
+        "url": "https://www.nature.com/articles/s41591-026-04642-w.pdf",
+        "finding": "Confirmed HR-SMM eligibility framework (20-2-20 or equivalent validated risk criteria, with additional high-risk features permitted), six-patient lower-dose safety run-in (720 micrograms/kg cycle 1), protocol amendment limiting teclistamab to 12 cycles/15 months rather than the original 24 cycles, while Rd was planned for 2 years; primary endpoint is CR or better by IMWG criteria. Full supplementary protocol and complete grade 3-5 tables still require direct inspection."
+      },
+      {
+        "trial_id": "chlorophyllin-tnt",
+        "source": "PubMed full primary abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+        "finding": "Independently reconfirmed exact DOI/title, 73 analysed participants (36 placebo, 37 chlorophyllin), primary acute grade >=2 combined GI/haematologic/GU toxicity 34/36 (94%) vs 24/37 (65%), 90% CI for absolute reduction 15.2-43.9 percentage points, RR 0.69 (90% CI 0.56-0.86), p=.003; grade >=3 19/36 (53%) vs 10/37 (27%), RR 0.51 (90% CI 0.30-0.86), p=.03. The protocol and eTables remain to be inspected."
+      },
+      {
+        "trial_id": "innovatv-301",
+        "source": "NICE evidence appendix, ocular adverse events and disposition",
+        "url": "https://www.nice.org.uk/guidance/ta1164/documents/1",
+        "finding": "Safety population ocular TEAEs: tisotumab 132/250 (52.8%) vs chemotherapy 15/239 (6.3%); grade 3 ocular events 10/250 (4.0%) vs 0; permanent discontinuation for ocular AEs 14/250 (5.6%) vs 0. Treatment disposition: tisotumab 229/250 off treatment, 40/250 (16.0%) stopped due to AE in this evidence table; chemotherapy 223/239 off treatment, 9/239 (3.8%) stopped due to AE. Use trial-specific denominators and reconcile against primary supplement before final page."
+      },
+      {
+        "trial_id": "panova-3",
+        "source": "JCO primary article full text/abstract and accompanying-material listing",
+        "url": "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+        "finding": "Reconfirmed randomized ITT population n=571, 285 vs 286; OS 16.2 vs 14.2 months, HR 0.82 (95% CI 0.68-0.99), p=.039; 1-year OS 68.1% vs 60.2%; PFS not significantly improved; accompanying Appendix, Data Supplement and Protocol are explicitly listed but their tables have not yet been fully extracted."
+      }
+    ],
+    "blockers_unchanged": [
+      "Direct inspection of all relevant supplements/protocols and complete event-level grade 3-5 safety/discontinuation data remains incomplete.",
+      "Locate the canonical EMPOWER-Cervical 1 staging page and confirm exact page identity.",
+      "Correct all ten staged pages and re-read them after edits.",
+      "Run exact DOI-to-title checks, release validator, browser-rendered QA and outcome-visualization audit."
+    ],
+    "release_status": "HELD — 0/10 release-ready; no ten-trial publication PR."
   }
 }
