@@ -603,5 +603,55 @@
       "static_structure": "10/10 HTML pages contain figure/chart containers; 0 inline SVG/canvas; static inspection does not prove rendered chart appearance or accessible labels. Chlorophyllin page contains 2 data-benefit attributes but no structured absolute_effect; other pages lack structured absolute_effect. Browser-rendered QA still outstanding.",
       "clinical_review": "No page edits performed; do not close any clinical repair item based on this static inspection."
     }
+  },
+  "scheduled_revalidation_2026_12_09_pm": {
+    "timestamp": "2026-12-09T19:04:21+05:30",
+    "operation": "scheduled continuation revalidation",
+    "repository_main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+    "pr12": {
+      "state": "open",
+      "merged": false,
+      "head_sha": "65f6bbbaca506c8dcf39795a28f4a5dd3fbe2098",
+      "pull_request_workflow_runs": 0,
+      "combined_statuses": 0
+    },
+    "staged_page_recheck": {
+      "branch": "atlas-batch/2026-11-27-am",
+      "pages_fetched": 10,
+      "pages": [
+        "chlorophyllin-tnt",
+        "immunoprism",
+        "nivolumab-btmb-basket",
+        "sunmo",
+        "rosewood",
+        "panova-3",
+        "paradigm",
+        "gog-240",
+        "empower-cervical1",
+        "innovatv-301"
+      ],
+      "expected_title_and_primary_doi_present": "10/10",
+      "chart_or_figure_class_containers": "10/10",
+      "structured_absolute_effect": "0/10",
+      "chlorophyllin_benefit_attributes": [
+        "29.6",
+        "25.8"
+      ],
+      "inline_svg_or_canvas": "not established in this recheck",
+      "rendered_browser_qa": "not performed"
+    },
+    "release_counter": {
+      "ready": 0,
+      "uploaded": 0,
+      "held": 10
+    },
+    "decision": "HOLD — no release PR, no merge, no deployment claim.",
+    "next_actions": [
+      "Complete candidate-level supplement/protocol extraction and reconcile complete safety, discontinuation and QoL outcomes.",
+      "Correct structured absolute_effect and endpoint visuals only where source-supported; re-read all ten canonical pages.",
+      "Run rendered browser QA and strict local release validator.",
+      "Create a separate 10-trial atlas-batch branch/PR only after 10/10 pass."
+    ]
   }
 }
