@@ -630,6 +630,23 @@
       "pr_checks": "not available on PR #12 head in prior verified check; recheck required before any merge",
       "deployment": "not attempted"
     },
-    "remaining": "Other candidates' supplements/protocols and full page corrections remain outstanding; EMPOWER-Cervical 1 page path is present on source staging tree at trial-pages/empower-cervical1/index.html, so earlier NOT_FOUND was a stale lookup/path-resolution issue, not a missing page. It must now be fetched and inspected."
+    "remaining": "Other candidates' supplements/protocols and full page corrections remain outstanding; EMPOWER-Cervical 1 page path is present on source staging tree at trial-pages/empower-cervical1/index.html, so earlier NOT_FOUND was a stale lookup/path-resolution issue, not a missing page. It must now be fetched and inspected.",
+    "page_audit": {
+      "reviewed_branch": "atlas-batch/2026-11-27-am",
+      "reviewed_pages": [
+        "chlorophyllin-tnt",
+        "immunoprism",
+        "nivolumab-btmb-basket",
+        "sunmo",
+        "rosewood",
+        "panova-3",
+        "paradigm",
+        "gog-240",
+        "empower-cervical1",
+        "innovatv-301"
+      ],
+      "result": "All ten canonical staged HTML files are retrievable and have expected title and primary DOI metadata. Each contains figure/chart containers; static HTML has no inline SVG/canvas. Chlorophyllin has two benefit attributes and no structured absolute_effect record; other nine pages show no structured absolute_effect. This is a static structure check only, not rendered browser QA; visual accessibility and source-value correctness remain unverified.",
+      "next_action": "Inspect template/runtime chart rendering and page values in browser; add structured absolute_effect only where same-horizon comparable binary endpoint permits it; avoid inventing benefit/harm attributes."
+    }
   }
 }
