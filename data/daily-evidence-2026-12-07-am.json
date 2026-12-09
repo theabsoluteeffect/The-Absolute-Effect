@@ -599,5 +599,37 @@
       }
     ],
     "remaining": "No candidate promoted to release-ready. Still missing complete supplement/protocol reconciliation across the ten candidates, final page edits, visual/browser QA and PR checks."
+  },
+  "continuation_2026_12_09_am": {
+    "reviewed_at": "2026-12-09T08:01:57+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "release_ready": 0,
+    "published": 0,
+    "source_reconciliation": [
+      {
+        "trial_id": "rosewood",
+        "source": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.23.00775",
+        "findings": "Primary JCO full text directly re-read. Confirms phase II randomized 2:1; 217 ITT (145 ZO,72 O), 214 safety (143,71); primary ORR ICR 69% vs 46%, risk difference 23 pp (95% CI 9–37), P=.001; median follow-up 20.2 months; median PFS 28.0 vs 10.4 months, HR 0.50 (95% CI 0.33–0.75), P<.001. Median zanubrutinib exposure 12.2 months; TEAE discontinuation 23/143 (16%) vs 8/71 (11%); dose reduction 16/143 (11%), 13 (9%) due to AEs. Grade ≥3 TEAEs 90/143 (63%) vs 34/71 (48%); grade ≥3 neutropenia 24% vs 23%, thrombocytopenia 15% vs 7%, pneumonia 10% vs 4%. One treatment-related death in O arm (anaphylaxis).",
+        "limitation": "Accompanying Data Supplement and Protocol are linked by publisher but not fully extracted in this pass; final 2026 analysis remains same underlying NCT03332017 study. No standalone PRO report verified.",
+        "next_action": "Reconcile 2026 final analysis against original JCO denominators and fully inspect JCO Data Supplement/Protocol before page correction."
+      },
+      {
+        "trial_id": "nivolumab-btmb-basket",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/",
+        "findings": "Primary ESMO Open full text directly re-read. Amended nonrandomized phase II basket; 70 treated across four sequential cohorts (28,4,19,19); nivolumab 360 mg IV q3w until progression/unacceptable toxicity. Only final bTMB-F ≥14 mut/Mb cohort (n=19) was the prespecified inferential cohort; ORR 4/19 (21.1%) and its two-sided 90% CI lower bound exceeded the prespecified 5% threshold. Other cohort ORRs are descriptive only. Overall treatment-related grade ≥3 AEs 6/70 (8.6%); by cohort 2/28 (7%), 1/4 (25%), 3/19 (16%), 0/19; five patients had six treatment-related serious AEs; no treatment-related deaths. Week-3 ctDNA decline analysis: 65 paired samples; median PFS 2.71 vs 1.68 months, HR 0.51 (95% CI 0.29–0.87), P=.013; exploratory on-treatment association, not randomized treatment effect.",
+        "limitation": "The primary text points to Supplementary Tables S1–S3 for detailed cohort efficacy and safety; these have not yet been fully inspected. Cohort discontinuation breakdown still unresolved. No NNT applicable (single-arm).",
+        "next_action": "Extract supplement S1–S3 and UMIN000033182 history; record explicit nonrandomized design and avoid causal interpretation of ctDNA association."
+      }
+    ],
+    "qa": {
+      "source_identity": "primary DOI/title and registry identifiers already verified in prior ledger; this pass confirms source contents",
+      "nnt_nnh": "No NNT/NNH inferred for single-arm nivolumab basket; ROSEWOOD response risk difference is reported but page NNT must remain endpoint/time-horizon explicit and is not required for survival HRs",
+      "page_edits": "none",
+      "browser_qa": "not run",
+      "strict_release_validator": "not run",
+      "pr_checks": "not available on PR #12 head in prior verified check; recheck required before any merge",
+      "deployment": "not attempted"
+    },
+    "remaining": "Other candidates' supplements/protocols and full page corrections remain outstanding; EMPOWER-Cervical 1 page path is present on source staging tree at trial-pages/empower-cervical1/index.html, so earlier NOT_FOUND was a stale lookup/path-resolution issue, not a missing page. It must now be fetched and inspected."
   }
 }
