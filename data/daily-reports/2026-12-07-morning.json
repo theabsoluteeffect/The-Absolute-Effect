@@ -535,5 +535,65 @@
     ],
     "remaining_required": "No candidate promoted to release-ready. Still missing complete supplement/protocol reconciliation across the ten candidates, final page edits, visual/browser QA and PR checks.",
     "do_not_notify_as_ready": true
+  },
+  "continuation_2026_12_09_am": {
+    "reviewed_at": "2026-12-09T08:01:57+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "release_ready": 0,
+    "published": 0,
+    "work_completed": [
+      "Re-fetched live main recursive tree (1,212 entries; 473 trial-pages/*/index.html) and core roster, archive, index, repair queue, NCCN ledger; main SHA remains 84c97677846454e04fb72ac3e480cab7eab8a2d4.",
+      "Reconfirmed PR #12 remains open/unmerged at head 2e7c795d98da55777de2c0648cb727bf3549f9be; it is a metadata repair PR, not the 10-trial release PR.",
+      "Re-read ROSEWOOD JCO primary full text and extracted treatment exposure, discontinuation, grade ≥3 toxicity and treatment-related death data with ITT/safety denominators.",
+      "Re-read the full PMC-hosted nivolumab ctDNA/bTMB phase II article; clarified four sequential cohorts, inferential status of final cohort, cohort-level grade ≥3 treatment-related AEs, serious AEs and exploratory week-3 ctDNA/PFS association.",
+      "Confirmed EMPOWER-Cervical 1 canonical staged page exists at trial-pages/empower-cervical1/index.html on atlas-batch/2026-11-27-am; previous unresolved-path flag can be cleared only after actual page inspection."
+    ],
+    "repair_queue": {
+      "open": 167,
+      "resolved": 81,
+      "manual_full_clinical_audit": false
+    },
+    "nccn": {
+      "current_full_guideline_version": "not verified — official full current NCCN source not accessed in this run",
+      "new_subsets_reviewed": 0,
+      "alternative_guideline_mappings_carried_forward": true,
+      "guideline_freshness_followup_open": true
+    },
+    "candidates": {
+      "screened": 10,
+      "primary_identity_verified": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "release_ready": 0,
+      "published": 0
+    },
+    "integration": {
+      "roster_changes": 0,
+      "evidence_index_changes": 0,
+      "archive_changes": 0,
+      "coverage_ledger_changes": 0
+    },
+    "qa": {
+      "local_validator": "not run",
+      "browser_rendered_qa": "not run",
+      "outcome_visualization_audit": "not run",
+      "PR_checks": "not verified in this continuation",
+      "Cloudflare_deployment": "not attempted"
+    },
+    "blockers": [
+      "Supplement/protocol-level extraction remains incomplete across the 10 candidates, especially ImmunoPRISM, SUNMO, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301.",
+      "Nivolumab supplement tables S1-S3 and cohort-specific discontinuation are not yet reconciled.",
+      "ROSEWOOD publisher Data Supplement/Protocol and 2026 final-analysis integration remain incomplete.",
+      "No candidate page has been corrected and re-read in this run; no browser QA or strict release validator has passed.",
+      "The full clinical freshness audit remains incomplete (167 open repair items); cumulative 1,000-study denominator remains unreliable because the embedded roster audit reports 469 while live roster contains 479 unique IDs."
+    ],
+    "next_actions": [
+      "Inspect and reconcile the supplementary files/protocols identified for the remaining candidates.",
+      "Fetch and inspect all ten staged candidate pages including EMPOWER-Cervical 1, then make evidence-backed corrections only.",
+      "Complete exact DOI-title/registry verification, outcome visualisation and NNT QA, browser QA and local release validator.",
+      "Only after 10/10 pass, create a fresh dedicated atlas-batch branch/PR; do not merge PR #12 or a partial batch."
+    ],
+    "upload_statement": "0/10 uploaded; 10 not uploaded."
   }
 }
