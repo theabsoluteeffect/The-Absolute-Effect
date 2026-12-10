@@ -653,5 +653,49 @@
       "Run rendered browser QA and strict local release validator.",
       "Create a separate 10-trial atlas-batch branch/PR only after 10/10 pass."
     ]
+  },
+  "run_2026_12_10_am": {
+    "timestamp": "2026-12-10T08:00:03+05:30",
+    "cycle": "morning",
+    "repository_main_branch": "main",
+    "repository_main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+    "reconciliation_branch_sha": "236846f21b145c64b26078633f963ffe9b78da87",
+    "existing_canonical_pages_audited": "10 staged candidates structurally rechecked; full 473-page clinical audit not completed",
+    "repairs_made": 0,
+    "repair_queue": {
+      "open": 167,
+      "resolved": 80,
+      "items_closed_this_run": 0
+    },
+    "nccn_guidelines_reviewed_this_run": 0,
+    "nccn_guideline_freshness": "open — latest complete official guideline versions not verified in this run",
+    "candidates": {
+      "screened": 0,
+      "new_unique_confirmed": 0,
+      "duplicates": 0,
+      "held": 10,
+      "verified": 0,
+      "published": 0
+    },
+    "candidate_dispositions": "Ten existing 30-Nov backlog candidates remain held; candidate-level duplicate evidence and source work are preserved in the prior daily-evidence record.",
+    "visualisation_qa": "Not passed; rendered browser QA not performed. Prior static audit found figure/chart containers but no structured absolute_effect records in 10/10; Chlorophyllin benefit attributes require structured source-grounded effect records.",
+    "roster_index_archive_changes": "None on main; reconciliation metadata only remains on branch.",
+    "validation": "Not run; no verified local checkout/browser runtime available through this GitHub read interface.",
+    "pr12": {
+      "state": "open",
+      "head_sha": "236846f21b145c64b26078633f963ffe9b78da87",
+      "workflow_runs": 0,
+      "combined_statuses": 0,
+      "merged": false
+    },
+    "deployment": "Not attempted; no production deployment claim.",
+    "decision": "INCOMPLETE — 0/10 ready; 0 uploaded.",
+    "next_actions": [
+      "Complete candidate-level supplement/protocol and all safety/discontinuation/QoL extraction.",
+      "Finish page corrections and structured absolute-effect QA.",
+      "Perform rendered browser QA and strict release validator.",
+      "Require all PR checks to exist and pass before merge."
+    ]
   }
 }
