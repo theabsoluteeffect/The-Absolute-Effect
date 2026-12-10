@@ -698,5 +698,55 @@
       "Run rendered browser QA and strict local release validator.",
       "Create a separate 10-trial atlas-batch branch/PR only after 10/10 pass."
     ]
+  },
+  "run_2026_12_10_am": {
+    "timestamp": "2026-12-10T08:00:03+05:30",
+    "live_main_reaudit": {
+      "main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+      "recursive_tree_entries": 1212,
+      "tracked_files": 719,
+      "canonical_trial_page_index_files": 473,
+      "master_roster_entries": 479,
+      "archive_entries": 17,
+      "evidence_index_anchor_tags": 519,
+      "repair_queue_open": 167,
+      "repair_queue_resolved": 80,
+      "nccn_coverage_guideline_records": 18,
+      "previous_trial_of_day": {
+        "id": "panku-esophagus01",
+        "title_mismatch": "GemX bladder description remains embedded in PANKU-Esophagus01 record on main; PR #12 proposes correction."
+      },
+      "reconciliation_findings": [
+        "Roster entry count (479) does not reconcile with canonical page count (473); embedded roster audit requires independent reconciliation.",
+        "Repair queue main summary remains 167 open / 80 resolved and is stale relative to reconciliation branch.",
+        "NCCN full-guideline freshness remains unverified; ledger has 18 guideline records but this run did not establish current full-guideline versions.",
+        "Daily evidence/report files for 2026-12-07 are absent from main and remain only on reconciliation branch."
+      ]
+    },
+    "staged_candidate_audit": {
+      "branch": "atlas-batch/2026-11-27-am",
+      "chlorophyllin_page_fetched": true,
+      "structured_absolute_effect": "not verified; previous audit indicates absent",
+      "release_gate": "not passed",
+      "browser_rendered_qa": "not performed",
+      "ten_candidate_release_ready": 0,
+      "ten_candidate_uploaded": 0
+    },
+    "pr12": {
+      "state": "open",
+      "merged": false,
+      "head_sha": "236846f21b145c64b26078633f963ffe9b78da87",
+      "pull_request_workflow_runs": 0,
+      "combined_statuses": 0,
+      "note": "PR is metadata remediation only; no new trial pages. No merge."
+    },
+    "disposition": "HOLD — no ten-trial publication PR; no merge; no deployment claim.",
+    "next_actions": [
+      "Reconcile roster IDs, canonical page paths, archive, index and ToD history at underlying-study level.",
+      "Resolve and verify PANKU-Esophagus01 Trial-of-the-Day correction through PR #12 only after checks are available and passing.",
+      "Complete remaining candidate primary supplement/protocol, safety, discontinuation and QoL reconciliation.",
+      "Correct source-supported absolute_effect records and endpoint visualisations; re-read all ten pages.",
+      "Run actual browser-rendered QA and strict release validator; create a dedicated atlas-batch branch only after 10/10 candidates pass."
+    ]
   }
 }
