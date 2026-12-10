@@ -748,5 +748,62 @@
       "Correct source-supported absolute_effect records and endpoint visualisations; re-read all ten pages.",
       "Run actual browser-rendered QA and strict release validator; create a dedicated atlas-batch branch only after 10/10 candidates pass."
     ]
+  },
+  "run_2026_12_10_pm": {
+    "timestamp": "2026-12-10T19:03:20+05:30",
+    "live_main_reaudit": {
+      "main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+      "recursive_tree_entries": 1212,
+      "canonical_trial_page_index_files": 473,
+      "trial_html_files": 608,
+      "master_roster_entries": 479,
+      "archive_entries": 17,
+      "evidence_index_anchor_tags": 519,
+      "repair_queue_main_open": 167,
+      "repair_queue_main_resolved": 80,
+      "nccn_coverage_guideline_records": 18
+    },
+    "identity_reconciliation": {
+      "previous_tod_id": "panku-esophagus01",
+      "main_record_content_mismatch": "PANKU-Esophagus01 ID currently carries GemX bladder-cancer title/content on main; PR #12 contains archive/page-backed correction.",
+      "main_vs_pr_repair_queue": "main 167 open/80 resolved; PR branch 167 open/81 resolved.",
+      "roster_vs_pages": "479 roster entries versus 473 canonical index.html files; count mismatch remains unreconciled."
+    },
+    "staged_batch": {
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "candidate_count": 10,
+      "all_ten_prior_page_fetches_title_doi_metadata_present": true,
+      "figure_chart_containers_present": true,
+      "rendered_browser_qa": false,
+      "structured_absolute_effect_records": "not verified; prior page inspection found none in 10/10",
+      "chlorophyllin_data_benefit_values": [
+        29.6,
+        25.8
+      ],
+      "chlorophyllin_absolute_effect_record": "requires structured record and source-aligned arithmetic audit",
+      "release_ready": 0,
+      "published": 0
+    },
+    "pr12": {
+      "state": "open",
+      "head_sha": "cee7a0f6a279b9e4049e8eb31dd7db811ea03a30",
+      "pull_request_workflow_runs": 0,
+      "combined_statuses": 0,
+      "merged": false,
+      "cloudflare_preview": "successful preview reported by Cloudflare bot for cee7a0f; not production"
+    },
+    "guideline_review": {
+      "nccn_ledger_records": 18,
+      "full_guideline_freshness_verified": false,
+      "subsets_reviewed_this_run": 0
+    },
+    "disposition": "HOLD — no trial batch PR, no merge, no production deployment.",
+    "next_actions": [
+      "Inspect all ten candidate supplements/protocols and complete safety/discontinuation/QoL reconciliation.",
+      "Correct pages and structured absolute-effect data; verify visual values against primary sources.",
+      "Complete rendered browser QA and strict release validation.",
+      "Resolve PR #12 missing-check gate before merging the separate ToD/repair metadata correction.",
+      "Reconcile roster/page/archive/index identity counts and current guideline freshness."
+    ]
   }
 }
