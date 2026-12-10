@@ -697,5 +697,54 @@
       "Perform rendered browser QA and strict release validator.",
       "Require all PR checks to exist and pass before merge."
     ]
+  },
+  "run_2026_12_10_pm": {
+    "timestamp": "2026-12-10T19:03:20+05:30",
+    "cycle": "evening",
+    "repository_main_branch": "main",
+    "repository_main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+    "reconciliation_branch_sha": "cee7a0f6a279b9e4049e8eb31dd7db811ea03a30",
+    "existing_canonical_pages_audited": "Live main tree and roster/index/archive/queue/ToD metadata reconciled; ten staged candidate pages were previously fetched and structurally inspected. Full 473-page source-level clinical audit remains incomplete.",
+    "repairs_made": 0,
+    "repair_queue": {
+      "main_open": 167,
+      "main_resolved": 80,
+      "branch_resolved": 81,
+      "items_closed_this_run": 0
+    },
+    "nccn_guidelines_reviewed_this_run": 0,
+    "nccn_guideline_freshness": "OPEN — latest full official versions and recommendation-level citation mapping not verified in this run.",
+    "candidates": {
+      "screened": 0,
+      "new_unique_confirmed": 0,
+      "duplicates": 0,
+      "held": 10,
+      "verified": 0,
+      "published": 0
+    },
+    "candidate_dispositions": "The ten 30-November backlog candidates remain the active slot. Prior source and duplicate decisions remain in data/daily-evidence-2026-12-07-am.json; no new candidate was substituted.",
+    "visualization_qa": "NOT PASSED — static figure containers do not prove rendered charts. Structured absolute_effect records were not verified across the ten pages; Chlorophyllin requires source-grounded structured effect records matching its data-benefit values.",
+    "roster_index_archive_changes": "None. Main roster has 479 entries; recursive tree has 473 canonical trial-page index.html files; evidence index has 519 anchor tags; archive has 17 records. Underlying-study reconciliation of these counts remains open.",
+    "validation": "Not run: connector exposes GitHub file/metadata operations but no repository checkout/browser execution in this run.",
+    "pr12": {
+      "state": "open",
+      "head_sha": "cee7a0f6a279b9e4049e8eb31dd7db811ea03a30",
+      "workflow_runs": 0,
+      "combined_statuses": 0,
+      "merged": false
+    },
+    "preview_deployment": {
+      "status": "Cloudflare bot reports successful PR preview for commit cee7a0f; preview URL https://4357432a.theabsoluteeffect.pages.dev. This is not production deployment."
+    },
+    "deployment": "No production deployment verified.",
+    "decision": "INCOMPLETE — 0/10 release-ready; 0/10 uploaded. No trial batch PR opened or merged.",
+    "next_actions": [
+      "Complete primary supplement/protocol review and exact denominators, grade 3–5 toxicity, discontinuation and QoL for all ten.",
+      "Correct and reread each canonical candidate page, including structured absolute_effect and chart arithmetic.",
+      "Perform actual browser-rendered QA and strict local release validator.",
+      "Resolve current/previous ToD inconsistency on main via PR #12 only after required checks become available and pass.",
+      "Reconcile roster IDs, canonical pages, archive, evidence index and NCCN coverage ledger."
+    ]
   }
 }
