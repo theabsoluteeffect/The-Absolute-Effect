@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "run_id": "2026-12-11-user-requested-immunotherapy-trials",
   "run_timestamp": "2026-12-11T19:48:00+05:30",
-  "status": "pr_open_checks_passed",
+  "status": "merged_in_main_preview_deploy_success",
   "repository": "theabsoluteeffect/The-Absolute-Effect",
   "branch": "atlas-individual-addition/2026-12-11-checkpoint",
   "summary": {
@@ -11,10 +11,47 @@
     "existing_pages_reused": 6,
     "duplicates": 0,
     "ready_for_pr_after_static_validation": true,
-    "merged": false,
-    "deployed": false
+    "merged": true,
+    "deployed": false,
+    "preview_deployed": true
   },
-  "uploaded_cases": [],
+  "uploaded_cases": [
+    {
+      "trial_id": "astrum-007",
+      "path": "trial-pages/astrum-007/index.html",
+      "status": "merged_to_main"
+    },
+    {
+      "trial_id": "astrum-lc01",
+      "path": "trial-pages/astrum-lc01/index.html",
+      "status": "merged_to_main"
+    },
+    {
+      "trial_id": "nct05353257",
+      "path": "trial-pages/nct05353257/index.html",
+      "status": "merged_to_main"
+    },
+    {
+      "trial_id": "astrum-005",
+      "path": "trial-pages/astrum-005/index.html",
+      "status": "merged_to_main"
+    },
+    {
+      "trial_id": "rationale-306",
+      "path": "trial-pages/rationale-306/index.html",
+      "status": "merged_to_main"
+    },
+    {
+      "trial_id": "rationale-307",
+      "path": "trial-pages/rationale-307/index.html",
+      "status": "merged_to_main"
+    },
+    {
+      "trial_id": "keynote-590",
+      "path": "trial-pages/keynote-590/index.html",
+      "status": "merged_to_main"
+    }
+  ],
   "candidate_disposition": {
     "new_unique_trials": [
       "astrum-007",
@@ -90,25 +127,24 @@
     }
   ],
   "qa": {
-    "static_html_and_metadata": "passed — shared renderer present on all new pages; canonical paths and headings validated",
-    "json_schema": "passed — strict release validator success",
-    "duplicate_roster_check": "passed — 7 new unique underlying trials; existing KEYNOTE pages reused",
+    "static_html_and_metadata": "passed — shared renderer, canonical paths, headings, source links and current-practice context validated",
+    "json_schema": "passed — strict validator success",
+    "duplicate_roster_check": "passed — 7 new unique underlying trials; existing KEYNOTE pages reused without duplication",
     "outcome_calculations": "passed — fixed-time absolute differences and rounded-up landmark NNTs validated",
-    "browser_rendered_preview": "Cloudflare Pages preview build successful; automated outcome audit reports 0 manual-review pages, 0 missing renderers, 0 missing primary sources and 0 short pages. Direct visual inspection via the available web viewer was not accessible.",
-    "guideline_provenance": "pending exact current NCCN version/section/reference mapping for seven additions; queued in nccn-coverage-ledger",
-    "deployment": "PR preview deployed successfully; production deployment pending merge"
+    "browser_rendered_preview": "Cloudflare Pages preview deployment successful; automated outcome audit reports 0 manual-review pages, 0 missing renderers, 0 missing primary sources and 0 short pages. Manual visual inspection via the available web viewer was not accessible.",
+    "guideline_provenance": "6/7 contextual mappings reviewed against NCCN v4.2026 Esophageal and v2.2026 SCLC; RATIONALE-307 exact NCCN NSCLC v7.2026 page/reference remains pending; ASCO 2026.3.1 non-US context verified.",
+    "deployment": "PR13 merged to main; Cloudflare preview deploy successful. Production hostname deployment not independently verified."
   },
   "next_actions": [
-    "Merge PR after successful required checks",
-    "Verify main-branch commit and production Cloudflare deployment",
-    "Update report with verified merge/deployment state"
+    "Verify production Cloudflare deployment on the main hostname",
+    "Complete exact NCCN NSCLC v7.2026 page/reference mapping for RATIONALE-307"
   ],
   "pull_request": {
     "number": 13,
     "url": "https://github.com/theabsoluteeffect/The-Absolute-Effect/pull/13",
-    "head_branch": "atlas-individual-addition/2026-12-11-checkpoint",
-    "preview_url": "https://53f71287.theabsoluteeffect.pages.dev",
-    "head_sha": "f6f37d6027ab09912b574b012b561c6dd8e1fe93"
+    "merge_commit_sha": "9f65b0e",
+    "merged_on": "2026-12-11",
+    "preview_url": "https://13cce59f.theabsoluteeffect.pages.dev"
   },
   "source_review": {
     "astrum007": "Primary phase III paper and updated ASCO analysis checked; CPS≥1 and 22C3 assay; regimen cisplatin/5-FU.",
@@ -118,5 +154,12 @@
     "rationale306": "Primary phase III paper and 2026 three-year follow-up full text checked; PD-L1 TAP/SP263 and post-hoc CPS distinction captured; supplementary file not separately retrieved.",
     "rationale307": "Primary paper, 2026 four-year follow-up full text and 15-page supplementary PDF checked.",
     "keynote590": "Primary Lancet publication and 2026 FDA label efficacy tables checked; CPS/22C3 and all-comer eligibility captured."
-  }
+  },
+  "updated_cases": [
+    {
+      "trial_id": "adriatic",
+      "path": "trial-pages/adriatic/index.html",
+      "status": "merged_to_main"
+    }
+  ]
 }
