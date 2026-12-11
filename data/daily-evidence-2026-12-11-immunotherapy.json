@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-11-user-requested-immunotherapy-trials",
+  "run_timestamp": "2026-12-11T19:48:00+05:30",
+  "cycle": "user-requested-individual-addition",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "branch": "atlas-individual-addition/2026-12-11-checkpoint",
+  "status": "staged_for_pull_request",
+  "scope": "Add all new underlying trials discussed in the 11 December conversation and update existing canonical pages without duplicating existing studies.",
+  "new_unique_trials": [
+    "astrum-007",
+    "astrum-lc01",
+    "nct05353257",
+    "astrum-005",
+    "rationale-306",
+    "rationale-307",
+    "keynote-590"
+  ],
+  "existing_pages_updated": [
+    "adriatic"
+  ],
+  "existing_pages_reused": [
+    "keynote-024",
+    "keynote-042",
+    "keynote-048",
+    "keynote-859",
+    "keynote-355",
+    "keynote-826"
+  ],
+  "duplicate_exclusions": [
+    "KEYNOTE-024",
+    "KEYNOTE-042",
+    "KEYNOTE-048",
+    "KEYNOTE-859",
+    "KEYNOTE-355",
+    "KEYNOTE-826"
+  ],
+  "corrections": [
+    "ASTRUM-007 is serplulimab plus cisplatin/5-FU in CPS≥1 ESCC; it did not test paclitaxel-carboplatin.",
+    "RATIONALE-306 is tislelizumab plus investigator-selected platinum chemotherapy in advanced ESCC; trial entry did not require PD-L1 positivity.",
+    "RATIONALE-307 is a squamous NSCLC trial and is the direct source for tislelizumab plus paclitaxel-carboplatin, not an oesophageal cancer regimen.",
+    "ASTRUM-LC01 is a small single-arm phase II consolidation study after hypofractionated cCRT; no PD-L1 positivity threshold was required.",
+    "NCT05353257 starts serplulimab concurrently with cCRT and continues it afterward; no efficacy results are posted in the reviewed registry.",
+    "ASTRUM-005 is extensive-stage SCLC evidence and cannot establish a LS-SCLC consolidation benefit.",
+    "ADRIATIC 12-month PFS is visually estimated from the KM curve (~52% vs ~45%) and explicitly labelled as an estimate, not a reported landmark."
+  ],
+  "absolute_effects": [
+    {
+      "trial_id": "astrum-005",
+      "endpoint": "OS",
+      "horizon": "4 years",
+      "treatment_rate_pct": 21.9,
+      "control_rate_pct": 7.2,
+      "benefit_percentage_points": 14.7,
+      "nnt": 7,
+      "interpretation": "Descriptive landmark NNT"
+    },
+    {
+      "trial_id": "rationale-306",
+      "endpoint": "PFS",
+      "horizon": "36 months",
+      "treatment_rate_pct": 15,
+      "control_rate_pct": 2.9,
+      "benefit_percentage_points": 12.1,
+      "nnt": 9,
+      "interpretation": "Descriptive landmark NNT"
+    },
+    {
+      "trial_id": "rationale-307",
+      "endpoint": "OS",
+      "horizon": "4 years",
+      "treatment_rate_pct": 32.2,
+      "control_rate_pct": 19.2,
+      "benefit_percentage_points": 13,
+      "nnt": 8,
+      "interpretation": "Arm A versus control only; descriptive landmark NNT"
+    }
+  ],
+  "qa": {
+    "static_html_and_metadata": "pending automated local/source validation",
+    "json_schema": "pending",
+    "duplicate_roster_check": "completed; 7 new unique IDs, no duplicate IDs",
+    "outcome_calculations": "reviewed against reported fixed-time rates; NNTs rounded up",
+    "browser_rendered_preview": "pending PR preview",
+    "guideline_provenance": "pending exact NCCN version/section/reference mapping",
+    "deployment": "not yet merged or deployed"
+  },
+  "source_links": {
+    "astrum007": "https://doi.org/10.1038/s41591-022-02179-2",
+    "astrumlc01": "https://doi.org/10.1136/bmjopen-2024-085552",
+    "nct05353257": "https://clinicaltrials.gov/study/NCT05353257",
+    "astrum005": "https://doi.org/10.1001/jama.2022.16464",
+    "rationale306": "https://doi.org/10.1016/S1470-2045(23)00108-0",
+    "rationale307": "https://doi.org/10.1001/jamaoncol.2021.0366",
+    "keynote590": "https://doi.org/10.1016/S0140-6736(21)01234-4",
+    "adriatic": "https://doi.org/10.1056/NEJMoa2404873"
+  }
+}
