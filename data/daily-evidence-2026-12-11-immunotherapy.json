@@ -5,7 +5,7 @@
   "cycle": "user-requested-individual-addition",
   "repository": "theabsoluteeffect/The-Absolute-Effect",
   "branch": "atlas-individual-addition/2026-12-11-checkpoint",
-  "status": "staged_for_pull_request",
+  "status": "pr_open_checks_passed",
   "scope": "Add all new underlying trials discussed in the 11 December conversation and update existing canonical pages without duplicating existing studies.",
   "new_unique_trials": [
     "astrum-007",
@@ -74,16 +74,27 @@
       "benefit_percentage_points": 13,
       "nnt": 8,
       "interpretation": "Arm A versus control only; descriptive landmark NNT"
+    },
+    {
+      "trial_id": "rationale-307",
+      "endpoint": "OS",
+      "horizon": "4 years",
+      "comparison": "Arm B vs arm C",
+      "treatment_rate_pct": 26,
+      "control_rate_pct": 19.2,
+      "benefit_percentage_points": 6.8,
+      "nnt": 15,
+      "interpretation": "Descriptive landmark NNT"
     }
   ],
   "qa": {
-    "static_html_and_metadata": "pending automated local/source validation",
-    "json_schema": "pending",
-    "duplicate_roster_check": "completed; 7 new unique IDs, no duplicate IDs",
-    "outcome_calculations": "reviewed against reported fixed-time rates; NNTs rounded up",
-    "browser_rendered_preview": "pending PR preview",
-    "guideline_provenance": "pending exact NCCN version/section/reference mapping",
-    "deployment": "not yet merged or deployed"
+    "static_html_and_metadata": "passed — shared renderer present on all new pages; canonical paths and headings validated",
+    "json_schema": "passed — strict release validator success",
+    "duplicate_roster_check": "passed — 7 new unique underlying trials; existing KEYNOTE pages reused",
+    "outcome_calculations": "passed — fixed-time absolute differences and rounded-up landmark NNTs validated",
+    "browser_rendered_preview": "Cloudflare Pages preview build successful; automated outcome audit reports 0 manual-review pages, 0 missing renderers, 0 missing primary sources and 0 short pages. Direct visual inspection via the available web viewer was not accessible.",
+    "guideline_provenance": "pending exact current NCCN version/section/reference mapping for seven additions; queued in nccn-coverage-ledger",
+    "deployment": "PR preview deployed successfully; production deployment pending merge"
   },
   "source_links": {
     "astrum007": "https://doi.org/10.1038/s41591-022-02179-2",
@@ -94,5 +105,21 @@
     "rationale307": "https://doi.org/10.1001/jamaoncol.2021.0366",
     "keynote590": "https://doi.org/10.1016/S0140-6736(21)01234-4",
     "adriatic": "https://doi.org/10.1056/NEJMoa2404873"
+  },
+  "pull_request": {
+    "number": 13,
+    "url": "https://github.com/theabsoluteeffect/The-Absolute-Effect/pull/13",
+    "head_branch": "atlas-individual-addition/2026-12-11-checkpoint",
+    "preview_url": "https://53f71287.theabsoluteeffect.pages.dev",
+    "head_sha": "f6f37d6027ab09912b574b012b561c6dd8e1fe93"
+  },
+  "source_review": {
+    "astrum007": "Primary phase III paper and updated ASCO analysis checked; CPS≥1 and 22C3 assay; regimen cisplatin/5-FU.",
+    "astrumlc01": "BMJ Open protocol and ESMO 1795P abstract checked; no mandatory PD-L1 positivity; 1-year PFS time origin explicitly reconciled with protocol PFS definition.",
+    "nct05353257": "ClinicalTrials.gov protocol checked; phase III starts serplulimab concurrently with cCRT; no results posted.",
+    "astrum005": "Primary JAMA paper, 2025 update, 2026 four-year analysis and 2026 erratum checked; corrected Supplement 3 noted.",
+    "rationale306": "Primary phase III paper and 2026 three-year follow-up full text checked; PD-L1 TAP/SP263 and post-hoc CPS distinction captured; supplementary file not separately retrieved.",
+    "rationale307": "Primary paper, 2026 four-year follow-up full text and 15-page supplementary PDF checked.",
+    "keynote590": "Primary Lancet publication and 2026 FDA label efficacy tables checked; CPS/22C3 and all-comer eligibility captured."
   }
 }
