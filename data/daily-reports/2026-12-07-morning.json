@@ -746,5 +746,30 @@
       "Resolve current/previous ToD inconsistency on main via PR #12 only after required checks become available and pass.",
       "Reconcile roster IDs, canonical pages, archive, evidence index and NCCN coverage ledger."
     ]
+  },
+  "scheduled_research_update_2026_12_11_am": {
+    "timestamp": "2026-12-11T08:04:40+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "completed": [
+      "Re-read persistent 10-candidate disposition ledger and all ten staged-page paths.",
+      "Inspected additional primary-publisher source material for ROSEWOOD final analysis, SUNMO safety table, PANOVA-3 supplement descriptions and Chlorophyllin identity."
+    ],
+    "findings": [
+      "ROSEWOOD 2026 final analysis remains attached to the same NCT03332017 page; no duplicate trial.",
+      "SUNMO full grade ≥3 and grade 5 safety/withdrawal figures reconciled from JCO primary table.",
+      "PANOVA-3 supplement table references and device discontinuation figures rechecked."
+    ],
+    "not_completed": [
+      "Supplement/protocol reconciliation remains incomplete across the ten candidates.",
+      "Staged pages not edited; rendered browser QA and strict release validator not run.",
+      "PR #12 remains a metadata/remediation PR, not a ten-trial publication PR; no passing PR gate verified."
+    ],
+    "release_counter": {
+      "target": 10,
+      "release_ready": 0,
+      "uploaded": 0,
+      "held": 10
+    },
+    "deployment_status": "No production deployment claimed."
   }
 }
