@@ -839,5 +839,36 @@
       }
     ],
     "release_status": "HELD — 0/10 release-ready; no pages edited, no release PR, no merge."
+  },
+  "scheduled_research_update_2026_12_11_pm": {
+    "timestamp": "2026-12-11T18:55:12+05:30",
+    "sources_reviewed": [
+      {
+        "candidate": "Chlorophyllin TNT",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+        "finding": "Re-read full PubMed abstract and registry metadata. Confirms phase II double-blind placebo RCT, 73 randomized (36 placebo, 37 chlorophyllin), eligibility nonmetastatic mid/low rectal adenocarcinoma; 750 mg/day from 10–14 days pre-TNT through 3 months post-TNT; primary combined acute grade ≥2 GI/haematologic/GU toxicity 34/36 (94%) vs 24/37 (65%), absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69 (90% CI 0.56–0.86), P=.003; grade ≥3 19/36 (53%) vs 10/37 (27%), reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51 (90% CI 0.30–0.86), P=.03. All completed RT; chemotherapy dose reductions 10/36 (28%) vs 4/37 (11%), P=.07. Supplement protocol/eTables are not accessible in PubMed page and PMCID release is future-dated 2027-11-25; therefore full supplement-level extraction cannot be claimed. DOI/PMID/registry cross-identified: 10.1001/jamaoncol.2026.4843; PMID 43084277; NCT05856305; CTRI/2023/04/051458."
+      },
+      {
+        "candidate": "ROSEWOOD",
+        "source": "https://link.springer.com/article/10.1007/s11523-026-01268-3",
+        "finding": "Rechecked statistical methods: ORR by independent central review is the only formal hypothesis test (CMH, two-sided alpha .05); no multiplicity adjustment/hierarchical testing. All other endpoints and P values are secondary/exploratory/descriptive. Final cutoff 2024-12-31; median follow-up 34.6 months. This distinction must be explicit on canonical page; no page edit yet."
+      }
+    ],
+    "release_counter": {
+      "target": 10,
+      "screened": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "release_ready": 0,
+      "uploaded": 0
+    },
+    "blockers": [
+      "Chlorophyllin supplementary protocol/eTables not accessible until stated PMCID release date; primary article remains verifiable, but page must label unavailable fields and cannot claim supplement reviewed.",
+      "Other candidate supplements/protocols and full candidate-level safety/discontinuation/QoL reconciliation remain incomplete.",
+      "No page edits or rendered browser QA; strict release validator unavailable in current connected workflow.",
+      "PR #12 has no PR workflow runs/status checks on previously checked head; not eligible for merge."
+    ],
+    "disposition": "IN_PROGRESS_NOT_READY"
   }
 }
