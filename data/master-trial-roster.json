@@ -12044,13 +12044,14 @@
         "Serplulimab consolidation after hypofractionated cCRT in LS-SCLC"
       ],
       "secondary_publications": [
-        "ESMO 2024 abstract 1795P: https://www.annalsofoncology.org/article/S0923-7534(24)03405-7/fulltext"
+        "ESMO 2024 abstract 1795P, DOI 10.1016/j.annonc.2024.08.1886: https://doi.org/10.1016/j.annonc.2024.08.1886"
       ],
       "source_urls": [
         "https://doi.org/10.1136/bmjopen-2024-085552",
         "https://pubmed.ncbi.nlm.nih.gov/40398957/",
         "https://www.annalsofoncology.org/article/S0923-7534(24)03405-7/fulltext",
-        "https://clinicaltrials.gov/study/NCT05443646"
+        "https://clinicaltrials.gov/study/NCT05443646",
+        "https://doi.org/10.1016/j.annonc.2024.08.1886"
       ],
       "nccn_provenance": "not verified — exact current NCCN guideline/version/section/reference mapping pending",
       "last_source_reviewed_on": "2026-12-11",
@@ -12138,13 +12139,14 @@
         "Serplulimab plus carboplatin-etoposide in ES-SCLC"
       ],
       "secondary_publications": [
-        "2026 four-year secondary analysis PMID 42240984: https://pubmed.ncbi.nlm.nih.gov/42240984/"
+        "2026 four-year secondary analysis, DOI 10.1001/jamaoncol.2026.1645, PMID 42240984: https://doi.org/10.1001/jamaoncol.2026.1645"
       ],
       "source_urls": [
         "https://doi.org/10.1001/jama.2022.16464",
         "https://pubmed.ncbi.nlm.nih.gov/36166026/",
         "https://pubmed.ncbi.nlm.nih.gov/42240984/",
-        "https://clinicaltrials.gov/study/NCT04063163"
+        "https://clinicaltrials.gov/study/NCT04063163",
+        "https://doi.org/10.1001/jamaoncol.2026.1645"
       ],
       "nccn_provenance": "not verified — exact current NCCN guideline/version/section/reference mapping pending",
       "last_source_reviewed_on": "2026-12-11",
@@ -12256,14 +12258,14 @@
         "Tislelizumab plus paclitaxel-carboplatin in squamous NSCLC"
       ],
       "secondary_publications": [
-        "Final analysis PMID 39461775: https://pubmed.ncbi.nlm.nih.gov/39461775/",
-        "Four-year follow-up PMID 41811656: https://pubmed.ncbi.nlm.nih.gov/41811656/"
+        "Four-year long-term follow-up, DOI 10.1007/s40487-026-00424-z, PMID 41811656: https://doi.org/10.1007/s40487-026-00424-z"
       ],
       "source_urls": [
         "https://doi.org/10.1001/jamaoncol.2021.0366",
         "https://pubmed.ncbi.nlm.nih.gov/33792623/",
         "https://pubmed.ncbi.nlm.nih.gov/41811656/",
-        "https://clinicaltrials.gov/study/NCT03594747"
+        "https://clinicaltrials.gov/study/NCT03594747",
+        "https://doi.org/10.1007/s40487-026-00424-z"
       ],
       "nccn_provenance": "not verified — exact current NCCN guideline/version/section/reference mapping pending",
       "last_source_reviewed_on": "2026-12-11",
@@ -12291,7 +12293,21 @@
         "nnt": 8,
         "calculation": "ceil(100 / 13.0) = 8 for arm A vs arm C only",
         "source_doi": "10.1007/s40487-026-00424-z",
-        "source_type": "Phase III randomized trial four-year follow-up"
+        "source_type": "Phase III randomized trial four-year follow-up",
+        "additional_endpoints": [
+          {
+            "endpoint": "Overall survival",
+            "horizon": "4 years",
+            "treatment_rate_pct": 26,
+            "control_rate_pct": 19.2,
+            "benefit_percentage_points": 6.8,
+            "nnt": 15,
+            "comparison": "Arm B vs arm C",
+            "calculation": "ceil(100 / 6.8) = 15",
+            "source_doi": "10.1007/s40487-026-00424-z",
+            "source_type": "Phase III randomized trial four-year follow-up"
+          }
+        ]
       },
       "path": "trial-pages/rationale-307/",
       "source": "trial-pages/rationale-307/"
