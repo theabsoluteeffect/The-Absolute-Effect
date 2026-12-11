@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-07T08:21:00+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -4022,6 +4022,19 @@
       "created_on": "2026-12-02",
       "resolved_on": "2026-12-02",
       "verification": "Current-practice heading now visibly includes 2 December 2026."
+    },
+    {
+      "issue_id": "previous-tod-content-mismatch-panku-esophagus01",
+      "trial_id": "panku-esophagus01",
+      "path": "data/previous-trial-of-the-day.json",
+      "category": "trial_of_the_day_identity_content_mismatch",
+      "severity": "high",
+      "evidence": "Before correction, the record ID/trial_id were panku-esophagus01 but the title, site, regimen and source PMID 21205754 described GemX, a distinct single-arm bladder chemoradiotherapy study. The canonical archive entry for panku-esophagus01 identifies the JAMA PANKU-Esophagus01 phase III ESCC study, DOI 10.1001/jama.2026.20250, registry NCT06304974; the canonical page trial-pages/panku-esophagus01/index.html independently matches this identity.",
+      "action": "Replace the previous-Trial-of-the-Day record with the archive-backed PANKU-Esophagus01 identity; retain GemX only in its separate archive entry.",
+      "status": "resolved",
+      "created_on": "2026-12-07",
+      "verified_on": "2026-12-07",
+      "verification": "Compared main archive record, canonical PANKU-Esophagus01 page metadata/content and primary DOI/registry identifiers; corrected file read-back is archive-consistent."
     }
   ],
   "run_audit_log": [
@@ -4131,6 +4144,22 @@
       "issues_closed": 0,
       "note": "No trial page, roster, index or archive entry changed; full 460-page clinical audit remains incomplete.",
       "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
+    },
+    {
+      "date": "2026-12-07",
+      "cycle": "morning",
+      "branch": "atlas-reconcile/2026-12-07-am",
+      "existing_canonical_pages_structurally_reconciled": 479,
+      "existing_pages_manually_rechecked": 1,
+      "candidate_drafts_reaudited": 10,
+      "new_unique_candidates": 10,
+      "duplicates": 0,
+      "held": 10,
+      "published": 0,
+      "issues_added": 1,
+      "issues_closed": 1,
+      "note": "Corrected a previous-Trial-of-the-Day content/identity mismatch against the canonical archive and page. The next ten backlog candidates remain held pending supplement/protocol-level safety, discontinuation, page corrections and browser-rendered QA; no trial pages were published.",
+      "branch_commit_sha": "b8e129eb12ac0ac54c9935457ca9876f000210b8"
     }
   ],
   "previous_partial_runs": [
@@ -4232,12 +4261,12 @@
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
     "open_items": 167,
-    "resolved_items": 80,
+    "resolved_items": 81,
     "note": "Queue counts reconciled to arrays. The 30-study backlog remains fully screened but unpublished; first 20 candidates have now been re-audited across the 2 December morning/evening slots, with 20 still held. Full existing-page clinical audit and guideline-freshness review remain incomplete.",
     "release_holds_in_active_batch": 10,
     "last_reconciled_on": "2026-12-02",
     "candidate_release_holds": 33,
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-07"
   },
   "run_history": [
     {

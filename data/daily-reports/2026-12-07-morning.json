@@ -1,0 +1,799 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-07-morning-backlog-remediation",
+  "run_timestamp": "2026-12-07T08:21:00+05:30",
+  "cycle": "morning",
+  "status": "INCOMPLETE — 0/10 trial pages published; ten candidates remain held. One evidence-backed previous-Trial-of-the-Day metadata repair is staged separately.",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "main_commit": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "working_branch": "atlas-reconcile/2026-12-07-am"
+  },
+  "summary": {
+    "target": 10,
+    "candidates_screened": 10,
+    "primary_identity_verified": 10,
+    "new_unique_candidates": 10,
+    "duplicates": 0,
+    "release_ready": 0,
+    "held": 10,
+    "published": 0,
+    "upload_statement": "0/10 uploaded; 10 not uploaded."
+  },
+  "uploaded_cases": [],
+  "candidate_disposition": [
+    {
+      "trial_id": "chlorophyllin-tnt",
+      "trial": "Chlorophyllin TNT toxicity prevention",
+      "site": "Rectal adenocarcinoma",
+      "setting": "Supportive care during TNT",
+      "primary_title": "Chlorophyllin for Toxic Effect Prevention During Total Neoadjuvant Therapy in Rectal Cancer: A Randomized Clinical Trial",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry_id": "NCT05856305",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "The full JAMA Oncology article is now retrieved and confirms 76 randomized and 73 treated/primary-analysis patients, acute toxicity ascertainment from treatment initiation through 3 months after treatment completion, no grade 4 toxicities, and no PRO. Supplement 1 (protocol) and Supplement 2 (eTables 1–2) are identified but have not yet been independently inspected. The staged page also has a false current-ToD label and incomplete citation metadata.",
+      "next_action": "Inspect Supplement 1 and Supplement 2; correct the 76-randomized/73-treated denominators, toxicity window, exploratory 1-year DFS/OS, three non-treatment-related discontinuations and two deaths; remove the ToD label; add citation metadata; browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/chlorophyllin-tnt/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "full JAMA Oncology article retrieved and inspected",
+        "doi_title": "verified against publisher metadata",
+        "registry": "NCT05856305 verified in article; CTRI/2023/04/051458 also explicitly reported",
+        "primary_efficacy": "verified from full article",
+        "supplement_protocol": "Supplement 1 protocol and Supplement 2 eTables identified, but not yet downloaded/independently inspected",
+        "follow_up": "no separate follow-up identified"
+      },
+      "sources": [
+        "https://doi.org/10.1001/jamaoncol.2026.4843",
+        "https://pubmed.ncbi.nlm.nih.gov/43084277/"
+      ]
+    },
+    {
+      "trial_id": "immunoprism",
+      "trial": "ImmunoPRISM",
+      "site": "High-risk smouldering multiple myeloma",
+      "setting": "Early treatment of high-risk SMM",
+      "primary_title": "Teclistamab versus lenalidomide-dexamethasone in high-risk smoldering multiple myeloma: a randomized phase 2 trial",
+      "doi": "10.1038/s41591-026-04642-w",
+      "pmid": "42728379",
+      "registry_id": "NCT05469893",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary full text, DOI/title and registry verified; supplement protocol/amendments and complete grade 3–5 tables remain to be reconciled, then page metadata and browser QA.",
+      "next_action": "Inspect supplementary protocol/amendments and complete AE tables; correct exact citation-title/og:url metadata; browser-QA the rendered page.",
+      "source_page_on_staging_branch": "trial-pages/immunoprism/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified against PubMed/publisher metadata",
+        "registry": "NCT05469893 identifier verified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "available with article but not fully inspected",
+        "follow_up": "no separate mature follow-up identified",
+        "primary_full_text": "reviewed 2026-12-02; dosing, protocol amendment, primary CR, safety and treatment disposition extracted"
+      },
+      "sources": [
+        "https://doi.org/10.1038/s41591-026-04642-w",
+        "https://pubmed.ncbi.nlm.nih.gov/42728379/",
+        "https://www.nature.com/articles/s41591-026-04642-w.pdf"
+      ]
+    },
+    {
+      "trial_id": "nivolumab-btmb-basket",
+      "trial": "Nivolumab ctDNA/bTMB basket study",
+      "site": "Advanced solid tumours; GI and tumour-agnostic biomarker cohorts",
+      "setting": "Biomarker-selected phase II after standard therapy",
+      "primary_title": "Nivolumab in patients with advanced solid tumors with ctDNA-defined high blood tumor mutational burden: a phase II trial",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "pmid": "42854587",
+      "registry_id": "UMIN000033182",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary full text, exact DOI/title and UMIN registry are verified; supplement-level discontinuation/event tables and browser-QA remain outstanding.",
+      "next_action": "Inspect linked supplement/protocol history and treatment-discontinuation tables; correct citation metadata and browser-QA the page.",
+      "source_page_on_staging_branch": "trial-pages/nivolumab-btmb-basket/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified against PubMed/publisher metadata",
+        "registry": "exact UMIN record verified; last modified 2026-10-14",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "not fully inspected",
+        "follow_up": "not identified",
+        "primary_full_text": "reviewed 2026-12-02; full methods/results, protocol amendment history and cohort-specific safety counts extracted"
+      },
+      "sources": [
+        "https://doi.org/10.1016/j.esmoop.2026.108578",
+        "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/"
+      ]
+    },
+    {
+      "trial_id": "sunmo",
+      "trial": "SUNMO",
+      "site": "Large B-cell lymphoma",
+      "setting": "Transplant-ineligible R/R disease after ≥1 prior line",
+      "primary_title": "Mosunetuzumab Plus Polatuzumab Vedotin in Transplant-Ineligible Refractory/Relapsed Large B-Cell Lymphoma: Primary Results of the Phase III SUNMO Trial",
+      "doi": "10.1200/JCO-25-01957",
+      "pmid": "41037766",
+      "registry_id": "NCT05171647",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary JCO efficacy/safety and 2026 PRO evidence are reconciled. Hold remains for page correction, structured 12-month PFS absolute_effect/NNT pictogram, remaining supplement checks and browser QA.",
+      "next_action": "Correct page grade ≥3 safety values, add structured 12-month PFS landmark NNT=4, attach PRO paper, complete supplement review and browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/sunmo/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT05171647 verified; official SAP link retrieved",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "protocol/SAP identified; full supplement not fully reconciled",
+        "follow_up": "2026 PRO publication verified"
+      },
+      "sources": [
+        "https://doi.org/10.1200/JCO-25-01957",
+        "https://pubmed.ncbi.nlm.nih.gov/41037766/",
+        "https://ascopubs.org/doi/10.1200/JCO-25-01957"
+      ]
+    },
+    {
+      "trial_id": "rosewood",
+      "trial": "ROSEWOOD",
+      "site": "Follicular lymphoma",
+      "setting": "R/R grade1–3a after ≥2 prior lines including anti-CD20 and alkylator",
+      "primary_title": "ROSEWOOD: A Phase II Randomized Study of Zanubrutinib Plus Obinutuzumab Versus Obinutuzumab Monotherapy in Patients With Relapsed or Refractory Follicular Lymphoma",
+      "doi": "10.1200/JCO.23.00775",
+      "pmid": "37506346",
+      "registry_id": "NCT03332017",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary JCO publication, registry and the 3 November 2026 final analysis are verified. The final analysis is a follow-up of the same underlying trial, not a new trial/page. Full primary supplement grade 3–5, dose-modification and discontinuation tables remain unextracted; no dedicated PRO publication was identified in this pass.",
+      "next_action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/rosewood/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT03332017 verified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "not fully inspected",
+        "follow_up": "2026 final analysis verified"
+      },
+      "sources": [
+        "https://doi.org/10.1200/JCO.23.00775",
+        "https://pubmed.ncbi.nlm.nih.gov/37506346/",
+        "https://ascopubs.org/doi/10.1200/JCO.23.00775",
+        "https://www.beonemedinfo.com/CongressDocuments/Zinzani_BGB-3111-212_ASH_Presentation_2025_1.pdf"
+      ]
+    },
+    {
+      "trial_id": "panova-3",
+      "trial": "PANOVA-3",
+      "site": "Locally advanced pancreatic adenocarcinoma",
+      "setting": "Newly diagnosed unresectable locally advanced, first-line",
+      "primary_title": "Tumor Treating Fields With Gemcitabine and Nab-Paclitaxel for Locally Advanced Pancreatic Adenocarcinoma: Randomized, Open-Label, Pivotal Phase III PANOVA-3 Study",
+      "doi": "10.1200/JCO-25-00746",
+      "pmid": "40448572",
+      "registry_id": "NCT03377491",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary JCO article, ClinicalTrials.gov record and a prespecified 2026 JAMA Network Open PRO analysis are verified. The 2026 PRO paper resolves the earlier QoL-source uncertainty. A valid 12-month OS landmark difference (68.1% versus 60.2%) supports a descriptive landmark survival NNT of 13. The page has not yet been updated with the PRO paper or structured absolute-effect record; complete device/safety supplement and browser QA remain outstanding.",
+      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (7.9 percentage points; NNT 13); retain the correct separation of OS HR 0.82/p=.039 and PFS HR 0.85/p=.137; inspect full device-related AE/discontinuation tables and browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/panova-3/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT03377491 verified; results record identified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "primary supplement/complete device tables not fully inspected",
+        "follow_up": "2026 prespecified PRO secondary analysis verified"
+      },
+      "sources": [
+        "https://doi.org/10.1200/JCO-25-00746",
+        "https://pubmed.ncbi.nlm.nih.gov/40448572/",
+        "https://ascopubs.org/doi/pdfdirect/10.1200/JCO-25-00746",
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034D.pdf"
+      ]
+    },
+    {
+      "trial_id": "paradigm",
+      "trial": "PARADIGM",
+      "site": "Metastatic colorectal cancer",
+      "setting": "First-line RAS WT; left-sided primary",
+      "primary_title": "Panitumumab vs Bevacizumab Added to Standard First-line Chemotherapy and Overall Survival Among Patients With RAS Wild-type, Left-Sided Metastatic Colorectal Cancer",
+      "doi": "10.1001/jama.2023.4428",
+      "pmid": "37071094",
+      "registry_id": "NCT02394795",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary JAMA publication, DOI/PMID and NCT02394795 verified; efficacy and headline grade ≥3 AE/treatment-related death data are confirmed. Full supplementary event-level safety, dose intensity and discontinuation tables remain unextracted; no validated PRO publication identified in this pass.",
+      "next_action": "Retrieve JAMA Supplement 3 and protocol; reconcile all-cause versus treatment-related AE denominators, dose intensity and discontinuation; document QoL as not reported only after full publication/supplement review; browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/paradigm/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT02394795 identifier verified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "not fully inspected",
+        "follow_up": "no separate mature follow-up identified"
+      },
+      "sources": [
+        "https://doi.org/10.1001/jama.2023.4428",
+        "https://pubmed.ncbi.nlm.nih.gov/37071094/",
+        "https://jamanetwork.com/journals/jama/fullarticle/2803803"
+      ]
+    },
+    {
+      "trial_id": "gog-240",
+      "trial": "GOG-240",
+      "site": "Cervical cancer",
+      "setting": "Persistent/recurrent/metastatic disease",
+      "primary_title": "Improved Survival with Bevacizumab in Advanced Cervical Cancer",
+      "doi": "10.1056/NEJMoa1309748",
+      "pmid": "24552320",
+      "registry_id": "NCT00803062",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary NEJM article, final Lancet analysis, QoL publication and NCT00803062 verified. Exact historical NCCN Insights and current ESMO 2026 cervical guideline references are now mapped. Full NEJM supplement and four-arm grade 3–5/discontinuation tables still need extraction and page update.",
+      "next_action": "Update the page with the final OS analysis, FACT-Cx PRO results and exact NCCN/ESMO provenance; inspect the complete NEJM supplement and protocol for arm-level safety/discontinuation; browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/gog-240/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT00803062 verified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "not fully inspected",
+        "follow_up": "final OS analysis and PRO publication verified"
+      },
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa1309748",
+        "https://pubmed.ncbi.nlm.nih.gov/24552320/",
+        "https://research.unl.pt/ws/portalfiles/portal/177868341/1-s2.0-S2059702926023070-main.pdf"
+      ]
+    },
+    {
+      "trial_id": "empower-cervical1",
+      "trial": "EMPOWER-Cervical 1",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after ≥1 prior systemic regimen for recurrence",
+      "primary_title": "Survival with Cemiplimab in Recurrent Cervical Cancer",
+      "doi": "10.1056/NEJMoa2112187",
+      "pmid": "35139273",
+      "registry_id": "NCT03257267",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary NEJM article, final 2025 OS analysis, PRO publication, NCT03257267 and exact NCCN/ESMO cervical guideline mappings verified. Full NEJM supplement and PRO domain/denominator tables remain to be reconciled; page requires updated final OS and guideline context.",
+      "next_action": "Attach the final OS analysis and PRO paper; add NCCN Insights refs 64–66 and ESMO 2026 ref 72 with the ICI-naive restriction; inspect the full supplement for safety/discontinuation denominators and browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/empower-cervical1/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT03257267 verified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "not fully inspected",
+        "follow_up": "final OS analysis and PRO publication verified"
+      },
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2112187",
+        "https://pubmed.ncbi.nlm.nih.gov/35139273/"
+      ]
+    },
+    {
+      "trial_id": "innovatv-301",
+      "trial": "innovaTV 301",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after 1–2 prior systemic regimens",
+      "primary_title": "Tisotumab Vedotin as Second- or Third-Line Therapy for Recurrent Cervical Cancer",
+      "doi": "10.1056/NEJMoa2313811",
+      "pmid": "38959480",
+      "registry_id": "NCT04697628",
+      "main_roster_match": false,
+      "main_canonical_page_match": false,
+      "main_archive_match": false,
+      "main_trial_of_day_match": false,
+      "underlying_study_status": "new unique underlying study in existing backlog; no main-branch roster/page/archive/ToD match",
+      "disposition": "held — not release-ready",
+      "hold_reason": "Primary NEJM article, 2026 PRO publication, NCT04697628 and exact NCCN/ESMO cervical guideline mappings verified. A 12-month OS landmark difference of 13.4 percentage points supports a descriptive survival NNT of 8. The staged page has not yet been updated with the PRO paper, NNT record or current ESMO recommendation; full NEJM supplement remains unextracted.",
+      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (48.7% vs 35.3%; 13.4 percentage points; landmark NNT 8); add NCCN Insights ref63 and ESMO 2026 ref73; inspect full safety/eye-care/discontinuation supplement and browser-QA.",
+      "source_page_on_staging_branch": "trial-pages/innovatv-301/index.html",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "primary_identity_verification": {
+        "primary_publication": "verified",
+        "doi_title": "verified",
+        "registry": "NCT04697628 verified",
+        "primary_efficacy": "verified",
+        "supplement_protocol": "not fully inspected",
+        "follow_up": "2026 PRO publication verified"
+      },
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2313811",
+        "https://pubmed.ncbi.nlm.nih.gov/38959480/",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761208s010lbl.pdf",
+        "https://www.nice.org.uk/guidance/GID-TA10620/documents/1"
+      ]
+    }
+  ],
+  "existing_pages": {
+    "recursive_tree_entries": 1212,
+    "canonical_trial_page_index_files": 473,
+    "roster_entries": 479,
+    "roster_unique_ids": 479,
+    "archive_entries": 17,
+    "evidence_index_trial_links": 515,
+    "manual_canonical_pages_reviewed": 1,
+    "full_manual_clinical_audit_completed": false
+  },
+  "repair": {
+    "open_before": 167,
+    "open_after": 167,
+    "resolved_before": 80,
+    "resolved_after": 81,
+    "issues_closed": 1,
+    "issue": "previous-tod-content-mismatch-panku-esophagus01",
+    "description": "Corrected data/previous-trial-of-the-day.json: its panku-esophagus01 ID had GemX/Bladder Cancer content. Replaced with the PANKU-Esophagus01 record from the canonical archive and confirmed against trial-pages/panku-esophagus01/index.html.",
+    "verification_sources": [
+      "data/trial-archive.json",
+      "trial-pages/panku-esophagus01/index.html",
+      "https://doi.org/10.1001/jama.2026.20250",
+      "https://clinicaltrials.gov/study/NCT06304974"
+    ]
+  },
+  "nccn": {
+    "guideline_subsets_reviewed": 0,
+    "full_current_nccn_version": "not verified — no full guideline/reference list accessed in this run",
+    "existing_cervical_mappings": "carried forward, not newly verified",
+    "mapping_follow_up_open": true
+  },
+  "duplicate_exclusions": 0,
+  "nnt_nnh_visualization_qa": {
+    "status": "not complete for new batch",
+    "details": "No new trial page was released. SUNMO (proposed 12-month PFS NNT 4), PANOVA-3 (12-month OS NNT 13) and innovaTV 301 (12-month OS NNT 8) require source-level endpoint/horizon arithmetic and structured absolute_effect integration before publication. No NNT is inferred from median survival or HRs."
+  },
+  "integration": {
+    "roster_changes": 0,
+    "evidence_index_changes": 0,
+    "archive_changes": 0,
+    "trial_of_day_current": "lidERA",
+    "previous_trial_of_day_corrected_to": "PANKU-Esophagus01",
+    "repair_queue": "one item resolved; 167 open remain",
+    "nccn_coverage_ledger_changes": 0
+  },
+  "qa": {
+    "strict_release_validator": "not run — batch is not release-ready",
+    "outcome_visualization_audit": "not run for candidate pages",
+    "browser_rendered_qa": "not completed",
+    "build": "not run",
+    "cloudflare_production_deployment": "no deployment attempted; no new pages merged"
+  },
+  "cumulative_count": {
+    "roster_entries": 479,
+    "embedded_audit_total_unique_trials": 469,
+    "verified_unique_underlying_study_count": "not reliable pending reconciliation of the 10-entry discrepancy",
+    "target": 1000,
+    "progress_percent": null,
+    "remaining_gap": null
+  },
+  "blockers": [
+    "Supplement/protocol-level safety, treatment exposure, discontinuation and QoL extraction remains incomplete across the ten candidates.",
+    "Page corrections and structured outcome visualization/NNT records remain outstanding.",
+    "Browser-rendered QA has not been completed.",
+    "The repository's roster has 479 unique IDs while its embedded audit still reports 469 unique trials; the cumulative underlying-study count must be reconciled before reporting progress toward 1,000.",
+    "Full clinical freshness audit remains incomplete; 167 repair-queue items remain open."
+  ],
+  "next_actions": [
+    "Finish source supplements/protocols and update all ten staged pages.",
+    "Complete page-by-page browser QA and NNT/NNH or fallback visualization QA.",
+    "Run strict release validator and all PR checks on a fresh dedicated 10-trial branch.",
+    "Merge only if all ten trials pass; otherwise keep them held.",
+    "Reconcile roster count and full clinical freshness audit."
+  ],
+  "supplemental_review_update": {
+    "reviewed_at": "2026-12-07",
+    "newly_rechecked_primary_articles": 8,
+    "unresolved_staging_page_path": 1,
+    "new_release_ready": 0,
+    "release_status": "HELD",
+    "reason": "Supplement/protocol extraction, canonical-page corrections, structured absolute-effect validation and/or browser QA remain incomplete; PR #12 has no associated workflow runs or reported commit statuses."
+  },
+  "continuation": {
+    "reviewed_at": "2026-12-07",
+    "status": "IN_PROGRESS_NOT_READY",
+    "new_source_reconciliation": "Primary full text now located for Chlorophyllin; 2026 final ROSEWOOD analysis found and attached as same underlying study; PANOVA-3 ITT/mITT/safety denominators reconciled; primary and PRO data for EMPOWER-Cervical 1 further verified; FDA/NICE detailed ocular safety for innovaTV 301 recorded.",
+    "release_ready": 0,
+    "remaining_required": "Complete primary supplement/protocol extraction for all candidates, reconcile safety/discontinuation/QoL, correct canonical pages (including locate EMPOWER-Cervical 1 page), structured absolute-effect/visualization QA, browser-rendered QA, and all PR checks.",
+    "do_not_notify_as_ready": true
+  },
+  "evening_continuation": {
+    "reviewed_at": "2026-12-07T19:02:44+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "source_retrieval": {
+      "rosewood": {
+        "primary_full_text": "retrieved",
+        "accompanying_content": "Data Supplement and Protocol links confirmed on ASCO/JCO article page; supplement contents not fully extracted",
+        "external_regulatory_crosscheck": "EMA assessment report provides randomized denominators, ORR 100/145 (69.0%) vs 33/72 (45.8%), risk difference 22.7 pp (95% CI 9.0–36.0), p=.0012; PFS medians 28.0 vs 10.4 months",
+        "sources": [
+          "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.23.00775",
+          "https://www.ema.europa.eu/en/documents/variation-report/brukinsa-h-c-004978-ii-0014-epar-assessment-report-variation_en.pdf"
+        ],
+        "remaining": "Full JCO supplement grade 3–5, dose modification and discontinuation tables; attach 2026 final analysis; browser QA"
+      },
+      "chlorophyllin_tnt": {
+        "pubmed_primary_record": "rechecked; PMC full-text identifier surfaced",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+        "pmc": "PMC13810319",
+        "findings": "n=73; grade ≥2 composite acute toxicity 34/36 (94%) placebo vs 24/37 (65%) chlorophyllin; absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69, p=.003; grade ≥3 19/36 (53%) vs 10/37 (27%), absolute reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51, p=.03; all completed RT; chemotherapy dose reductions 10/36 (28%) vs 4/37 (11%), p=.07",
+        "remaining": "Inspect complete PMC article and any supplement/protocol for detailed AE and adherence/QoL reporting; update page and verify DOI title"
+      },
+      "empower_cervical_1": {
+        "final_os_analysis": "verified",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39798514/",
+        "findings": "final OS analysis median follow-up 47.3 months; median OS 11.7 vs 8.5 months; HR 0.67 (95% CI 0.56–0.80), p<.00001",
+        "remaining": "Full NEJM appendix and PRO domains/denominators; page update and browser QA"
+      },
+      "innovatv_301": {
+        "external_disposition_and_ocular_safety": "rechecked",
+        "sources": [
+          "https://www.nice.org.uk/guidance/GID-TA10620/documents/1",
+          "https://filer.medicinraadet.dk/media/ifiagug3/bilag-til-medicinradets-vurdering-af-tisotumab-vedotin-til-recidiverende-eller-metastatisk-livmoderhalskraeft-vers-1-0-x.pdf"
+        ],
+        "findings": "tisotumab safety population n=250; any ocular TEAE 132/250 (52.8%) vs 15/239 (6.3%); grade 3 ocular 10/250 (4.0%) vs 0; ocular AE permanent discontinuation 14/250 (5.6%). Tisotumab treatment discontinuation: 40/253 (15.8%) due to AE, 177/253 (70.0%) progression.",
+        "remaining": "Extract full NEJM supplement and comparator disposition; reconcile full grade 3–5 toxicity, PRO and update canonical page"
+      }
+    },
+    "unresolved": "SUNMO, PANOVA-3, PARADIGM, GOG-240 and ImmunoPRISM supplements/protocols remain incompletely extracted; Nivolumab bTMB basket detailed discontinuation and grade 3–5 tables unresolved. No page-level edits, browser QA or 10-page validator completed.",
+    "release_ready": 0,
+    "do_not_notify_as_ready": true
+  },
+  "continuation_2026_12_08_am": {
+    "reviewed_at": "2026-12-08T07:57:00+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "release_ready": 0,
+    "published": 0,
+    "work_completed": [
+      "Rechecked live main at 84c97677846454e04fb72ac3e480cab7eab8a2d4 and confirmed PR #12 remains open and unmerged.",
+      "Fetched and inspected the current repair queue and NCCN coverage ledger; clinical freshness and guideline-provenance tasks remain open.",
+      "Added primary-source methods detail for ImmunoPRISM and rechecked Chlorophyllin TNT primary denominators/outcomes.",
+      "Added NICE appendix ocular safety and treatment-disposition values for innovaTV 301; confirmed PANOVA-3 ITT denominators and accompanying material listing.",
+      "Persisted these source findings and exact outstanding tasks in the daily evidence file."
+    ],
+    "checks": {
+      "pr12": "OPEN; metadata/remediation PR only, not the ten-trial publication PR",
+      "workflow_runs_for_pr_head": 0,
+      "commit_status": "pending; total_count 0; no contexts reported",
+      "release_validator": "not run for the ten-trial batch",
+      "browser_rendered_qa": "not completed",
+      "cloudflare_deployment": "not checked; no trial publication"
+    },
+    "blockers": [
+      "All ten candidate supplements/protocols and complete grade 3-5 safety/discontinuation tables are not yet reconciled.",
+      "EMPOWER-Cervical 1 canonical staging page remains unresolved.",
+      "Ten canonical pages have not yet been corrected and re-read.",
+      "Exact DOI-title batch validation, release validator, browser QA and outcome-visualization audit remain outstanding.",
+      "PR checks are unavailable on the current remediation PR head; do not merge."
+    ],
+    "next_actions": [
+      "Continue direct supplement/protocol extraction for all ten candidates.",
+      "Resolve EMPOWER-Cervical 1 page path and attach same-trial follow-up/PRO evidence.",
+      "Correct all pages and structured absolute-effect visualisations, then run the complete local and browser QA suite.",
+      "Only when all ten pass, create a separate atlas-batch/2026-12-08-am release branch and PR."
+    ],
+    "upload_statement": "0/10 uploaded; 10 not uploaded."
+  },
+  "continuation_2026_12_08_pm": {
+    "reviewed_at": "2026-12-08T19:04:06+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "release_ready": 0,
+    "new_source_reconciliation": [
+      "panova-3: Publisher full text rechecked. Safety population n=274 vs 273; grade ≥3 any AE 88.7% vs 84.2%; serious AEs 53.6% vs 47.6%; chemotherapy-related discontinuation 17.2% vs 15.8%; device-related discontinuation 8.4%; grade ≥3 device-related AEs 7.7%. Preserve ITT efficacy denominator separately from safety population.",
+      "panova-3: A separate 2026 JAMA Network Open quality-of-life publication is available and explicitly identifies Supplement 1 as the PANOVA-3 protocol. Attach as secondary analysis of the same NCT03377491 study; extract PRO outcomes and supplement tables before closing.",
+      "empower-cervical-1: PRO report confirms 608 randomized (304/arm), ~90% questionnaire completion, and in SCC between-arm differences favouring cemiplimab for GHS/QoL 8.49 (95% CI 3.77–13.21; P=.0003) and physical functioning 8.35 (95% CI 4.08–12.62; P<.0001). Attach to NCT03257267; this does not resolve the missing canonical staging page.",
+      "innovatv-301: NICE evidence appendix reports ocular TEAEs 132/250 (52.8%) vs 15/239 (6.3%); grade 3 ocular events 10/250 (4.0%) vs 0; permanent discontinuation due to ocular AEs 14/250 (5.6%) vs 0. Secondary regulatory assessment, not a substitute for primary NEJM supplement extraction.",
+      "sunmo: Official registry protocol PDF retrieved; adverse-event reporting sections identified. Full protocol/SAP and primary supplement still require systematic extraction; do not mark complete."
+    ],
+    "remaining_required": "No candidate promoted to release-ready. Still missing complete supplement/protocol reconciliation across the ten candidates, final page edits, visual/browser QA and PR checks.",
+    "do_not_notify_as_ready": true
+  },
+  "continuation_2026_12_09_am": {
+    "reviewed_at": "2026-12-09T08:01:57+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "release_ready": 0,
+    "published": 0,
+    "work_completed": [
+      "Re-fetched live main recursive tree (1,212 entries; 473 trial-pages/*/index.html) and core roster, archive, index, repair queue, NCCN ledger; main SHA remains 84c97677846454e04fb72ac3e480cab7eab8a2d4.",
+      "Reconfirmed PR #12 remains open/unmerged at head 2e7c795d98da55777de2c0648cb727bf3549f9be; it is a metadata repair PR, not the 10-trial release PR.",
+      "Re-read ROSEWOOD JCO primary full text and extracted treatment exposure, discontinuation, grade ≥3 toxicity and treatment-related death data with ITT/safety denominators.",
+      "Re-read the full PMC-hosted nivolumab ctDNA/bTMB phase II article; clarified four sequential cohorts, inferential status of final cohort, cohort-level grade ≥3 treatment-related AEs, serious AEs and exploratory week-3 ctDNA/PFS association.",
+      "Confirmed EMPOWER-Cervical 1 canonical staged page exists at trial-pages/empower-cervical1/index.html on atlas-batch/2026-11-27-am; previous unresolved-path flag can be cleared only after actual page inspection."
+    ],
+    "repair_queue": {
+      "open": 167,
+      "resolved": 81,
+      "manual_full_clinical_audit": false
+    },
+    "nccn": {
+      "current_full_guideline_version": "not verified — official full current NCCN source not accessed in this run",
+      "new_subsets_reviewed": 0,
+      "alternative_guideline_mappings_carried_forward": true,
+      "guideline_freshness_followup_open": true
+    },
+    "candidates": {
+      "screened": 10,
+      "primary_identity_verified": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "release_ready": 0,
+      "published": 0
+    },
+    "integration": {
+      "roster_changes": 0,
+      "evidence_index_changes": 0,
+      "archive_changes": 0,
+      "coverage_ledger_changes": 0
+    },
+    "qa": {
+      "local_validator": "not run",
+      "browser_rendered_qa": "not run",
+      "outcome_visualization_audit": "not run",
+      "PR_checks": "not verified in this continuation",
+      "Cloudflare_deployment": "not attempted"
+    },
+    "blockers": [
+      "Supplement/protocol-level extraction remains incomplete across the 10 candidates, especially ImmunoPRISM, SUNMO, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301.",
+      "Nivolumab supplement tables S1-S3 and cohort-specific discontinuation are not yet reconciled.",
+      "ROSEWOOD publisher Data Supplement/Protocol and 2026 final-analysis integration remain incomplete.",
+      "No candidate page has been corrected and re-read in this run; no browser QA or strict release validator has passed.",
+      "The full clinical freshness audit remains incomplete (167 open repair items); cumulative 1,000-study denominator remains unreliable because the embedded roster audit reports 469 while live roster contains 479 unique IDs."
+    ],
+    "next_actions": [
+      "Inspect and reconcile the supplementary files/protocols identified for the remaining candidates.",
+      "Fetch and inspect all ten staged candidate pages including EMPOWER-Cervical 1, then make evidence-backed corrections only.",
+      "Complete exact DOI-title/registry verification, outcome visualisation and NNT QA, browser QA and local release validator.",
+      "Only after 10/10 pass, create a fresh dedicated atlas-batch branch/PR; do not merge PR #12 or a partial batch."
+    ],
+    "upload_statement": "0/10 uploaded; 10 not uploaded.",
+    "page_audit": {
+      "branch": "atlas-batch/2026-11-27-am",
+      "pages_fetched": 10,
+      "pages_expected": 10,
+      "canonical_empower_page": "trial-pages/empower-cervical1/index.html — exists and fetched successfully",
+      "static_structure": "10/10 HTML pages contain figure/chart containers; 0 inline SVG/canvas; static inspection does not prove rendered chart appearance or accessible labels. Chlorophyllin page contains 2 data-benefit attributes but no structured absolute_effect; other pages lack structured absolute_effect. Browser-rendered QA still outstanding.",
+      "clinical_review": "No page edits performed; do not close any clinical repair item based on this static inspection."
+    }
+  },
+  "scheduled_revalidation_2026_12_09_pm": {
+    "timestamp": "2026-12-09T19:04:21+05:30",
+    "operation": "scheduled continuation revalidation",
+    "repository_main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+    "pr12": {
+      "state": "open",
+      "merged": false,
+      "head_sha": "65f6bbbaca506c8dcf39795a28f4a5dd3fbe2098",
+      "pull_request_workflow_runs": 0,
+      "combined_statuses": 0
+    },
+    "staged_page_recheck": {
+      "branch": "atlas-batch/2026-11-27-am",
+      "pages_fetched": 10,
+      "pages": [
+        "chlorophyllin-tnt",
+        "immunoprism",
+        "nivolumab-btmb-basket",
+        "sunmo",
+        "rosewood",
+        "panova-3",
+        "paradigm",
+        "gog-240",
+        "empower-cervical1",
+        "innovatv-301"
+      ],
+      "expected_title_and_primary_doi_present": "10/10",
+      "chart_or_figure_class_containers": "10/10",
+      "structured_absolute_effect": "0/10",
+      "chlorophyllin_benefit_attributes": [
+        "29.6",
+        "25.8"
+      ],
+      "inline_svg_or_canvas": "not established in this recheck",
+      "rendered_browser_qa": "not performed"
+    },
+    "release_counter": {
+      "ready": 0,
+      "uploaded": 0,
+      "held": 10
+    },
+    "decision": "HOLD — no release PR, no merge, no deployment claim.",
+    "next_actions": [
+      "Complete candidate-level supplement/protocol extraction and reconcile complete safety, discontinuation and QoL outcomes.",
+      "Correct structured absolute_effect and endpoint visuals only where source-supported; re-read all ten canonical pages.",
+      "Run rendered browser QA and strict local release validator.",
+      "Create a separate 10-trial atlas-batch branch/PR only after 10/10 pass."
+    ]
+  },
+  "run_2026_12_10_am": {
+    "timestamp": "2026-12-10T08:00:03+05:30",
+    "cycle": "morning",
+    "repository_main_branch": "main",
+    "repository_main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+    "reconciliation_branch_sha": "236846f21b145c64b26078633f963ffe9b78da87",
+    "existing_canonical_pages_audited": "10 staged candidates structurally rechecked; full 473-page clinical audit not completed",
+    "repairs_made": 0,
+    "repair_queue": {
+      "open": 167,
+      "resolved": 80,
+      "items_closed_this_run": 0
+    },
+    "nccn_guidelines_reviewed_this_run": 0,
+    "nccn_guideline_freshness": "open — latest complete official guideline versions not verified in this run",
+    "candidates": {
+      "screened": 0,
+      "new_unique_confirmed": 0,
+      "duplicates": 0,
+      "held": 10,
+      "verified": 0,
+      "published": 0
+    },
+    "candidate_dispositions": "Ten existing 30-Nov backlog candidates remain held; candidate-level duplicate evidence and source work are preserved in the prior daily-evidence record.",
+    "visualisation_qa": "Not passed; rendered browser QA not performed. Prior static audit found figure/chart containers but no structured absolute_effect records in 10/10; Chlorophyllin benefit attributes require structured source-grounded effect records.",
+    "roster_index_archive_changes": "None on main; reconciliation metadata only remains on branch.",
+    "validation": "Not run; no verified local checkout/browser runtime available through this GitHub read interface.",
+    "pr12": {
+      "state": "open",
+      "head_sha": "236846f21b145c64b26078633f963ffe9b78da87",
+      "workflow_runs": 0,
+      "combined_statuses": 0,
+      "merged": false
+    },
+    "deployment": "Not attempted; no production deployment claim.",
+    "decision": "INCOMPLETE — 0/10 ready; 0 uploaded.",
+    "next_actions": [
+      "Complete candidate-level supplement/protocol and all safety/discontinuation/QoL extraction.",
+      "Finish page corrections and structured absolute-effect QA.",
+      "Perform rendered browser QA and strict release validator.",
+      "Require all PR checks to exist and pass before merge."
+    ]
+  },
+  "run_2026_12_10_pm": {
+    "timestamp": "2026-12-10T19:03:20+05:30",
+    "cycle": "evening",
+    "repository_main_branch": "main",
+    "repository_main_sha": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+    "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+    "reconciliation_branch_sha": "cee7a0f6a279b9e4049e8eb31dd7db811ea03a30",
+    "existing_canonical_pages_audited": "Live main tree and roster/index/archive/queue/ToD metadata reconciled; ten staged candidate pages were previously fetched and structurally inspected. Full 473-page source-level clinical audit remains incomplete.",
+    "repairs_made": 0,
+    "repair_queue": {
+      "main_open": 167,
+      "main_resolved": 80,
+      "branch_resolved": 81,
+      "items_closed_this_run": 0
+    },
+    "nccn_guidelines_reviewed_this_run": 0,
+    "nccn_guideline_freshness": "OPEN — latest full official versions and recommendation-level citation mapping not verified in this run.",
+    "candidates": {
+      "screened": 0,
+      "new_unique_confirmed": 0,
+      "duplicates": 0,
+      "held": 10,
+      "verified": 0,
+      "published": 0
+    },
+    "candidate_dispositions": "The ten 30-November backlog candidates remain the active slot. Prior source and duplicate decisions remain in data/daily-evidence-2026-12-07-am.json; no new candidate was substituted.",
+    "visualization_qa": "NOT PASSED — static figure containers do not prove rendered charts. Structured absolute_effect records were not verified across the ten pages; Chlorophyllin requires source-grounded structured effect records matching its data-benefit values.",
+    "roster_index_archive_changes": "None. Main roster has 479 entries; recursive tree has 473 canonical trial-page index.html files; evidence index has 519 anchor tags; archive has 17 records. Underlying-study reconciliation of these counts remains open.",
+    "validation": "Not run: connector exposes GitHub file/metadata operations but no repository checkout/browser execution in this run.",
+    "pr12": {
+      "state": "open",
+      "head_sha": "cee7a0f6a279b9e4049e8eb31dd7db811ea03a30",
+      "workflow_runs": 0,
+      "combined_statuses": 0,
+      "merged": false
+    },
+    "preview_deployment": {
+      "status": "Cloudflare bot reports successful PR preview for commit cee7a0f; preview URL https://4357432a.theabsoluteeffect.pages.dev. This is not production deployment."
+    },
+    "deployment": "No production deployment verified.",
+    "decision": "INCOMPLETE — 0/10 release-ready; 0/10 uploaded. No trial batch PR opened or merged.",
+    "next_actions": [
+      "Complete primary supplement/protocol review and exact denominators, grade 3–5 toxicity, discontinuation and QoL for all ten.",
+      "Correct and reread each canonical candidate page, including structured absolute_effect and chart arithmetic.",
+      "Perform actual browser-rendered QA and strict local release validator.",
+      "Resolve current/previous ToD inconsistency on main via PR #12 only after required checks become available and pass.",
+      "Reconcile roster IDs, canonical pages, archive, evidence index and NCCN coverage ledger."
+    ]
+  },
+  "scheduled_research_update_2026_12_11_am": {
+    "timestamp": "2026-12-11T08:04:40+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "completed": [
+      "Re-read persistent 10-candidate disposition ledger and all ten staged-page paths.",
+      "Inspected additional primary-publisher source material for ROSEWOOD final analysis, SUNMO safety table, PANOVA-3 supplement descriptions and Chlorophyllin identity."
+    ],
+    "findings": [
+      "ROSEWOOD 2026 final analysis remains attached to the same NCT03332017 page; no duplicate trial.",
+      "SUNMO full grade ≥3 and grade 5 safety/withdrawal figures reconciled from JCO primary table.",
+      "PANOVA-3 supplement table references and device discontinuation figures rechecked."
+    ],
+    "not_completed": [
+      "Supplement/protocol reconciliation remains incomplete across the ten candidates.",
+      "Staged pages not edited; rendered browser QA and strict release validator not run.",
+      "PR #12 remains a metadata/remediation PR, not a ten-trial publication PR; no passing PR gate verified."
+    ],
+    "release_counter": {
+      "target": 10,
+      "release_ready": 0,
+      "uploaded": 0,
+      "held": 10
+    },
+    "deployment_status": "No production deployment claimed."
+  },
+  "scheduled_research_update_2026_12_11_pm": {
+    "timestamp": "2026-12-11T18:55:12+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "completed": [
+      "Re-read full PubMed primary record for Chlorophyllin TNT and confirmed exact endpoint denominators, CIs, P values, registry identifiers and supplementary-file access limitation.",
+      "Rechecked ROSEWOOD final-analysis statistical methods and distinguished the sole formal primary hypothesis test from exploratory secondary endpoints."
+    ],
+    "not_completed": [
+      "Chlorophyllin supplementary protocol/eTables not accessible until stated PMCID release date; primary article remains verifiable, but page must label unavailable fields and cannot claim supplement reviewed.",
+      "Other candidate supplements/protocols and full candidate-level safety/discontinuation/QoL reconciliation remain incomplete.",
+      "No page edits or rendered browser QA; strict release validator unavailable in current connected workflow.",
+      "PR #12 has no PR workflow runs/status checks on previously checked head; not eligible for merge."
+    ],
+    "release_counter": {
+      "target": 10,
+      "screened": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "release_ready": 0,
+      "uploaded": 0
+    },
+    "decision": "INCOMPLETE — no trial batch PR, merge or production deployment."
+  }
+}
