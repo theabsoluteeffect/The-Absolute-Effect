@@ -795,5 +795,43 @@
       "uploaded": 0
     },
     "decision": "INCOMPLETE — no trial batch PR, merge or production deployment."
+  },
+  "scheduled_research_update_2026_12_12_am": {
+    "timestamp": "2026-12-12T07:55:44+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "completed": [
+      "Rechecked live main roster, archive, evidence index, repair queue and NCCN ledger; re-read current PR #12 and branch evidence/report files.",
+      "Re-read full JCO primary articles for PANOVA-3 and SUNMO and followed their Data Supplement/Protocol links; confirmed ASCO cookieAbsent access failure.",
+      "Rechecked Chlorophyllin PubMed/PMC identifiers and JAMA research summary; corrected prior assertion that PMCID was future-dated.",
+      "Reconciled source-access limitations and exact endpoint figures into daily evidence JSON."
+    ],
+    "not_completed": [
+      "All ten candidate supplements/protocols not fully reconciled; remaining candidate-specific safety/discontinuation/QoL extraction outstanding.",
+      "No staged page edits or full page reread; no browser-rendered QA or strict release validator.",
+      "No NCCN guideline freshness/recommendation citation audit."
+    ],
+    "candidates": {
+      "screened": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "verified_release_ready": 0,
+      "published": 0
+    },
+    "repository": {
+      "main_commit": "84c97677846454e04fb72ac3e480cab7eab8a2d4",
+      "reconciliation_branch": "atlas-reconcile/2026-12-07-am",
+      "pr12_state": "open_unmerged",
+      "pr12_head": "13e272565a498499dadab096f9a803d64936ac6f",
+      "pr_workflow_runs": 0,
+      "production_deployment": "not verified"
+    },
+    "changes": "Only daily evidence/report documentation updated on reconciliation branch; no trial page, roster, index or archive trial entry changed.",
+    "decision": "INCOMPLETE — 0/10 release-ready; 0/10 uploaded.",
+    "next_actions": [
+      "Obtain and inspect supplements/protocols via accessible routes.",
+      "Correct all ten canonical pages and structured effect/visualisation data.",
+      "Run rendered browser QA and strict release validator before opening a ten-trial publication PR."
+    ]
   }
 }
