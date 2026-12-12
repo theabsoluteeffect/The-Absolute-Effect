@@ -870,5 +870,66 @@
       "PR #12 has no PR workflow runs/status checks on previously checked head; not eligible for merge."
     ],
     "disposition": "IN_PROGRESS_NOT_READY"
+  },
+  "scheduled_research_update_2026_12_12_am": {
+    "timestamp": "2026-12-12T07:55:44+05:30",
+    "status": "IN_PROGRESS_NOT_READY",
+    "source_reconciliation": [
+      {
+        "candidate": "Chlorophyllin TNT",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810319/",
+          "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857370"
+        ],
+        "finding": "PubMed now exposes PMCID PMC13810319, correcting the prior statement that the PMCID was future-dated. The PMC full-text URL currently returns an access challenge in the available browser; the JAMA research summary confirms primary endpoint 24/37 (65%) vs 34/36 (94%), grade ≥3 10/37 (27%) vs 19/36 (53%), and the modest two-centre phase II design. Supplement protocol/eTables still not independently inspected; do not claim access or completion."
+      },
+      {
+        "candidate": "PANOVA-3",
+        "sources": [
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://ascopubs.org/doi/suppl/10.1200/JCO-25-00746/suppl_file/DS_JCO-25-00746.pdf",
+          "https://ascopubs.org/doi/suppl/10.1200/JCO-25-00746/suppl_file/protocol_JCO-25-00746.pdf"
+        ],
+        "finding": "Re-read full JCO article. It explicitly links Data Supplement and Protocol; browser clicks to both are redirected to ASCO cookieAbsent rather than delivering PDFs. Reconfirmed ITT primary OS 16.2 vs 14.2 months, HR 0.82 (95% CI 0.68–0.99), P=.039; 1-year OS 68.1% vs 60.2%, P=.029; 1-year PFS 43.9% vs 34.1%, P=.026 despite median PFS HR 0.85, P=.137; safety denominators 274 vs 273; grade ≥3 AE 88.7% vs 84.2%; SAE 53.6% vs 48.0%; device discontinuation 8.4%; chemo discontinuation 17.2% vs 15.8%. The primary article itself contains accessible KM figures and tables; supplement remains unavailable through current browser."
+      },
+      {
+        "candidate": "SUNMO",
+        "sources": [
+          "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+          "https://ascopubs.org/doi/suppl/10.1200/JCO-25-01957/suppl_file/DS_JCO-25-01957.pdf",
+          "https://ascopubs.org/doi/suppl/10.1200/JCO-25-01957/suppl_file/protocol_JCO-25-01957.pdf"
+        ],
+        "finding": "Re-read full JCO primary. Data Supplement and Protocol links are present, but supplement PDF redirects to ASCO cookieAbsent and protocol PDF is inaccessible in browser. Primary paper gives dual primary endpoints, ITT PFS 11.5 vs 3.8 months HR 0.41 (95% CI 0.30–0.60), P<.0001, 12-month PFS 48% vs 18%; primary ORR analysis used first 178 patients at April 2024 cutoff, P=.0008. PRO deterioration HRs and medians are reported in primary article. Supplement-specific details remain outstanding."
+      },
+      {
+        "candidate": "Nivolumab ctDNA/bTMB basket",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/"
+        ],
+        "finding": "Reconfirmed article DOI/PMID and trial evolution. PMC page is blocked by access challenge in browser; primary PubMed metadata is accessible. Previously extracted full text remains recorded, but supplementary table not independently accessed in this run."
+      }
+    ],
+    "access_limitations": [
+      "ASCO supplemental PDFs resolve to cookieAbsent in browser; this is an access limitation, not proof that supplements are unavailable.",
+      "PMC pages return an access challenge despite assigned PMCIDs; do not state that PMCID release is future-dated.",
+      "No current NCCN recommendation-level citation mapping performed."
+    ],
+    "release_counter": {
+      "target": 10,
+      "screened": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "release_ready": 0,
+      "uploaded": 0
+    },
+    "next_actions": [
+      "Obtain supplemental PDFs through an accessible publisher/author/registry route and extract remaining candidate-level safety, discontinuation and PRO tables.",
+      "Correct canonical pages and structured absolute_effect records; for PANOVA-3 distinguish 1-y OS and PFS landmarks from median time-to-event estimates.",
+      "Perform browser-rendered QA and strict release validator; these are not available through the current GitHub connector-only execution path."
+    ],
+    "decision": "INCOMPLETE — no candidate release-ready; no trial publication PR or merge."
   }
 }
