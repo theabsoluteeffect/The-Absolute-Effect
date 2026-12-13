@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-13",
+  "cycle": "evening",
+  "run_timestamp": "2026-12-13T19:00:00+05:30",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "main_branch": "main",
+  "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "report_branch": "atlas-batch/2026-12-13-pm",
+  "conversation_harvest": {
+    "accessible_scope": "Recent conversation context available in this run, including the 13 December oncology discussion; not a complete account-wide conversation export.",
+    "candidate_count": 7,
+    "duplicates": 2,
+    "new_unique": 5,
+    "verified_page_ready": 1,
+    "held": 4,
+    "committed_or_uploaded": 0,
+    "candidate_report": "data/daily-evidence-2026-12-13-pm.json"
+  },
+  "uploaded_cases": [],
+  "duplicate_decisions": [
+    {
+      "candidate": "PLANeT",
+      "doi": "10.1016/j.annonc.2025.12.015",
+      "pmid": "41443410",
+      "registry": "not recorded in page",
+      "matched": "roster + trial-pages/planet/index.html + evidence index",
+      "disposition": "duplicate excluded; already listed"
+    },
+    {
+      "candidate": "Thomas Z et al. ultra-low-dose nivolumab",
+      "doi": "10.1158/1538-7445.SABCS23-PO5-03-11",
+      "pmid": null,
+      "registry": "not reported in page",
+      "matched": "roster + trial-pages/thomas-ultra-low-dose-nivolumab/index.html + evidence index",
+      "disposition": "duplicate excluded; already listed"
+    }
+  ],
+  "new_unique_candidates": [
+    "ALASCCA",
+    "DELII",
+    "Lokesh et al. Eastern India low-dose nivolumab cohort",
+    "Kumar et al. low-dose nivolumab retrospective audit",
+    "Indian Naval Hospital Ship Asvini ICI cohort"
+  ],
+  "held_cases": [
+    {
+      "candidate": "ALASCCA",
+      "reason": "Primary evidence and identity verified; no partial release permitted under exact-ten batch gate."
+    },
+    {
+      "candidate": "DELII",
+      "reason": "Full paper/supplement/protocol extraction and tumour-specific safety/QoL reconciliation required."
+    },
+    {
+      "candidate": "Lokesh et al.",
+      "reason": "Conference abstract only; reconcile OS discrepancy and obtain complete denominators."
+    },
+    {
+      "candidate": "Kumar et al.",
+      "reason": "Full article extraction and response/survival/toxicity denominator reconciliation required."
+    },
+    {
+      "candidate": "Indian Naval Hospital Ship Asvini cohort",
+      "reason": "Full article extraction and disaggregation of nivolumab from other ICI regimens required."
+    }
+  ],
+  "repository_preflight": {
+    "main_tree_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "recursive_tree_entries": 1228,
+    "blob_count": 728,
+    "trial_page_files": 615,
+    "roster_entries": 486,
+    "repair_queue_open_items_array": 175,
+    "repair_queue_resolved_items_array": 80,
+    "repair_queue_summary_open_items": 167,
+    "repair_queue_summary_resolved_items": 80,
+    "queue_metadata_discrepancy": "Open-item summary is stale by 8 (167 in summary versus 175 array); no queue mutation made.",
+    "flagged_unrostered_pages_rechecked_for_presence": [
+      "CheckMate 816",
+      "KEYNOTE-A18",
+      "LACC",
+      "SHAPE"
+    ],
+    "independent_full_page_audit": "Not completed; presence/path check only for the four named pages."
+  },
+  "backlog": {
+    "source_branch": "atlas-batch/2026-11-30-pm",
+    "active_review_queue_source_branch": "atlas-batch/2026-11-27-am",
+    "next_slot_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "status": "No candidate-level supplement extraction or page QA completed in this cycle; next ten remain queued."
+  },
+  "guideline_mining": {
+    "nccn_guidelines_reviewed": 0,
+    "provenance": "No exact NCCN guideline/version/section/reference mapping was verified in this cycle; no NCCN provenance is claimed."
+  },
+  "validation": {
+    "local_release_validator": "not run",
+    "browser_QA": "not run",
+    "PR_created": false,
+    "PR_checks": "not run",
+    "merge": "not attempted",
+    "production_deployment": "not checked"
+  },
+  "deployment_status": "No production publication; 0 trial uploads.",
+  "next_actions": [
+    "Retain ALASCCA as the first fully identified new candidate for a future ten-study batch; complete supplement/protocol extraction and page QA.",
+    "Complete full-text/supplement reconciliation for DELII and the three Indian retrospective/abstract cohorts.",
+    "Continue the next ten backlog candidates from the persisted review queue.",
+    "Reconcile repair-queue summary metadata against its 175 open_items array after confirming the intended schema.",
+    "Do not close existing clinical/guideline-freshness audit items without primary-source and visual inspection."
+  ]
+}
