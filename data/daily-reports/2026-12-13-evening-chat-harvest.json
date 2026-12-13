@@ -44,10 +44,6 @@
   ],
   "held_cases": [
     {
-      "candidate": "ALASCCA",
-      "reason": "Primary evidence and identity verified; no partial release permitted under exact-ten batch gate."
-    },
-    {
       "candidate": "DELII",
       "reason": "Full paper/supplement/protocol extraction and tumour-specific safety/QoL reconciliation required."
     },
@@ -119,5 +115,23 @@
     "Continue the next ten backlog candidates from the persisted review queue.",
     "Reconcile repair-queue summary metadata against its 175 open_items array after confirming the intended schema.",
     "Do not close existing clinical/guideline-freshness audit items without primary-source and visual inspection."
+  ],
+  "review_queue_update": {
+    "path": "data/review-queue.json",
+    "added_trial_ids": [
+      "alascca",
+      "delii",
+      "lokesh-ld-nivo-2025",
+      "kumar-ld-nivo-2025",
+      "asvini-low-dose-ici"
+    ],
+    "total_items_on_branch": 37,
+    "branch_only_not_merged": true
+  },
+  "batch_gate_pending": [
+    {
+      "candidate": "ALASCCA",
+      "reason": "Primary publication and identity verified; retained for next eligible exact-ten trial release batch."
+    }
   ]
 }
