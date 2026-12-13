@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-13T18:58:48+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -1609,6 +1609,229 @@
       "hold_reason": null,
       "release_batch": "atlas-batch/2026-12-02-pm",
       "release_status": "staged_unmerged"
+    },
+    {
+      "trial_id": "alascca",
+      "trial": "ALASCCA",
+      "site": "Colorectal cancer",
+      "setting": "Adjuvant; resected PI3K-pathway-altered localized disease",
+      "primary_publication": {
+        "title": "Low-Dose Aspirin for PI3K-Altered Localized Colorectal Cancer",
+        "doi": "10.1056/NEJMoa2504650",
+        "pmid": "40961426",
+        "publication_date": null
+      },
+      "registry_id": "NCT02647099; EudraCT 2015-004240-19",
+      "status": "verified_pending_batch",
+      "hold_reason": "Primary NEJM publication, PubMed record and registry identity verified. Complete page-level protocol/supplement extraction and safety/discontinuation/QoL reconciliation not yet completed; release is also gated by the exact-ten batch requirement.",
+      "next_action": "Retrieve and reconcile NEJM protocol/supplement, then complete page, calculation, chart and link QA.",
+      "source_branch": "atlas-batch/2026-12-13-pm",
+      "source_page": null,
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2504650",
+        "https://pubmed.ncbi.nlm.nih.gov/40961426/",
+        "https://clinicaltrials.gov/study/NCT02647099"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "new unique underlying study; no canonical roster/page/archive/ToD match identified in this pass"
+      },
+      "last_reviewed_on": "2026-12-13",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-13",
+        "review_type": "evening ChatGPT research-harvest identity and primary-source triage; not full page-release audit",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2504650",
+          "https://pubmed.ncbi.nlm.nih.gov/40961426/",
+          "https://clinicaltrials.gov/study/NCT02647099"
+        ],
+        "findings": "Primary NEJM publication, PubMed record and registry identity verified. Complete page-level protocol/supplement extraction and safety/discontinuation/QoL reconciliation not yet completed; release is also gated by the exact-ten batch requirement.",
+        "unresolved_gaps": [
+          "Retrieve and reconcile NEJM protocol/supplement, then complete page, calculation, chart and link QA."
+        ],
+        "release_status": "verified_pending_batch"
+      }
+    },
+    {
+      "trial_id": "delii",
+      "trial": "DELII",
+      "site": "Advanced solid tumours",
+      "setting": "Second line or later",
+      "primary_publication": {
+        "title": "Efficacy and Safety of Ultra-Low-Dose Immunotherapy in Relapsed Refractory Solid Tumors: Phase III Superiority Randomized Trial",
+        "doi": "10.1200/JCO-25-01546",
+        "pmid": "41604598",
+        "publication_date": null
+      },
+      "registry_id": "CTRI/2020/02/023441",
+      "status": "held",
+      "hold_reason": "Publication identity and abstract-level results located; full paper, supplement and protocol not yet reconciled for comparator options, subgroup denominators, detailed grade 3–5 toxicity and QoL instrument.",
+      "next_action": "Retrieve full paper/supplement/protocol and reconcile all tumour-specific treatment and outcome denominators.",
+      "source_branch": "atlas-batch/2026-12-13-pm",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/41604598/",
+        "https://ascopubs.org/doi/abs/10.1200/JCO-25-01546"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "new unique underlying study; no canonical roster/page/archive/ToD match identified in this pass"
+      },
+      "last_reviewed_on": "2026-12-13",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-13",
+        "review_type": "evening ChatGPT research-harvest identity and primary-source triage; not full page-release audit",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41604598/",
+          "https://ascopubs.org/doi/abs/10.1200/JCO-25-01546"
+        ],
+        "findings": "Publication identity and abstract-level results located; full paper, supplement and protocol not yet reconciled for comparator options, subgroup denominators, detailed grade 3–5 toxicity and QoL instrument.",
+        "unresolved_gaps": [
+          "Retrieve full paper/supplement/protocol and reconcile all tumour-specific treatment and outcome denominators."
+        ],
+        "release_status": "held"
+      }
+    },
+    {
+      "trial_id": "lokesh-ld-nivo-2025",
+      "trial": "Lokesh et al. low-dose nivolumab in advanced cancers",
+      "site": "Multiple advanced solid tumours",
+      "setting": "Advanced disease; palliative systemic therapy",
+      "primary_publication": {
+        "title": "Efficacy of low-dose nivolumab in advanced cancers: a retrospective analysis from medical oncology clinic in Eastern India",
+        "doi": "10.1200/JCO.2025.43.16_suppl.2598",
+        "pmid": null,
+        "publication_date": null
+      },
+      "registry_id": "Not reported",
+      "status": "held",
+      "hold_reason": "ASCO abstract identity verified; no full text located in this pass. Abstract reports OS as 11 months in narrative and 11.5 months in response table; full denominators and tumour-specific outcomes need reconciliation.",
+      "next_action": "Obtain full dataset/publication if available and resolve OS discrepancy, dosing schedules and tumour-specific denominators.",
+      "source_branch": "atlas-batch/2026-12-13-pm",
+      "source_page": null,
+      "source_urls": [
+        "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.2598"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "new unique underlying study; no canonical roster/page/archive/ToD match identified in this pass"
+      },
+      "last_reviewed_on": "2026-12-13",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-13",
+        "review_type": "evening ChatGPT research-harvest identity and primary-source triage; not full page-release audit",
+        "verified_sources": [
+          "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.2598"
+        ],
+        "findings": "ASCO abstract identity verified; no full text located in this pass. Abstract reports OS as 11 months in narrative and 11.5 months in response table; full denominators and tumour-specific outcomes need reconciliation.",
+        "unresolved_gaps": [
+          "Obtain full dataset/publication if available and resolve OS discrepancy, dosing schedules and tumour-specific denominators."
+        ],
+        "release_status": "held"
+      }
+    },
+    {
+      "trial_id": "kumar-ld-nivo-2025",
+      "trial": "Kumar et al. low-dose nivolumab retrospective audit",
+      "site": "Advanced solid tumours; predominantly head and neck",
+      "setting": "Heavily pretreated advanced disease",
+      "primary_publication": {
+        "title": "Efficacy and Safety of Low-Dose Nivolumab in Treatment of Advanced Solid Tumors: A Retrospective Audit from Resource-Constrained Settings",
+        "doi": "10.1055/s-0044-1788649",
+        "pmid": "40124158",
+        "publication_date": null
+      },
+      "registry_id": "Not reported",
+      "status": "held",
+      "hold_reason": "PubMed and full-text record identified; complete response, survival, toxicity and treatment-exposure table extraction has not yet been performed.",
+      "next_action": "Extract the full article tables and verify response/survival/toxicity denominators and definitions.",
+      "source_branch": "atlas-batch/2026-12-13-pm",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/40124158/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11925618/"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "new unique underlying study; no canonical roster/page/archive/ToD match identified in this pass"
+      },
+      "last_reviewed_on": "2026-12-13",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-13",
+        "review_type": "evening ChatGPT research-harvest identity and primary-source triage; not full page-release audit",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40124158/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11925618/"
+        ],
+        "findings": "PubMed and full-text record identified; complete response, survival, toxicity and treatment-exposure table extraction has not yet been performed.",
+        "unresolved_gaps": [
+          "Extract the full article tables and verify response/survival/toxicity denominators and definitions."
+        ],
+        "release_status": "held"
+      }
+    },
+    {
+      "trial_id": "asvini-low-dose-ici",
+      "trial": "Indian Naval Hospital Ship Asvini low-dose immune checkpoint inhibitor cohort",
+      "site": "Metastatic NSCLC, extensive-stage SCLC, biliary tract and other solid tumours",
+      "setting": "Advanced disease; retrospective cohort",
+      "primary_publication": {
+        "title": "Effectiveness of Immune Checkpoint Inhibitors in Various Tumor Types Treated by Low, Per-Weight, and Conventional Doses at a Tertiary Care Center in Mumbai",
+        "doi": "10.1200/GO.23.00312",
+        "pmid": null,
+        "publication_date": null
+      },
+      "registry_id": "Not reported",
+      "status": "held",
+      "hold_reason": "Publication identified; cohort mixes nivolumab, pembrolizumab and atezolizumab strategies, and nivolumab-specific outcomes have not been extracted.",
+      "next_action": "Retrieve full paper and disaggregate nivolumab-specific tumour, efficacy, safety and exposure outcomes from other ICI regimens.",
+      "source_branch": "atlas-batch/2026-12-13-pm",
+      "source_page": null,
+      "source_urls": [
+        "https://ascopubs.org/doi/10.1200/GO.23.00312"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "new unique underlying study; no canonical roster/page/archive/ToD match identified in this pass"
+      },
+      "last_reviewed_on": "2026-12-13",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-13",
+        "review_type": "evening ChatGPT research-harvest identity and primary-source triage; not full page-release audit",
+        "verified_sources": [
+          "https://ascopubs.org/doi/10.1200/GO.23.00312"
+        ],
+        "findings": "Publication identified; cohort mixes nivolumab, pembrolizumab and atezolizumab strategies, and nivolumab-specific outcomes have not been extracted.",
+        "unresolved_gaps": [
+          "Retrieve full paper and disaggregate nivolumab-specific tumour, efficacy, safety and exposure outcomes from other ICI regimens."
+        ],
+        "release_status": "held"
+      }
     }
   ],
   "backlog": [
