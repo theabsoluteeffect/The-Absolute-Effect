@@ -1,0 +1,90 @@
+{
+  "run_date": "2026-12-14",
+  "run_time_local": "08:01 IST",
+  "cycle": "morning",
+  "status": "INCOMPLETE — no release-ready ten-study batch",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "branch": "atlas-batch/2026-12-14-am",
+    "branch_commit": "2e8a0059b89a9752cb05fbd30fed6c7bb4437248",
+    "main_modified": false
+  },
+  "preflight": {
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "blob_files": 728,
+    "trial_page_files": 615,
+    "trial_page_index_html": 480,
+    "master_roster_entries": 486,
+    "archive_records": 17,
+    "daily_evidence_files": 34,
+    "daily_report_files": 13,
+    "repair_queue_open_items": 175,
+    "resolved_items": 80,
+    "repair_queue_full_clinical_audit_complete": false,
+    "nccn_guidelines_in_ledger": 21
+  },
+  "repair_audit": {
+    "existing_canonical_pages_independently_reaudited": 0,
+    "repairs_made": 0,
+    "items_closed": 0,
+    "open_items_unchanged": 175,
+    "note": "Core structural sources retrieved. No full page-by-page clinical audit was completed. Stored repair queue audit is stale (last updated 2026-12-02) and does not represent current clinical QA."
+  },
+  "guideline_mining": {
+    "exact_nccn_guideline_versions_reviewed": 0,
+    "source_access_failures": "No full NCCN guideline retrieval attempted in this bounded run; no provenance claimed.",
+    "next_action": "Resume disease-site rotation and update exact version/reference citation maps."
+  },
+  "backlog": {
+    "slot": 4,
+    "candidates_screened": 10,
+    "primary_verified_release_ready": 0,
+    "held": 10,
+    "duplicates": 0,
+    "published": 0,
+    "missing_queue_records": [
+      "empower-cervical-1",
+      "innovativ-301"
+    ]
+  },
+  "key_case": {
+    "trial": "Chlorophyllin TNT toxicity prevention",
+    "status": "held",
+    "reason": "Supplement 1 and Supplement 2 not inspected directly; complete safety/discontinuation reconciliation, page metadata correction and browser QA outstanding.",
+    "source_links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+      "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857374",
+      "https://clinicaltrials.gov/study/NCT05856305",
+      "https://doi.org/10.1101/2024.01.26.24301857"
+    ],
+    "nnt_nnh": "No NNT/NNH release QA; primary endpoint is toxicity incidence and an absolute reduction is reported, but the structured page visualization has not been built/verified."
+  },
+  "uploaded_cases": [],
+  "duplicate_summary": "No new duplicate exclusions established in this morning run. EMPOWER-Cervical-1 was identified as a distinct underlying randomized trial from GOG-240; canonical Atlas reconciliation remains unresolved. ROSEWOOD final analysis is a follow-up of the existing underlying ROSEWOOD study, not a new trial.",
+  "metadata_changes": {
+    "master_roster": 0,
+    "index": 0,
+    "archive": 0,
+    "coverage_ledger": 0,
+    "repair_queue": 0,
+    "review_queue": 1,
+    "daily_evidence": 1,
+    "daily_report": 1
+  },
+  "validation": {
+    "local_release_validator": "not run",
+    "browser_qa": "not run",
+    "pr": "not opened",
+    "merge": "not performed",
+    "deployment": "not checked"
+  },
+  "next_actions": [
+    "Inspect JAMA Supplements 1 and 2 for chlorophyllin TNT; correct the canonical page and browser-QA it.",
+    "Resolve the two absent review-queue records and continue source/supplement reconciliation for the remaining eight candidates.",
+    "Reconcile EMPOWER-Cervical-1 against roster, canonical page paths, archive and index before any page creation.",
+    "Continue with the next backlog candidates only after this slot is fully resolved; do not stage or merge a partial ten-study batch.",
+    "Perform manual clinical review of flagged canonical pages and guideline freshness tasks; do not infer completion from structural checks."
+  ]
+}
