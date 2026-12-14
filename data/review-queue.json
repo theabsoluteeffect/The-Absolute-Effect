@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-14T08:01:22+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -672,8 +672,8 @@
       },
       "registry_id": "NCT05856305",
       "status": "held",
-      "hold_reason": "The full JAMA Oncology article is now retrieved and confirms 76 randomized and 73 treated/primary-analysis patients, acute toxicity ascertainment from treatment initiation through 3 months after treatment completion, no grade 4 toxicities, and no PRO. Supplement 1 (protocol) and Supplement 2 (eTables 1–2) are identified but have not yet been independently inspected. The staged page also has a false current-ToD label and incomplete citation metadata.",
-      "next_action": "Inspect Supplement 1 and Supplement 2; correct the 76-randomized/73-treated denominators, toxicity window, exploratory 1-year DFS/OS, three non-treatment-related discontinuations and two deaths; remove the ToD label; add citation metadata; browser-QA.",
+      "hold_reason": "Primary article and registry verified, and protocol preprint identified. However, the JAMA Supplement 1 protocol and Supplement 2 eTables 1–2 have not been independently inspected; complete grade 3–5/event and discontinuation tables, page metadata correction and browser-rendered QA remain outstanding.",
+      "next_action": "Retrieve and inspect JAMA Supplements 1–2 directly; reconcile all-cause and treatment-related grade 3–5 event tables and treatment discontinuations; update the canonical page, DOI/title metadata and outcome visualisation; browser-QA before release.",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/chlorophyllin-tnt/index.html",
       "source_verification": {
@@ -704,7 +704,21 @@
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "last_reviewed": "2026-12-14",
+      "source_updates": [
+        {
+          "date": "2026-12-14",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+            "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857374",
+            "https://clinicaltrials.gov/study/NCT05856305",
+            "https://doi.org/10.1101/2024.01.26.24301857"
+          ],
+          "findings": "Primary JAMA Oncology article and preprint protocol independently rechecked. Phase II double-blind placebo-controlled RCT; 76 planned/randomized (38 per arm), primary analysis 73 (placebo 36, chlorophyllin 37). CHL 750 mg/day vs placebo, started 10–14 days before TNT and continued to 3 months after cytotoxic therapy; TNT = SCRT, 18 weeks chemotherapy, brachytherapy boost as applicable. Acute CTCAE v5.0 toxicity assessed from treatment start through 3 months after treatment completion. Primary grade ≥2 combined GI/haematologic/GU toxicity 34/36 (94%) placebo vs 24/37 (65%) CHL; absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69 (90% CI 0.56–0.86), P=.003. Grade ≥3 combined toxicity 19/36 (53%) vs 10/37 (27%); absolute reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51 (90% CI 0.30–0.86), P=.03. Exploratory; 2-sided alpha .10. All 73 completed RT; chemotherapy dose reductions 10/36 vs 4/37 (P=.07). No unexpected serious drug-related AEs. No acute PRO assessment; long-term oncologic outcomes immature/not reported.",
+          "remaining": "Supplement 1 protocol and Supplement 2 eTables 1–2 still not inspected directly; exact all-cause grade 4/5 table and treatment discontinuation denominators require supplement review. Browser QA and citation metadata correction remain. Do not release yet."
+        }
+      ]
     },
     {
       "trial_id": "immunoprism",
