@@ -1,0 +1,78 @@
+{
+  "run_date": "2026-12-15",
+  "run_time_local": "08:00 IST",
+  "cycle": "morning",
+  "status": "INCOMPLETE — backlog slot 4 not release-ready",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "branch": "atlas-batch/2026-12-15-am",
+    "branch_commit_after_queue_update": "07b32ee2dbf3214fd6353acb5dbb3e2f483668cd",
+    "main_modified": false
+  },
+  "preflight": {
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "trial_page_index_html": 480,
+    "master_roster_entries": 486,
+    "archive_records": 17,
+    "repair_queue_open_items": 175,
+    "resolved_items": 80,
+    "repair_queue_last_updated": "2026-12-02",
+    "full_clinical_audit_complete": false,
+    "nccn_guidelines_in_ledger": 21
+  },
+  "repair_audit": {
+    "canonical_pages_independently_reaudited": 0,
+    "repairs_made": 0,
+    "items_closed": 0,
+    "note": "No full canonical-page clinical audit in this cycle; queue metadata remains stale and manual audit tasks remain open."
+  },
+  "guideline_mining": {
+    "exact_nccn_guideline_versions_reviewed": 0,
+    "provenance_claimed": false,
+    "note": "No exact NCCN reference mapping verified in this bounded cycle."
+  },
+  "backlog": {
+    "slot": 4,
+    "candidates_screened": 10,
+    "primary_verified_release_ready": 0,
+    "held": 10,
+    "duplicates": 0,
+    "published": 0,
+    "missing_queue_records": [
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "key_update": "ROSEWOOD final 2026 follow-up full text verified and added to queue; same underlying study."
+  },
+  "uploaded_cases": [],
+  "visualisation_qa": "Not performed; no page was release-ready.",
+  "metadata_changes": {
+    "review_queue": 1,
+    "daily_evidence": 1,
+    "daily_report": 1,
+    "master_roster": 0,
+    "index": 0,
+    "archive": 0,
+    "coverage_ledger": 0,
+    "trial_pages": 0
+  },
+  "validation": {
+    "local_release_validator": "not run",
+    "browser_qa": "not run",
+    "pr": "not opened",
+    "merge": "not performed",
+    "deployment": "not checked"
+  },
+  "next_actions": [
+    "Inspect JAMA Supplements 1 and 2 for chlorophyllin; reconcile the complete denominators and adverse events, correct page metadata and browser-QA.",
+    "Retrieve ImmunoPRISM protocol/amendments and full safety tables.",
+    "Retrieve nivolumab bTMB supplement and discontinuation/event tables.",
+    "Complete SUNMO, PANOVA-3, PARADIGM and GOG-240 supplement/page corrections.",
+    "Integrate ROSEWOOD final analysis and inspect safety supplement.",
+    "Resolve EMPOWER-Cervical-1 canonical page/roster identity and add its missing queue record.",
+    "Resolve INNOVATIV-301 exact identity before any further consideration.",
+    "Do not merge until ten fully verified unique cases pass all release gates."
+  ]
+}
