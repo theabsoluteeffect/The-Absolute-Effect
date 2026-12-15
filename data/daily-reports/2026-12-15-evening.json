@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-15",
+  "cycle": "evening",
+  "run_timestamp": "2026-12-15T19:00:00+05:30",
+  "source_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2026-12-15-pm",
+  "preflight": {
+    "recursive_tree_entries": 1228,
+    "tree_not_truncated": true,
+    "master_roster_entries": 486,
+    "archive_entries": 17,
+    "repair_queue_open": 175,
+    "repair_queue_resolved": 80,
+    "repair_queue_full_clinical_audit_complete": false,
+    "coverage_ledger_guideline_records": 21,
+    "current_tod_date": "2026-12-02",
+    "previous_tod_date": "2026-12-02",
+    "open_prs": [
+      {
+        "number": 12,
+        "title": "Reconcile previous Trial-of-the-Day record and log 7 December remediation",
+        "state": "open",
+        "merged": false,
+        "head_sha": "99d0f199c682c69829b02a7c71350ac3ea9284c8"
+      }
+    ]
+  },
+  "candidate_summary": {
+    "screened": 6,
+    "new_unique": 5,
+    "duplicates": 0,
+    "held": 5,
+    "rejected": 1,
+    "verified_for_publication": 0,
+    "uploaded": 0
+  },
+  "candidates": [
+    {
+      "trial": "MEDIOLA",
+      "doi": "10.1038/s41467-026-79893-9",
+      "registry": "NCT03594396",
+      "match": "none in roster search",
+      "disposition": "held"
+    },
+    {
+      "trial": "EPCORE DLBCL-4",
+      "doi": null,
+      "registry": "not yet verified",
+      "match": "none in roster search",
+      "disposition": "held"
+    },
+    {
+      "trial": "EXCALIBER-RRMM",
+      "doi": "10.1016/S0140-6736(26)02411-6",
+      "pmid": "43179928",
+      "registry": "NCT04975997",
+      "match": "none in roster search",
+      "disposition": "held"
+    },
+    {
+      "trial": "OptiTROP-Breast03",
+      "doi": "10.1056/NEJMoa2611997",
+      "registry": "NCT06279364",
+      "match": "none in roster search",
+      "disposition": "held"
+    },
+    {
+      "trial": "MASTERPLAN",
+      "doi": "10.1016/S1470-2045(26)00532-2",
+      "pmid": "42914998",
+      "registry": "not yet reconciled",
+      "match": "none in roster search",
+      "disposition": "held"
+    },
+    {
+      "trial": "ROXI-CATH",
+      "doi": "10.1016/S2352-3026(26)00249-8",
+      "pmid": "42998669",
+      "registry": "NCT06299111",
+      "match": "not assessed for canonical oncology match",
+      "disposition": "rejected_out_of_scope_pending_cancer-specific relevance"
+    }
+  ],
+  "uploaded_cases": [],
+  "duplicate_check": "All five new candidate identities were searched in the current 486-entry roster text and the complete tree path list; no direct name/alias match found. DOI/registry-level full deduplication across every archive/daily history record remains to be completed before publication.",
+  "repair_audit": {
+    "existing_pages_manually_audited": 0,
+    "repairs": 0,
+    "items_closed": 0,
+    "queue_open": 175,
+    "queue_resolved": 80,
+    "notes": "Full clinical page-by-page audit remains incomplete; prior flagged pages are present but not re-reviewed this cycle."
+  },
+  "nccn": {
+    "exact_guidelines_version_section_references_verified": 0,
+    "notes": "No full guideline/reference list was verified this run; no NCCN provenance claimed. Existing coverage ledger retained without edits."
+  },
+  "qa": {
+    "doi_title": "Primary article identities checked against PubMed/NEJM/Nature metadata for published-paper candidates; EPCORE abstract/registry unresolved; MASTERPLAN registry unresolved.",
+    "supplements": "not completed",
+    "nnt_visualisation": "not performed; no pages authored",
+    "browser": "not performed",
+    "release_validator": "not run"
+  },
+  "repository_changes": {
+    "review_queue_updated": true,
+    "trial_pages_changed": 0,
+    "roster_changed": 0,
+    "index_changed": 0,
+    "archive_changed": 0,
+    "coverage_ledger_changed": 0,
+    "deferred_negative_queue_changed": 0,
+    "main_modified": false
+  },
+  "release": {
+    "pr_opened": false,
+    "merged": false,
+    "production_deployment_verified": false,
+    "uploaded_count": 0,
+    "status": "INCOMPLETE"
+  },
+  "next_actions": [
+    "Complete DOI/registry/alias-level deduplication for five held studies.",
+    "Inspect full primary papers and supplements for MEDIOLA, EXCALIBER-RRMM, OptiTROP-Breast03 and MASTERPLAN; retrieve EPCORE DLBCL-4 ASH abstract and registry.",
+    "Inspect existing 30-Nov backlog slot-4 supplements and canonical pages; no partial release.",
+    "Continue page-by-page clinical and guideline-freshness audit; reconcile repair-queue summary counts.",
+    "Verify current NCCN version and exact reference provenance where accessible."
+  ]
+}
