@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-15T19:00:00+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -1609,6 +1609,124 @@
       "hold_reason": null,
       "release_batch": "atlas-batch/2026-12-02-pm",
       "release_status": "staged_unmerged"
+    },
+    {
+      "trial_id": "mediola-window",
+      "trial": "MEDIOLA window-of-opportunity trial",
+      "site": "Breast — TNBC / ER-low",
+      "setting": "Neoadjuvant window-of-opportunity",
+      "primary_publication": {
+        "title": "Olaparib and durvalumab before neoadjuvant chemotherapy in triple-negative or estrogen receptor-low breast cancer: the MEDIOLA window of opportunity trial",
+        "doi": "10.1038/s41467-026-79893-9",
+        "publication_date": "2026-12-12"
+      },
+      "registry_id": "NCT03594396",
+      "status": "held",
+      "hold_reason": "Peer-reviewed single-arm window study identity and top-line design verified; full endpoint values, biopsy/molecular analysis denominators, safety, discontinuation, and supplementary/source-data extraction not yet reconciled for a complete page.",
+      "next_action": "Extract full article tables and source data; reconcile primary biological endpoint and all serial-biopsy denominators, safety and treatment exposure; verify registry protocol; then draft and browser-QA.",
+      "source_urls": [
+        "https://doi.org/10.1038/s41467-026-79893-9",
+        "https://clinicaltrials.gov/study/NCT03594396"
+      ],
+      "discovery": "Nature Communications primary article, published 2026-12-12",
+      "source_branch": "atlas-batch/2026-12-15-pm",
+      "created_on": "2026-12-15",
+      "last_reviewed_on": "2026-12-15"
+    },
+    {
+      "trial_id": "epcore-dlbcl-4",
+      "trial": "EPCORE DLBCL-4",
+      "site": "DLBCL",
+      "setting": "Relapsed/refractory; transplant/CAR-T ineligible",
+      "primary_publication": {
+        "title": "Primary analysis of EPCORE DLBCL-4",
+        "publication_date": "2026-12-12",
+        "publication_type": "ASH 2026 oral abstract/press release; full peer-reviewed report not verified"
+      },
+      "registry_id": "not yet verified",
+      "status": "held",
+      "hold_reason": "Promising phase III primary-endpoint announcement but the complete peer-reviewed paper/abstract tables, exact registry identity, denominator-level safety, discontinuations, QoL and follow-up maturity are not yet reconciled.",
+      "next_action": "Retrieve ASH abstract 919 and ClinicalTrials.gov protocol; verify exact registry ID and full efficacy/safety tables before considering a canonical page.",
+      "source_urls": [
+        "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+        "https://www.hematology.org/News-and-Media/Press-Releases/2026/Epcoritamab-Plus-Lenalidomide-Found-Superior-to-Standard-Chemoimmunotherapy-for-DLBCL"
+      ],
+      "discovery": "ASH 2026 press programme and sponsor announcement",
+      "source_branch": "atlas-batch/2026-12-15-pm",
+      "created_on": "2026-12-15",
+      "last_reviewed_on": "2026-12-15"
+    },
+    {
+      "trial_id": "excaliber-rrmm",
+      "trial": "EXCALIBER-RRMM",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory after 1–2 prior lines",
+      "primary_publication": {
+        "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial",
+        "doi": "10.1016/S0140-6736(26)02411-6",
+        "pmid": "43179928",
+        "publication_date": "2026-12-12"
+      },
+      "registry_id": "NCT04975997",
+      "status": "held",
+      "hold_reason": "Primary Lancet article and registry identity verified, with PFS and safety results available; full protocol/supplement reconciliation, first dual-primary MRD analysis linkage, QoL, treatment discontinuation and complete toxicity/treatment-exposure data remain outstanding.",
+      "next_action": "Retrieve Lancet supplementary appendix and protocol; reconcile both dual primary endpoints and stage-specific populations; extract all grade 3–5 AEs, discontinuation and QoL/not-reported status; then complete page and visual QA.",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+        "https://doi.org/10.1016/S0140-6736(26)02411-6",
+        "https://clinicaltrials.gov/study/NCT04975997"
+      ],
+      "discovery": "Lancet primary publication and ClinicalTrials.gov registry",
+      "source_branch": "atlas-batch/2026-12-15-pm",
+      "created_on": "2026-12-15",
+      "last_reviewed_on": "2026-12-15"
+    },
+    {
+      "trial_id": "optitrop-breast03",
+      "trial": "OptiTROP-Breast03",
+      "site": "Triple-negative breast cancer",
+      "setting": "First-line unresectable recurrent/metastatic",
+      "primary_publication": {
+        "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer",
+        "doi": "10.1056/NEJMoa2611997",
+        "publication_date": "2026-12-09"
+      },
+      "registry_id": "NCT06279364",
+      "status": "held",
+      "hold_reason": "NEJM primary paper and registry identity verified; full protocol and supplementary appendix have not yet been extracted for complete arm denominators, endpoint definitions, safety, dose modification, treatment exposure and QoL.",
+      "next_action": "Inspect NEJM protocol and supplementary appendix; extract all primary/secondary outcomes and grade 3–5 toxicity by arm; verify stratification, follow-up, PRO/QoL and discontinuation; then author and browser-QA.",
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364"
+      ],
+      "discovery": "NEJM phase III primary publication, published 2026-12-09",
+      "source_branch": "atlas-batch/2026-12-15-pm",
+      "created_on": "2026-12-15",
+      "last_reviewed_on": "2026-12-15"
+    },
+    {
+      "trial_id": "masterplan-pancreas",
+      "trial": "MASTERPLAN",
+      "site": "Pancreatic adenocarcinoma",
+      "setting": "Perioperative treatment for high-risk localized disease",
+      "primary_publication": {
+        "title": "Perioperative chemotherapy and stereotactic body radiotherapy versus perioperative chemotherapy alone in patients with high-risk, localised pancreatic cancer (MASTERPLAN): an open-label, phase 2, multicentre, randomised trial",
+        "doi": "10.1016/S1470-2045(26)00532-2",
+        "pmid": "42914998",
+        "publication_date": "2026-12"
+      },
+      "registry_id": "not yet reconciled",
+      "status": "held",
+      "hold_reason": "Primary Lancet Oncology publication identified, but registry identity and complete primary/supplement outcome, toxicity, treatment-completion and QoL data have not yet been reconciled.",
+      "next_action": "Retrieve the full article and supplement; identify and verify registry/protocol; extract randomisation, primary endpoint, absolute outcomes, toxicity and treatment delivery; then perform page QA.",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42914998/",
+        "https://doi.org/10.1016/S1470-2045(26)00532-2"
+      ],
+      "discovery": "Lancet Oncology primary publication, December 2026",
+      "source_branch": "atlas-batch/2026-12-15-pm",
+      "created_on": "2026-12-15",
+      "last_reviewed_on": "2026-12-15"
     }
   ],
   "backlog": [
@@ -1812,18 +1930,16 @@
     "2026-12-01 PM: final slot (candidates 21–30) screened. All 30 backlog candidates are now screened across three 10-candidate slots; 30 remain held and none published. No candidates were duplicates/rejected, so no replacement studies were added. Next run should remediate held candidates or resume new NCCN discovery rather than re-screen this backlog."
   ],
   "last_run": {
-    "date": "2026-12-02",
-    "cycle": "evening",
-    "branch": "atlas-batch/2026-12-02-pm",
-    "candidates_reaudited": 10,
-    "new_candidates_screened": 0,
-    "new_unique_candidates": 0,
+    "date": "2026-12-15",
+    "cycle": "pm",
+    "source_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "candidates_screened": 6,
+    "new_unique": 5,
     "duplicates": 0,
-    "held": 10,
-    "published": 0,
-    "source_identity_verified": 10,
-    "page_files_modified": 0,
-    "next_backlog_candidates": 21
+    "held": 5,
+    "rejected": 1,
+    "uploaded": 0,
+    "notes": "ROXI-CATH screened but excluded from oncology trial additions: catheter-thrombosis prevention study not established as a cancer-specific oncology intervention; retain as out-of-scope unless cancer-specific eligibility relevance is demonstrated."
   },
   "last_updated": "2026-12-02"
 }
