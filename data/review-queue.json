@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-15T08:00:34+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -853,8 +853,8 @@
       },
       "registry_id": "NCT03332017",
       "status": "held",
-      "hold_reason": "Primary JCO publication, registry and the 3 November 2026 final analysis are verified. The final analysis is a follow-up of the same underlying trial, not a new trial/page. Full primary supplement grade 3–5, dose-modification and discontinuation tables remain unextracted; no dedicated PRO publication was identified in this pass.",
-      "next_action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA.",
+      "hold_reason": "Final analysis now fully source-verified at abstract/full-text level and attached to the same underlying trial. Complete supplement-level safety/dose-modification extraction, canonical page reconciliation and browser QA remain outstanding.",
+      "next_action": "Integrate 2026 final analysis into the canonical ROSEWOOD page; inspect supplement for complete event-level safety and dose modifications; verify canonical page path/branch; browser-QA.",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/rosewood/index.html",
       "source_verification": {
@@ -881,7 +881,25 @@
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-15",
+        "review_type": "independent full-text review of 2026 final analysis; follow-up publication attached to existing underlying ROSEWOOD trial",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+          "https://doi.org/10.1007/s11523-026-01268-3",
+          "https://clinicaltrials.gov/study/NCT03332017",
+          "https://doi.org/10.1200/JCO.23.00775"
+        ],
+        "findings": "Final analysis published 2026-11-03 in Targeted Oncology; data cutoff 2024-12-31; median follow-up 34.6 months. Phase II open-label randomized 2:1; eligibility grade 1–3a FL after ≥2 prior lines including anti-CD20 and alkylator; ECOG 0–2; BTK inhibitor-naive. Zanubrutinib 160 mg PO BID until progression/unacceptable toxicity plus obinutuzumab 1000 mg IV schedule (C1 D1,8,15; C2–6 D1; then q8 weeks to 2 years/up to 20 infusions) versus obinutuzumab alone; crossover permitted after progression/no response at 12 months. Primary endpoint ICR ORR: 70.3% vs 44.4%, risk difference 25.5 pp (95% CI 11.8–39.3), P=.0003. Median PFS 22.1 vs 10.3 months; HR 0.54 (95% CI 0.37–0.79), nominal P=.0012. Median DoR 32.9 vs 14.0 months; median TTNT 51.7 vs 12.1 months. OS HR 0.66 (95% CI 0.43–1.04), nominal P=.0698; 36-month OS 66.7% vs 56.3%; crossover complicates OS. Grade ≥3 TEAEs 72.0% vs 47.9%; serious TEAEs 52.4% vs 31.0%; discontinuation due to TEAEs 21.7% vs 12.7%; TEAEs leading to death 10.5% vs 9.9%; grade ≥3 pneumonia 14.7% vs 4.2%. Safety population all treated; ITT efficacy. This is follow-up, not a new study. Complete source tables, supplement and page/browser QA remain outstanding.",
+        "unresolved_gaps": [
+          "supplement-level grade 3–5 event tables",
+          "dose modifications and treatment exposure denominators",
+          "integrate final analysis into canonical page after confirming page branch/path",
+          "browser-rendered QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "panova-3",
