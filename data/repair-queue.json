@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-16T08:01:00+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -2042,11 +2042,11 @@
       "created_on": "2026-12-01",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_run": "2026-12-01-am",
-      "evidence": "Full JAMA Oncology article opened (published online 2026-11-25). It reports 115 screened, 76 randomized, 73 treated/primary-analysis patients (36 placebo,37 chlorophyllin); primary acute toxicity assessment from treatment initiation through 3 months after treatment completion; grade≥2 24/37 vs34/36 (ARR29.6pp,90%CI15.2–43.9,RR.69,p=.003); grade≥3 10/37 vs19/36 (ARR25.8pp,90%CI7.5–44.0,RR.51,p=.03); no grade4 toxicity; 3 non-treatment-related discontinuations; 2 deaths (one cardiac during TNT in chlorophyllin arm, one postoperative urinary infection/sepsis in placebo); no PRO and no oncologic efficacy conclusion. Supplement1 protocol and Supplement2 eTables identified but not independently inspected.",
-      "action": "Inspect Supplement 1 and Supplement 2; correct draft denominator (76 randomized vs73 treated), toxicity window, exploratory 1-year DFS/OS, deaths/discontinuations, missing PRO limitation and false ToD label; then browser-QA.",
+      "evidence": "Full JAMA Oncology article opened (published online 2026-11-25). It reports 115 screened, 76 randomized, 73 treated/primary-analysis patients (36 placebo,37 chlorophyllin); primary acute toxicity assessment from treatment initiation through 3 months after treatment completion; grade≥2 24/37 vs34/36 (ARR29.6pp,90%CI15.2–43.9,RR.69,p=.003); grade≥3 10/37 vs19/36 (ARR25.8pp,90%CI7.5–44.0,RR.51,p=.03); no grade4 toxicity; 3 non-treatment-related discontinuations; 2 deaths (one cardiac during TNT in chlorophyllin arm, one postoperative urinary infection/sepsis in placebo); no PRO and no oncologic efficacy conclusion. Supplement1 protocol and Supplement2 eTables identified but not independently inspected. | 2026-12-16 recheck: PubMed record PMID 43084277 identifies exact primary DOI 10.1001/jamaoncol.2026.4843, online publication 2026-11-25, NCT05856305 and CTRI/2023/04/051458. Abstract reports n=73 included (placebo 36, chlorophyllin 37), grade ≥2 toxicity 34/36 vs 24/37 and grade ≥3 toxicity 19/36 vs 10/37; 90% CIs and P values as stated. This conflicts with the earlier queue note of 76 randomized/73 treated and requires CONSORT/supplement reconciliation before release. PubMed/PMC primary record checked; PMC full-text retrieval via web was inaccessible in this pass.",
+      "action": "Retrieve and inspect the JAMA Oncology full text, Supplement 1 protocol and Supplement 2 eTables; reconcile screened/randomized/treated/analysis denominators and all-cause grade 3–5 events, discontinuations, deaths and exploratory survival; then update canonical page and run browser QA.",
       "verification": "Full primary article inspected; protocol/supplement files still pending. Existing NNT arithmetic and the exact assessment horizon are now confirmed.",
-      "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening"
+      "last_reviewed_on": "2026-12-16",
+      "last_reviewed_cycle": "morning"
     },
     {
       "issue_id": "candidate-release-hold-immunoprism-2026-12-01-am",
