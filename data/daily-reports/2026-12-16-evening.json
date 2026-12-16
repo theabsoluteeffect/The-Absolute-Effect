@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-16",
+  "cycle": "evening",
+  "run_timestamp": "2026-12-16T19:03:34+05:30",
+  "purpose": "Evening Atlas cycle: resume existing 30-November backlog slot and perform daily ChatGPT oncology-research harvest.",
+  "source_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2026-12-16-pm",
+  "repository_preflight": {
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "master_roster_entries": 486,
+    "archive_entries": 17,
+    "repair_queue_open": 167,
+    "repair_queue_resolved": 80,
+    "repair_queue_full_clinical_audit_complete": false,
+    "coverage_ledger_guideline_records": 21,
+    "missing_current_tod_file": true,
+    "previous_tod_date": "2026-12-02",
+    "open_prs": [
+      12,
+      10,
+      9
+    ]
+  },
+  "backlog_slot": {
+    "slot": "third 10-candidate slot of 30-November backlog",
+    "target": 10,
+    "candidates": [
+      "Chlorophyllin TNT",
+      "ImmunoPRISM",
+      "Nivolumab bTMB basket",
+      "SUNMO",
+      "ROSEWOOD",
+      "PANOVA-3",
+      "PARADIGM",
+      "GOG-240",
+      "EMPOWER-Cervical 1",
+      "innovaTV 301"
+    ],
+    "status": "INCOMPLETE",
+    "morning_checkpoint_branch": "atlas-batch/2026-12-16-am",
+    "morning_checkpoint_commit": "0838072cf34b916244a36c0e57de1ed4d0fe4b37",
+    "evening_candidates_reaudited": 0,
+    "release_ready": 0,
+    "uploaded": 0,
+    "next_action": "Continue source/supplement-level review of the ten candidates on the existing morning checkpoint branch; do not open release PR until all ten pass."
+  },
+  "chat_harvest": {
+    "accessible_scope": "Recent conversation context available to this run for 2026-12-16; inaccessible chats cannot be assumed reviewed.",
+    "candidates": [
+      {
+        "study": "KEYNOTE-C93 / GOG-3064 / ENGOT-en15",
+        "tumour_site": "Endometrial cancer",
+        "question": "First-line pembrolizumab versus carboplatin/paclitaxel in dMMR advanced/recurrent disease; benefit and eligibility.",
+        "doi": "10.1016/S0140-6736(26)02095-7",
+        "pmid": "42933458",
+        "registry": "NCT05173987",
+        "matched_roster_id": "keynote-c93",
+        "page": "trial-pages/keynote-c93/index.html",
+        "disposition": "duplicate excluded — same underlying trial already rostered"
+      },
+      {
+        "study": "CheckMate 901",
+        "tumour_site": "Bladder/urothelial carcinoma",
+        "question": "Nivolumab plus gemcitabine-cisplatin in untreated advanced/metastatic urothelial carcinoma.",
+        "doi": "10.1056/NEJMoa2309863",
+        "registry": "NCT03036098",
+        "matched_roster_id": "checkmate-901",
+        "page": "trial-pages/checkmate-901/index.html",
+        "disposition": "duplicate excluded — same underlying trial already rostered"
+      },
+      {
+        "study": "NIAGARA",
+        "tumour_site": "Muscle-invasive bladder cancer",
+        "question": "Perioperative durvalumab plus neoadjuvant gemcitabine-cisplatin in cisplatin-eligible MIBC.",
+        "doi": "10.1056/NEJMoa2408154",
+        "registry": "NCT03732677",
+        "matched_roster_id": "niagara",
+        "page": "trial-pages/niagara/index.html",
+        "disposition": "duplicate excluded — same underlying trial already rostered"
+      },
+      {
+        "study": "Roach pelvic-radiotherapy RCT (identity unresolved)",
+        "tumour_site": "Prostate/pelvic nodal radiotherapy (tentative)",
+        "question": "User asked about the Roach study for pelvic RT RCT.",
+        "doi": null,
+        "pmid": null,
+        "registry": null,
+        "matched_roster_id": null,
+        "page": null,
+        "disposition": "held — insufficient identifying details to resolve exact trial/publication; do not infer a trial name or identifier",
+        "next_action": "Resolve exact study from the phrase/context and verify primary publication/registry."
+      },
+      {
+        "study": "Neoadjuvant gemcitabine-cisplatin-nivolumab in MIBC (identity unresolved)",
+        "tumour_site": "Muscle-invasive bladder cancer",
+        "question": "User asked about a gemcitabine/cisplatin/nivolumab neoadjuvant trial and requested comparison.",
+        "doi": null,
+        "pmid": null,
+        "registry": null,
+        "matched_roster_id": null,
+        "page": null,
+        "disposition": "held — regimen alone does not identify a unique trial; could not safely assign a registry or primary report",
+        "next_action": "Identify the exact named study/registry and distinguish neoadjuvant regimen from perioperative or metastatic nivolumab trials."
+      }
+    ],
+    "totals": {
+      "screened": 5,
+      "duplicates": 3,
+      "new_unique_confirmed": 0,
+      "held": 2,
+      "uploaded": 0
+    }
+  },
+  "nccn": {
+    "guidelines_reviewed": 0,
+    "reason": "No exact current guideline/version/reference provenance retrieved in this cycle; no NCCN attribution inferred."
+  },
+  "repairs": {
+    "existing_pages_independently_audited": 0,
+    "page_repairs": 0,
+    "repair_items_closed": 0,
+    "open_queue_count": 167,
+    "note": "Full page-by-page clinical audit remains incomplete; static queue metadata is stale (updated 2026-12-02)."
+  },
+  "release": {
+    "pages_authored": 0,
+    "uploaded": 0,
+    "duplicate_checks": "3 identified matches against live roster; two unresolved candidates held",
+    "nnt_nnh_qa": "No new page or calculation QA performed",
+    "validators": "not run",
+    "pr_opened": false,
+    "merged": false,
+    "deployment_verified": false
+  },
+  "next_actions": [
+    "Continue the ten-case backlog on its existing checkpoint; resolve Chlorophyllin TNT denominators using full text and supplements.",
+    "Resume next candidates: ImmunoPRISM, Nivolumab bTMB basket, SUNMO, ROSEWOOD, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301.",
+    "Resolve exact identity of the Roach pelvic-RT study and the neoadjuvant gemcitabine/cisplatin/nivolumab study from accessible conversation context.",
+    "Refresh current NCCN provenance and continue page-by-page audit; do not close items based on static checks."
+  ]
+}
