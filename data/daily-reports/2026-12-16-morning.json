@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-16",
+  "cycle": "morning",
+  "run_timestamp": "2026-12-16T08:01:07+05:30",
+  "purpose": "Continue the third 10-candidate slot of the 30-November oncology evidence backlog; this is an interim research checkpoint, not a release report.",
+  "source_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2026-12-16-am",
+  "backlog_slot": {
+    "target": 10,
+    "candidates": [
+      "Chlorophyllin TNT",
+      "ImmunoPRISM",
+      "Nivolumab bTMB basket",
+      "SUNMO",
+      "ROSEWOOD",
+      "PANOVA-3",
+      "PARADIGM",
+      "GOG-240",
+      "EMPOWER-Cervical 1",
+      "innovaTV 301"
+    ],
+    "status": "INCOMPLETE",
+    "fully_reaudited_this_run": 1,
+    "release_ready": 0,
+    "uploaded": 0
+  },
+  "candidate_review": [
+    {
+      "trial": "Chlorophyllin TNT toxicity prevention",
+      "trial_id": "chlorophyllin-tnt",
+      "primary_doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry_ids": [
+        "NCT05856305",
+        "CTRI/2023/04/051458"
+      ],
+      "publication_date": "2026-11-25",
+      "findings": "PubMed primary record verified. Phase II double-blind placebo-controlled RCT; 73 included (36 placebo, 37 chlorophyllin); grade ≥2 acute toxicity 34/36 (94%) vs 24/37 (65%), absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69 (90% CI 0.56–0.86), P=.003; grade ≥3 19/36 (53%) vs 10/37 (27%), absolute reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51 (90% CI 0.30–0.86), P=.03.",
+      "duplicate_check": "Existing review queue contains a candidate hold; canonical roster/page/archive duplicate reconciliation not completed in this run.",
+      "disposition": "held",
+      "hold_reason": "The prior queue note reports 76 randomized/73 treated whereas the PubMed abstract reports 73 included; CONSORT and supplementary protocol/eTables must reconcile screening, randomization and analysis denominators. Full grade 3–5 safety, discontinuation/death and exploratory survival tables not inspected. PMC full-text URL could not be opened in this pass.",
+      "next_action": "Inspect full article, Supplement 1 and Supplement 2; reconcile all denominators and safety/efficacy data; update canonical page only after source and browser QA.",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+        "https://doi.org/10.1001/jamaoncol.2026.4843",
+        "https://clinicaltrials.gov/study/NCT05856305"
+      ]
+    }
+  ],
+  "other_nine": "Retained as open holds in the existing repair queue; not fully re-audited during this run.",
+  "repository_preflight": {
+    "main_tree_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "master_roster_entries": 486,
+    "archive_entries": 17,
+    "repair_queue_open_items": 167,
+    "repair_queue_resolved_items": 80,
+    "repair_queue_full_clinical_audit_complete": false,
+    "coverage_ledger_guideline_records": 21,
+    "open_pull_requests": [
+      12,
+      10,
+      9
+    ]
+  },
+  "repairs": {
+    "repair_queue_items_updated": 1,
+    "page_repairs": 0,
+    "existing_pages_manually_audited": 0,
+    "items_closed": 0
+  },
+  "nccn": {
+    "guideline_versions_or_exact_reference_mappings_verified_this_run": 0,
+    "source": "No current NCCN full guideline/reference list was retrieved in this pass; no provenance inferred."
+  },
+  "release": {
+    "pages_authored": 0,
+    "roster_index_archive_changed": false,
+    "local_validator": "not run",
+    "browser_qa": "not run",
+    "pr_opened": false,
+    "merged": false,
+    "production_deployment_verified": false,
+    "uploaded": 0,
+    "status": "INCOMPLETE — 10-case slot not ready"
+  },
+  "branch_commit": "0838072cf34b916244a36c0e57de1ed4d0fe4b37",
+  "next_actions": [
+    "Complete full primary/supplement review of Chlorophyllin TNT and resolve denominator discrepancy.",
+    "Continue source/supplement and page QA for the remaining nine candidates in the slot.",
+    "Do not open a release PR or merge until all ten are fully verified and strict validation passes."
+  ]
+}
