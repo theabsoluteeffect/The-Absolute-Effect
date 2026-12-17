@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-17",
+  "cycle": "evening",
+  "status": "INCOMPLETE",
+  "main_branch": "main",
+  "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "working_branch": "atlas-batch/2026-12-17-pm",
+  "preflight": {
+    "roster_entries": 486,
+    "canonical_trial_page_index_files": 480,
+    "archive_records": 17,
+    "repair_queue_open": 175,
+    "repair_queue_resolved": 80,
+    "repair_queue_updated_at": "2026-12-02",
+    "nccn_guideline_records": 21,
+    "coverage_ledger_updated_at": "2026-12-02",
+    "current_trial_of_day": "lidERA; dated 2026-12-02",
+    "previous_trial_of_day": "PANKU-Esophagus01; dated 2026-12-02",
+    "open_prs": [
+      12
+    ],
+    "full_page_manual_audit_completed": false,
+    "note": "Core files retrieved. Recursive tree not truncated. Existing PR #12 is metadata reconciliation, not a trial release. A complete manual audit of all 480 canonical pages was not performed."
+  },
+  "backlog": {
+    "next_slot_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "chlorophyllin_tnt": "Primary paper reviewed; 76 randomized, 73 primary analysis (36 vs 37). Supplement/protocol and full safety/QoL extraction still outstanding.",
+    "other_candidates": "Not independently re-audited this cycle.",
+    "release_ready": 0,
+    "uploaded": 0
+  },
+  "candidate_summary": {
+    "screened": 8,
+    "confirmed_duplicates": 1,
+    "provisional_new_unique": 6,
+    "held": 6,
+    "deferred_contrary": 1,
+    "verified_for_publication": 0,
+    "uploaded": 0
+  },
+  "nccn": {
+    "exact_guideline_versions_sections_references_verified": 0,
+    "reason": "No exact full guideline/reference list retrieval completed this cycle; no provenance claimed."
+  },
+  "qa": {
+    "new_pages_authored": 0,
+    "repairs": 0,
+    "queue_items_closed": 0,
+    "nnt_visualisation_qa": "Not run; no trial page passed complete evidence gate.",
+    "local_validator": "Not run",
+    "browser_qa": "Not run",
+    "pr": "Not opened",
+    "merge": "No",
+    "deployment": "Not verified"
+  },
+  "main_unchanged": true,
+  "next_actions": [
+    "Complete supplement/protocol and full endpoint/safety/QoL extraction for the ten-candidate backlog slot.",
+    "Reconcile all candidate aliases and identifiers against every daily-evidence file and branch before classifying new uniqueness.",
+    "Resolve registry/primary-source identity for EPCORE DLBCL-4, CERVINO, AFFIRM-205 and the mantle-cell lymphoma study.",
+    "Complete page authoring, local validator and browser QA for exactly ten unique studies before opening a PR."
+  ]
+}
