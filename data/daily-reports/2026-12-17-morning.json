@@ -20,7 +20,9 @@
       12,
       10,
       9
-    ]
+    ],
+    "deferred_negative_queue_existing_file": "data/deferred-negative-evidence.json",
+    "deferred_negative_queue_items_after_update": 22
   },
   "backlog_slot": {
     "slot": "third 10-candidate slot of 30-November backlog",
@@ -98,14 +100,15 @@
     "index_changed": false,
     "archive_changed": false,
     "coverage_ledger_changed": false,
-    "deferred_negative_queue_created": true,
+    "deferred_negative_queue_created": false,
     "nnt_nnh_qa": "Chlorophyllin arithmetic independently recalculated from reported event counts; no page/pictogram QA. New-candidate NNT/NNH QA not performed.",
     "local_validator": "not run",
     "browser_qa": "not run",
     "pr_opened": false,
     "merged": false,
     "deployment_verified": false,
-    "uploaded": 0
+    "uploaded": 0,
+    "deferred_negative_queue_updated": "data/deferred-negative-evidence.json; 22 records total; LAGOON appended"
   },
   "next_actions": [
     "Inspect Chlorophyllin Supplement 1 and Supplement 2; reconcile all safety, discontinuation, death, exploratory DFS/OS and PRO fields; then update draft/page on a release branch.",
