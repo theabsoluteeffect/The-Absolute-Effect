@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-17",
+  "cycle": "morning",
+  "run_timestamp": "2026-12-17T08:04:00+05:30",
+  "source_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2026-12-17-am",
+  "repository_preflight": {
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "trial_page_index_html_files": 480,
+    "master_roster_entries": 486,
+    "archive_entries": 17,
+    "repair_queue_open": 175,
+    "resolved": 80,
+    "repair_queue_updated_at": "2026-12-02T19:31:04+05:30",
+    "coverage_ledger_guideline_records": 21,
+    "current_tod_file": "not found at data/current-trial-of-the-day.json",
+    "previous_tod_date": "2026-12-02",
+    "open_prs": [
+      12,
+      10,
+      9
+    ]
+  },
+  "backlog_slot": {
+    "slot": "third 10-candidate slot of 30-November backlog",
+    "target": 10,
+    "candidates": [
+      "Chlorophyllin TNT",
+      "ImmunoPRISM",
+      "Nivolumab bTMB basket",
+      "SUNMO",
+      "ROSEWOOD",
+      "PANOVA-3",
+      "PARADIGM",
+      "GOG-240",
+      "EMPOWER-Cervical 1",
+      "innovaTV 301"
+    ],
+    "fully_reaudited_this_run": 1,
+    "source_review_updates": 1,
+    "release_ready": 0,
+    "uploaded": 0,
+    "status": "INCOMPLETE",
+    "chlorophyllin": {
+      "randomized": 76,
+      "primary_analysis": 73,
+      "placebo": 36,
+      "chlorophyllin": 37,
+      "denominator_reconciled": true,
+      "primary_endpoint": "acute grade ≥2 combined GI/haematologic/GU toxicity",
+      "placebo_events": "34/36 (94%)",
+      "chlorophyllin_events": "24/37 (65%)",
+      "absolute_reduction_percentage_points": 29.6,
+      "confidence_interval_90": "15.2–43.9",
+      "risk_ratio": "0.69 (90% CI 0.56–0.86)",
+      "p_value": 0.003,
+      "grade3plus": "19/36 (53%) vs 10/37 (27%); ARR 25.8 pp (90% CI 7.5–44.0); RR 0.51 (90% CI 0.30–0.86); p=.03",
+      "nnt": "4 for one fewer patient experiencing acute grade ≥2 combined toxicity over the trial-defined treatment-to-3-months-post-TNT window; ceiling(1/0.296)=4",
+      "limitation": "Full Supplement 1 protocol and Supplement 2 eTables not inspected; page and browser QA not performed; do not mark release-ready.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+        "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857374?guestAccessKey=067a5350-c7ca-4e3c-bcc2-6fe8a27b948e&linkId=1043663990",
+        "https://clinicaltrials.gov/study/NCT05856305"
+      ]
+    },
+    "remaining_nine": "Retained as open holds; not independently re-audited in this run."
+  },
+  "discovery": {
+    "screened": 5,
+    "duplicates": 0,
+    "new_unique": 5,
+    "verified_for_publication": 0,
+    "held": 4,
+    "deferred_contrary": 1,
+    "uploaded": 0
+  },
+  "repairs": {
+    "existing_pages_independently_audited": 0,
+    "page_repairs": 0,
+    "repair_items_closed": 0,
+    "repair_queue_open": 175,
+    "queue_mutated": false,
+    "full_clinical_audit_complete": false
+  },
+  "nccn": {
+    "guideline_reviewed": 1,
+    "source": "NCCN 2026 Annual Conference JNCCN supplement references dMMR/MSI-H Rectal Cancer Version 1.2026 [REC-14]; secondary NCBI Bookshelf summary references Rectal Cancer Version 2.2026. No full official professional guideline PDF or exact citation-to-trial reference mapping retrieved. This is not a complete guideline review.",
+    "subsets": "Rectal TNT and dMMR/MSI-H rectal pathway; no trial provenance inferred.",
+    "sources": [
+      "https://jnccn.org/downloadpdf/view/journals/jnccn/24/Supplement/article-p6.pdf",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK493202/"
+    ]
+  },
+  "release": {
+    "pages_authored": 0,
+    "roster_changed": false,
+    "index_changed": false,
+    "archive_changed": false,
+    "coverage_ledger_changed": false,
+    "deferred_negative_queue_created": true,
+    "nnt_nnh_qa": "Chlorophyllin arithmetic independently recalculated from reported event counts; no page/pictogram QA. New-candidate NNT/NNH QA not performed.",
+    "local_validator": "not run",
+    "browser_qa": "not run",
+    "pr_opened": false,
+    "merged": false,
+    "deployment_verified": false,
+    "uploaded": 0
+  },
+  "next_actions": [
+    "Inspect Chlorophyllin Supplement 1 and Supplement 2; reconcile all safety, discontinuation, death, exploratory DFS/OS and PRO fields; then update draft/page on a release branch.",
+    "Continue full primary/supplement/protocol review of ImmunoPRISM, nivolumab bTMB, SUNMO, ROSEWOOD, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301.",
+    "Complete primary/supplement review for SYNSTAR01, CAPRI-3, AFFIRM-205 and PRESERVE-003; retain LAGOON in contrary-evidence queue.",
+    "Reconcile all branch daily-evidence files and aliases before final candidate selection.",
+    "Do not open release PR until exactly 10 candidates have complete page data and all local/browser checks pass."
+  ]
+}
