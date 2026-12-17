@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-17",
+  "cycle": "morning",
+  "source_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "discovery_passes": [
+    "Haemato-oncology: relapsed/refractory DLBCL and myeloma",
+    "Thoracic oncology: EGFR-mutant post-TKI NSCLC and relapsed SCLC",
+    "Breast oncology: TNBC/HR-positive biomarker-selected",
+    "GI oncology: metastatic colorectal cancer",
+    "Supportive care/rectal TNT backlog"
+  ],
+  "candidates": [
+    {
+      "trial": "SYNSTAR01",
+      "doi": "10.1016/S0140-6736(26)02337-8",
+      "pmid": "43139048",
+      "registry": "NCT06927986",
+      "tumour_site": "NSCLC, EGFR-mutant",
+      "setting": "Post-EGFR-TKI progression, locally advanced/metastatic",
+      "design": "Open-label randomized phase III interim analysis",
+      "population": "399 randomized; SYS6010 199, chemotherapy 200; safety population 197 and 192",
+      "intervention": "SYS6010 4.8 mg/kg IV day 1 q3w",
+      "comparator": "Pemetrexed 500 mg/m² + carboplatin AUC5 or cisplatin 75 mg/m² q3w for 4–6 cycles, then pemetrexed maintenance",
+      "primary_endpoint": "IRC-assessed PFS, ITT",
+      "follow_up": "Median 8.3 months",
+      "efficacy": "Median PFS 10.1 vs 5.7 months; HR 0.36 (95% CI 0.27–0.48), p<0.0001; prespecified boundary p=0.011",
+      "toxicity": "Grade ≥3 treatment-related AEs 65% vs 34%; neutropenia 39% vs 12%, leukopenia 32% vs 9%, thrombocytopenia 29% vs 10%; one treatment-related death in control",
+      "disposition": "new_unique_held",
+      "hold_reason": "Primary peer-reviewed abstract and registry identity verified, but protocol/supplement, complete grade 3–5 safety, discontinuation, QoL and absolute landmark outcomes not fully reconciled. DOI title exact by PubMed record.",
+      "next_action": "Inspect Lancet supplement and registry protocol/results; extract discontinuation, QoL/not-reported, full safety and survival follow-up before page authoring.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43139048/",
+        "https://clinicaltrials.gov/study/NCT06927986",
+        "https://doi.org/10.1016/S0140-6736(26)02337-8"
+      ]
+    },
+    {
+      "trial": "LAGOON",
+      "doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "registry": "NCT05153239",
+      "tumour_site": "Small-cell lung cancer",
+      "setting": "Relapsed after one platinum-containing line",
+      "design": "Open-label randomized phase III, three-arm",
+      "population": "724 randomized: lurbinectedin 240, lurbinectedin+irinotecan 242, investigator choice 242",
+      "intervention": "Lurbinectedin 3.2 mg/m² q3w; or lurbinectedin 2.0 mg/m² + irinotecan 75 mg/m² q3w",
+      "comparator": "Investigator choice topotecan or irinotecan q3w",
+      "primary_endpoint": "Overall survival",
+      "follow_up": "Primary paper abstract; exact median follow-up not available in extracted record",
+      "efficacy": "OS 8.7 vs 10.7 months (HR 1.190, 95% CI 0.959–1.476, p=0.1127) and 10.9 vs 10.7 months (HR 0.902, 95% CI 0.729–1.116, p=0.3414). Combination PFS 5.5 vs 4.2 months (HR 0.742, 95% CI 0.595–0.926, p=0.0077); monotherapy PFS inferior (HR 1.411, p=0.0028).",
+      "toxicity": "Grade ≥3 treatment-related AEs 35.0%, 62.6%, 64.4% across arms",
+      "disposition": "new_unique_deferred_contrary_evidence",
+      "hold_reason": "Primary OS endpoint negative; per policy retain in contrary-evidence queue rather than prioritize for positive/active recommendation page. Full supplement and dose-specific safety not yet inspected.",
+      "next_action": "Retain in deferred-negative queue; revisit if guideline context requires explanation of subsequent-line SCLC choices.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+        "https://clinicaltrials.gov/study/NCT05153239",
+        "https://doi.org/10.1016/j.jtho.2026.106248"
+      ]
+    },
+    {
+      "trial": "CAPRI-3",
+      "doi": "10.1016/j.esmogo.2026.100456",
+      "pmid": "43141778",
+      "registry": null,
+      "tumour_site": "Metastatic colorectal cancer",
+      "setting": "Molecularly selected; continuation of cetuximab beyond first-line progression",
+      "design": "Randomized phase III",
+      "population": "Not fully extracted from accessible abstract record",
+      "intervention": "Cetuximab continuation strategy",
+      "comparator": "Comparator regimen not yet reconciled",
+      "primary_endpoint": "Not fully extracted",
+      "follow_up": "Not fully extracted",
+      "efficacy": "Not fully extracted",
+      "toxicity": "Not fully extracted",
+      "disposition": "new_unique_held",
+      "hold_reason": "Peer-reviewed publication identity confirmed, but full primary results, registry, protocol, exact regimen and endpoints not yet extracted.",
+      "next_action": "Open PMC full text and supplement; reconcile registry and complete outcomes before considering page authoring.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43141778/",
+        "https://doi.org/10.1016/j.esmogo.2026.100456"
+      ]
+    },
+    {
+      "trial": "AFFIRM-205",
+      "doi": null,
+      "pmid": null,
+      "registry": null,
+      "tumour_site": "HR-positive/HER2-negative breast cancer",
+      "setting": "Locally advanced/metastatic after endocrine therapy ± CDK4/6 inhibitor; PIK3CA/AKT1/PTEN altered",
+      "design": "Phase III randomized double-blind placebo-controlled; sponsor-reported results",
+      "population": "261 enrolled; 70.1% previously exposed to CDK4/6 inhibitor",
+      "intervention": "Afuresertib + fulvestrant",
+      "comparator": "Placebo + fulvestrant",
+      "primary_endpoint": "PFS",
+      "follow_up": "Not stated in sponsor filing",
+      "efficacy": "Investigator PFS 7.6 vs 2.0 months, HR 0.33, p<0.0001; BICR PFS 11.0 vs 2.0 months, HR 0.28, p<0.0001; sponsor filing says nominal p values",
+      "toxicity": "Not sufficiently reported in retrieved filing",
+      "disposition": "new_unique_held",
+      "hold_reason": "Only sponsor/stock-exchange announcement identified; no peer-reviewed primary report, full conference abstract, registry identifier or complete safety data verified.",
+      "next_action": "Locate SABCS abstract and trial registry; reconcile investigator vs BICR endpoint definitions and full safety.",
+      "sources": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400050.pdf"
+      ]
+    },
+    {
+      "trial": "PRESERVE-003",
+      "doi": "10.1038/s41591-026-04323-8",
+      "pmid": "41896648",
+      "registry": "NCT05671510",
+      "tumour_site": "Metastatic squamous NSCLC",
+      "setting": "After PD-(L)1 inhibitor and platinum chemotherapy",
+      "design": "Two-stage randomized open-label phase III; stage 1 peer-reviewed report, stage 2 pivotal ongoing",
+      "population": "Stage 1 sqNSCLC efficacy set 45 gotistobart vs 42 docetaxel; separate non-squamous cohorts excluded from current focused comparison",
+      "intervention": "Gotistobart 6 mg/kg q3w with two 10 mg/kg loading doses",
+      "comparator": "Docetaxel 75 mg/m² q3w",
+      "primary_endpoint": "OS for stage 1",
+      "follow_up": "Median 14.5 months",
+      "efficacy": "Median OS not reached vs 10.0 months; HR 0.46 (95% CI 0.25–0.84), nominal p=0.0102; ORR 20% vs 4%; median PFS similar; 12-month PFS 25.2% vs 0%",
+      "toxicity": "Grade ≥3 treatment-related AEs 42% vs 49%",
+      "disposition": "new_unique_held",
+      "hold_reason": "Stage 1 primary report is complete but this is an ongoing multi-stage trial; current-stage separation, dose cohort exclusions, supplementary safety/discontinuation and stage 2 status need page-level reconciliation. Not a new publication within preceding month.",
+      "next_action": "Inspect full article and supplement; preserve stage 1 and stage 2 as one underlying trial; update trial page only after canonical roster/path check and full QA.",
+      "sources": [
+        "https://www.nature.com/articles/s41591-026-04323-8",
+        "https://pubmed.ncbi.nlm.nih.gov/41896648/",
+        "https://clinicaltrials.gov/study/NCT05671510",
+        "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
+      ]
+    }
+  ],
+  "totals": {
+    "screened": 5,
+    "duplicates": 0,
+    "new_unique": 5,
+    "verified_for_publication": 0,
+    "held": 4,
+    "deferred_contrary": 1,
+    "uploaded": 0
+  },
+  "prior_branch_candidates_not_recounted": [
+    "MEDIOLA",
+    "EPCORE DLBCL-4",
+    "EXCALIBER-RRMM",
+    "OptiTROP-Breast03",
+    "MASTERPLAN",
+    "ROXI-CATH"
+  ],
+  "note": "Roster search found no canonical match for SYNSTAR01, LAGOON, CAPRI-3, AFFIRM-205 or PRESERVE-003; full daily-branch alias reconciliation remains outstanding. OptiTROP-Lung06 is present but is not the distinct OptiTROP-Breast03 trial."
+}
