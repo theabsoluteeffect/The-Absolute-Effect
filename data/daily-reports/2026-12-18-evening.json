@@ -74,11 +74,22 @@
   },
   "chat_harvest": {
     "date": "2026-12-18",
-    "accessible_context": "Current conversation and supplied recent-conversation context only",
-    "studies_identified": 0,
+    "accessible_context": "Current conversation and visible recent-conversation context for the local calendar day",
+    "studies_identified": 1,
     "new_unique": 0,
+    "already_listed": 1,
     "uploaded": 0,
-    "limitation": "No broader inaccessible conversation history assumed reviewed."
+    "items": [
+      {
+        "name": "NIAGARA",
+        "registry": "NCT03732677",
+        "disposition": "already listed; duplicate excluded",
+        "matched": "niagara",
+        "page": "https://theabsoluteeffect.pages.dev/trial-pages/niagara/",
+        "clinical_question": "Whether patients unfit for or declining surgery in the perioperative chemo-immunotherapy pathway received chemoradiotherapy."
+      }
+    ],
+    "limitation": "Other perioperative chemo-immunotherapy discussion did not identify a unique trial with sufficient specificity."
   },
   "repairs": {
     "canonical_pages_manually_audited": 0,
