@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-19",
+  "cycle": "am",
+  "status": "INCOMPLETE",
+  "base_ref": "main",
+  "repository_preflight": {
+    "master_roster_records": 486,
+    "master_roster_blob": "69cf3c2cb0cc6da93c3c1b7d9cfddf0558a1f4ec",
+    "repair_queue_blob": "27a8b75862267e40fd0ae922f4c64ae2daf84564",
+    "repair_queue_updated_at": "2026-12-02",
+    "coverage_ledger_blob": "56367a6a1f401ef114e0cdef71a4787921224aea",
+    "coverage_ledger_updated_at": "2026-12-02",
+    "review_queue_blob": "ec89f85a3e55fc506c0562256895396df7906739",
+    "review_queue_items_before": 32,
+    "archive_records": 17,
+    "evidence_index": "retrieved",
+    "recursive_trial_page_tree": "not retrieved; no full page audit claimed",
+    "trial_of_day": "lidERA; record dated 2026-12-02",
+    "previous_trial_of_day": "PANKU-Esophagus01; record dated 2026-12-02",
+    "open_prs": [
+      12,
+      10,
+      9
+    ]
+  },
+  "candidate_identity_check": [
+    {
+      "term": "mangrove",
+      "matched": false
+    },
+    {
+      "term": "nct04002297",
+      "matched": false
+    },
+    {
+      "term": "hovon150",
+      "matched": false
+    },
+    {
+      "term": "nct03839771",
+      "matched": false
+    }
+  ],
+  "candidates": [
+    {
+      "name": "MANGROVE",
+      "registry": "NCT04002297",
+      "doi": "10.1056/NEJMoa2610754",
+      "disposition": "held",
+      "reason": "Primary NEJM report and registry identified; protocol and supplementary appendix not fully extracted; archive/historical daily-evidence duplicate reconciliation and page QA incomplete.",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+        "https://clinicaltrials.gov/study/NCT04002297"
+      ]
+    },
+    {
+      "name": "HOVON150/AMLSG29-18",
+      "registry": "NCT03839771",
+      "doi": "10.1056/NEJMoa2612594",
+      "disposition": "held",
+      "reason": "Primary NEJM report and registry identity verified; supplement/protocol and complete safety/exposure/QoL extraction plus historical duplicate reconciliation and page QA remain.",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
+        "https://clinicaltrials.gov/study/NCT03839771"
+      ]
+    }
+  ],
+  "totals": {
+    "screened": 2,
+    "provisionally_new": 2,
+    "confirmed_duplicates": 0,
+    "held": 2,
+    "verified_for_release": 0,
+    "published": 0
+  },
+  "backlog": {
+    "total": 30,
+    "published": 8,
+    "held": 22,
+    "next_slot": 4,
+    "candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "audited_this_run": 0
+  },
+  "repairs": {
+    "canonical_pages_manually_audited": 0,
+    "repairs": 0,
+    "items_closed": 0,
+    "repair_queue_open": 175,
+    "resolved": 80,
+    "full_clinical_audit_complete": false
+  },
+  "nccn": {
+    "exact_guideline_version_section_reference_verified": 0,
+    "notes": "No exact current NCCN citation mapping verified this run; no provenance inferred."
+  },
+  "qa": {
+    "nnt_nnh_checks": 0,
+    "visualisations": 0,
+    "local_validator": "not run; no complete ten-page batch",
+    "browser_qa": "not run"
+  },
+  "release": {
+    "pages_authored": 0,
+    "roster_index_archive_changes": 0,
+    "pr_opened": false,
+    "merged": false,
+    "deployment": "not checked; no publication claimed"
+  },
+  "next_actions": [
+    "Complete MANGROVE protocol and supplement extraction and historical duplicate reconciliation.",
+    "Complete HOVON150/AMLSG29-18 protocol/supplement extraction and historical duplicate reconciliation.",
+    "Resume slot 4 page-by-page audit beginning with Chlorophyllin TNT.",
+    "Retrieve recursive trial-page tree and reconcile all canonical pages, archive, index, Trial-of-the-Day and historical daily evidence.",
+    "Perform exact current NCCN guideline mapping and freshness review; keep provenance unavailable where inaccessible."
+  ]
+}
