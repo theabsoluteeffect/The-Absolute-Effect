@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-19",
+  "cycle": "pm",
+  "status": "INCOMPLETE — research/discovery and repository preflight only; no trial release",
+  "base_branch": "main",
+  "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "working_branch": "atlas-batch/2026-12-19-pm",
+  "repository_preflight": {
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "html_files": 615,
+    "master_roster_records": 486,
+    "archive_records": 17,
+    "repair_queue_updated_at": "2026-12-02",
+    "repair_queue_full_clinical_audit_complete": false,
+    "review_queue_items": 32,
+    "review_queue_held": 22,
+    "review_queue_staged_pending_PR_checks": 10,
+    "current_tod_record": "lidERA (2026-12-02)",
+    "previous_tod_record": "PANKU-Esophagus01 (2026-12-02)",
+    "open_prs": [
+      12,
+      10,
+      9
+    ],
+    "known_orphan_page_paths": [
+      "trial-pages/checkmate-816/index.html",
+      "trial-pages/keynote-a18/index.html",
+      "trial-pages/lacc/index.html",
+      "trial-pages/shape/index.html"
+    ]
+  },
+  "audit": {
+    "canonical_pages_manually_audited": 0,
+    "repairs": 0,
+    "repair_items_closed": 0,
+    "repair_items_open": 175,
+    "full_clinical_audit_complete": false,
+    "note": "No source-level manual page audit completed this run. Recursive tree inventory retrieved. Existing repair queue remains stale; structural counts and issue status require deeper page-by-page review."
+  },
+  "nccn": {
+    "exact_guideline_version_section_reference_verified": 0,
+    "scope": "No exact current NCCN citation mapping verified in this run; no provenance inferred. NCCN mapping remains open."
+  },
+  "candidates": {
+    "screened": 9,
+    "provisionally_new": 9,
+    "confirmed_duplicates": 0,
+    "held": 9,
+    "verified_for_release": 0,
+    "published": 0
+  },
+  "duplicate_decisions": [
+    {
+      "name": "CERVINO",
+      "doi": "10.1016/S0140-6736(26)02365-2",
+      "pmid": "43172233",
+      "registry": "not yet reconciled",
+      "match": "No matching name/DOI/PMID/registry in main roster/archive or recursive page-path name scan; historical daily-evidence and aliases not fully reconciled.",
+      "disposition": "held",
+      "reason": "Primary article record identified, but complete article/supplement, exact registry identity, endpoints/denominators, safety/exposure and QoL not yet extracted."
+    },
+    {
+      "name": "REVOL858R (WJOG14420L)",
+      "doi": "10.1016/S2213-2600(26)00321-8",
+      "pmid": "43126165",
+      "registry": "not yet reconciled",
+      "match": "No matching name/DOI/PMID/registry in main roster/archive or recursive page-path name scan; historical daily-evidence and aliases not fully reconciled.",
+      "disposition": "held",
+      "reason": "Primary article record and randomized phase III identity found; full endpoint, safety, exposure, protocol/registry and supplementary reconciliation incomplete."
+    },
+    {
+      "name": "LAGOON",
+      "doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "registry": "not yet reconciled",
+      "match": "No matching name/DOI/PMID/registry in main roster/archive or recursive page-path name scan; historical daily-evidence and aliases not fully reconciled.",
+      "disposition": "held",
+      "reason": "Primary publication record identified; full article/supplement, registry identity, three-arm denominators, endpoints, safety and treatment exposure require extraction."
+    },
+    {
+      "name": "RIBOLARIS (SOLTI-UNICANCER)",
+      "doi": "10.1038/s41591-026-04804-w",
+      "pmid": "not yet reconciled",
+      "registry": "not yet reconciled",
+      "match": "No matching RIBOLARIS name/DOI in main roster/archive or recursive page-path name scan; registry/alias reconciliation incomplete.",
+      "disposition": "held",
+      "reason": "Article reports ongoing phase II molecular/treatment-allocation findings; primary DMFS endpoint is not mature. Full paper, registry, denominators and safety/QoL need verification; do not misrepresent as definitive efficacy."
+    },
+    {
+      "name": "OptiTROP-Breast03",
+      "doi": "10.1056/NEJMoa2611997",
+      "pmid": "not yet reconciled",
+      "registry": "NCT06279364",
+      "match": "No matching Breast03/DOI/registry match in main roster/archive; a different OptiTROP-Lung06 page exists and is not the same study. Historical daily-evidence and alias reconciliation incomplete.",
+      "disposition": "held",
+      "reason": "Primary report and registry identified, but protocol and supplementary appendix, endpoint definitions/denominators, full toxicity/exposure/QoL and page QA not fully extracted."
+    },
+    {
+      "name": "EPCORE DLBCL-4",
+      "doi": "not yet assigned",
+      "pmid": "ASH 2026 abstract 919",
+      "registry": "not yet reconciled",
+      "match": "No confirmed match in current main roster/page-path name scan; registry and full abstract identity reconciliation incomplete.",
+      "disposition": "held",
+      "reason": "Conference/sponsor-level primary results only; full abstract, registry, protocol, complete safety and treatment exposure need verification. Do not treat sponsor press release as a peer-reviewed primary paper."
+    },
+    {
+      "name": "LIBRA",
+      "doi": "not yet available",
+      "pmid": "not yet available",
+      "registry": "not yet reconciled",
+      "match": "No matching LIBRA name in main roster/archive/page paths; registry and alias reconciliation incomplete.",
+      "disposition": "held",
+      "reason": "Newly launched phase III study announcement only; no results or primary publication. Verify registry and protocol before any future page consideration."
+    },
+    {
+      "name": "MANGROVE",
+      "doi": "10.1056/NEJMoa2610754",
+      "pmid": "not yet reconciled",
+      "registry": "NCT04002297",
+      "match": "No main roster exact match recorded in AM check; full archive/historical daily-evidence reconciliation incomplete.",
+      "disposition": "held",
+      "reason": "Existing AM hold remains: supplement/protocol and complete outcome/safety/exposure/QoL extraction and historical duplicate reconciliation outstanding."
+    },
+    {
+      "name": "HOVON150/AMLSG29-18",
+      "doi": "10.1056/NEJMoa2612594",
+      "pmid": "not yet reconciled",
+      "registry": "NCT03839771",
+      "match": "No main roster exact match recorded in AM check; full archive/historical daily-evidence reconciliation incomplete.",
+      "disposition": "held",
+      "reason": "Existing AM hold remains: supplement/protocol, complete safety/exposure/QoL extraction and historical duplicate reconciliation outstanding."
+    }
+  ],
+  "qa": {
+    "nnt_nnh": 0,
+    "visualizations": 0,
+    "local_validator": "not run — no complete ten-trial batch",
+    "browser_qa": "not run",
+    "doi_title_crossref_verification": "not completed for held candidates"
+  },
+  "release": {
+    "pages_authored": 0,
+    "roster_changes": 0,
+    "index_changes": 0,
+    "archive_changes": 0,
+    "coverage_ledger_changes": 0,
+    "pr_opened": false,
+    "merged": false,
+    "production_deployment": "not checked; no publication claimed"
+  },
+  "chat_research_harvest": {
+    "accessible_recent_context_reviewed": "Visible recent conversation summaries for 2026-12-19 only; not all historical chats",
+    "identifiable_studies_discussed_today": [],
+    "new_uploads": 0
+  },
+  "next_actions": [
+    "Complete full protocol/supplement and registry extraction for the held candidates, prioritising those with peer-reviewed phase III reports.",
+    "Reconcile candidate DOI/PMID/registry/aliases against every historical daily-evidence file and ToD archive.",
+    "Resume active backlog slot 4 at Chlorophyllin TNT; preserve 22 held items and do not claim completion.",
+    "Manually audit canonical pages against primary publications and verify actual visual elements; update stale repair metadata only after evidence checks.",
+    "Retrieve exact current NCCN guideline/reference lists where accessible; otherwise map through authoritative ESMO/ASCO/ASTRO/EAU sources with provenance labelled."
+  ],
+  "totals": {
+    "candidates_screened": 9,
+    "new_unique_provisionally": 9,
+    "duplicates": 0,
+    "held": 9,
+    "verified": 0,
+    "published": 0,
+    "cumulative_roster_records": 486,
+    "target": 1000,
+    "remaining_to_target": 514
+  }
+}
