@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-19",
+  "cycle": "am",
+  "source_scope": "fresh public web searches plus live GitHub main core-file retrieval",
+  "candidates": [
+    {
+      "name": "MANGROVE",
+      "registry": "NCT04002297",
+      "doi": "10.1056/NEJMoa2610754",
+      "disposition": "held",
+      "reason": "Primary NEJM report and registry identified; protocol and supplementary appendix not fully extracted; archive/historical daily-evidence duplicate reconciliation and page QA incomplete.",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+        "https://clinicaltrials.gov/study/NCT04002297"
+      ]
+    },
+    {
+      "name": "HOVON150/AMLSG29-18",
+      "registry": "NCT03839771",
+      "doi": "10.1056/NEJMoa2612594",
+      "disposition": "held",
+      "reason": "Primary NEJM report and registry identity verified; supplement/protocol and complete safety/exposure/QoL extraction plus historical duplicate reconciliation and page QA remain.",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
+        "https://clinicaltrials.gov/study/NCT03839771"
+      ]
+    }
+  ],
+  "duplicate_reconciliation": {
+    "roster_records_checked": 486,
+    "main_roster_matches": [
+      {
+        "term": "mangrove",
+        "matched": false
+      },
+      {
+        "term": "nct04002297",
+        "matched": false
+      },
+      {
+        "term": "hovon150",
+        "matched": false
+      },
+      {
+        "term": "nct03839771",
+        "matched": false
+      }
+    ],
+    "archive_and_historical_daily_evidence": "not fully reconciled",
+    "recursive_page_tree": "not retrieved"
+  },
+  "sources": [
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+    "https://clinicaltrials.gov/study/NCT04002297",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
+    "https://clinicaltrials.gov/study/NCT03839771"
+  ],
+  "counts": {
+    "screened": 2,
+    "provisionally_new": 2,
+    "confirmed_duplicates": 0,
+    "held": 2,
+    "verified_for_release": 0,
+    "published": 0
+  }
+}
