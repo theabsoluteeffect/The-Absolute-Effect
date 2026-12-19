@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-19T07:58:36+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -1609,6 +1609,32 @@
       "hold_reason": null,
       "release_batch": "atlas-batch/2026-12-02-pm",
       "release_status": "staged_unmerged"
+    },
+    {
+      "trial_id": "mangrove",
+      "trial": "MANGROVE",
+      "site": "Mantle-cell lymphoma",
+      "setting": "First-line; older or transplant-ineligible untreated MCL",
+      "primary_doi": "10.1056/NEJMoa2610754",
+      "registry_id": "NCT04002297",
+      "status": "held",
+      "slot": "new-discovery-2026-12-19-am",
+      "disposition": "provisionally new underlying study; held pending full protocol/supplement extraction, exact DOI metadata reconciliation, historical duplicate check and page QA",
+      "screened_on": "2026-12-19",
+      "next_action": "Extract protocol and appendix including all endpoint definitions, follow-up, grade 3-5 toxicity, treatment exposure, discontinuation and QoL; reconcile roster/archive/daily evidence."
+    },
+    {
+      "trial_id": "hovon150-amlsg29-18",
+      "trial": "HOVON150/AMLSG29-18",
+      "site": "Acute myeloid leukaemia / MDS-EB2",
+      "setting": "Newly diagnosed IDH1-mutated AML or MDS-EB2 eligible for intensive chemotherapy",
+      "primary_doi": "10.1056/NEJMoa2612594",
+      "registry_id": "NCT03839771",
+      "status": "held",
+      "slot": "new-discovery-2026-12-19-am",
+      "disposition": "provisionally new underlying study; primary publication verified, held pending full supplement/protocol extraction, historical duplicate check and page QA",
+      "screened_on": "2026-12-19",
+      "next_action": "Extract full trial methods, induction/consolidation/maintenance regimens, transplant handling, adverse-event tables, dose intensity/discontinuation and QoL; verify DOI-title metadata and historical duplicates."
     }
   ],
   "backlog": [
@@ -1812,18 +1838,15 @@
     "2026-12-01 PM: final slot (candidates 21–30) screened. All 30 backlog candidates are now screened across three 10-candidate slots; 30 remain held and none published. No candidates were duplicates/rejected, so no replacement studies were added. Next run should remediate held candidates or resume new NCCN discovery rather than re-screen this backlog."
   ],
   "last_run": {
-    "date": "2026-12-02",
-    "cycle": "evening",
-    "branch": "atlas-batch/2026-12-02-pm",
-    "candidates_reaudited": 10,
-    "new_candidates_screened": 0,
-    "new_unique_candidates": 0,
-    "duplicates": 0,
-    "held": 10,
+    "date": "2026-12-19",
+    "cycle": "morning",
+    "screened": 2,
+    "new_unique_provisional": 2,
+    "duplicates_confirmed": 0,
+    "held": 2,
     "published": 0,
-    "source_identity_verified": 10,
-    "page_files_modified": 0,
-    "next_backlog_candidates": 21
+    "branch": "atlas-batch/2026-12-19-am",
+    "notes": "Two primary-paper trials added as held candidates after current public-source discovery; complete historical archive/daily-evidence alias and recursive page-tree reconciliation not completed."
   },
   "last_updated": "2026-12-02"
 }
