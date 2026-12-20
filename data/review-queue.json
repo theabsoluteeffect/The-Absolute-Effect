@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
-  "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
+  "updated_at": "2026-12-05T07:55:13+05:30",
+  "source_of_truth_main_commit": "d0d2a512cdd4c65c37d97b5577a767b119d09a09",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
     "total_candidates": 30,
@@ -23,12 +23,12 @@
       "innovativ-301"
     ],
     "remediation": {
-      "date": "2026-12-02",
-      "candidates_reaudited": 30,
+      "date": "2026-12-05",
+      "candidates_reaudited": 10,
       "candidates_cleared_for_release": 0,
-      "candidates_still_held": 30,
+      "candidates_still_held": 22,
       "new_unique_candidates_screened": 0,
-      "note": "All 30 original backlog candidates have been screened/re-audited across three ten-candidate slots. Eight original-backlog candidates are now published through PR #7; 22 remain held. The next remediation slot is the ten candidates listed in next_slot_candidates."
+      "note": "Slot 4 re-audited with additional primary-source retrieval on 2026-12-05; no complete 10-trial release batch. The 10 candidates remain held; original 30-candidate backlog has 8 published and 22 held."
     },
     "status": "30-candidate backlog screened; 8 original-backlog candidates published in PR #7; 22 remain held for remediation",
     "candidates_cleared_for_release": 8,
@@ -698,13 +698,28 @@
         "nnt": "NNT4 for grade ≥2 combined acute toxicity, ceil(1/0.296)=4; NNT4 for grade ≥3 combined acute toxicity, ceil(1/0.258)=4. Horizon is treatment initiation through 3 months after completion of treatment, matching the acute-toxicity assessment window.",
         "limitations": "Small phase II study at two sister institutions, modest sample, short follow-up, no PRO, no conclusion on oncologic outcomes, no significant reduction in chemotherapy dose reductions; authors call for multicentre phase III validation."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-05",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-05",
+        "review_type": "additional primary full-text/PMC retrieval on 2026-12-05; still not release-ready",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/"
+        ],
+        "findings": "Primary PubMed record independently retrieved. DOI 10.1001/jamaoncol.2026.4843 resolves to exact article title. Phase II double-blind placebo-controlled RCT; 73 analyzed (36 placebo, 37 chlorophyllin); primary grade ≥2 composite toxicity 34/36 (94%) vs 24/37 (65%), absolute reduction 29.6 pp (90% CI 15.2–43.9), RR 0.69 (90% CI 0.56–0.86), P=.003. Grade ≥3 19/36 (53%) vs 10/37 (27%), absolute reduction 25.8 pp (90% CI 7.5–44.0), RR 0.51 (90% CI 0.30–0.86), P=.03. Still need supplement, complete denominators and treatment-exposure/discontinuation/QoL verification.",
+        "unresolved_gaps": [
+          "Supplement 1/2 and protocol-level details",
+          "full grade 3–5 event tables and denominators",
+          "discontinuation/death and PRO/QoL reconciliation",
+          "page QA and latest roster/archive/ToD duplicate reconciliation"
+        ],
+        "release_status": "held — incomplete release verification"
+      }
     },
     {
       "trial_id": "immunoprism",
@@ -791,13 +806,29 @@
         "follow_up": "Data cutoff 2024-06-30; median follow-up 7.5 months (range 0.9–63.2).",
         "eligibility": "Age ≥20, ECOG 0–1, measurable unresectable advanced/recurrent solid tumour, refractory/intolerant to standard therapy, no prior PD-1/PD-L1/PD-L2/CTLA-4/CD137 therapy."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-05",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-05",
+        "review_type": "additional primary full-text/PMC retrieval on 2026-12-05; still not release-ready",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/"
+        ],
+        "findings": "Full PMC primary article located. It describes an amended, nonrandomized multicohort phase II study with distinct assay/platform and eligibility eras; 70 treated across cohorts 1 (28), 2 (4), ultrahigh-TMB GI (19), and bTMB-high (19). ORRs 14.3%, 0%, 21.1%, 21.1%; only bTMB-high cohort had prespecified inferential hypothesis testing. Overall treatment-related grade ≥3 AEs 8.6%; early week-3 ctDNA decline associated with PFS HR 0.51 (95% CI 0.29–0.87). Registry UMIN000033182 verified in article. Not a randomized comparative efficacy trial; NNT inappropriate.",
+        "unresolved_gaps": [
+          "Extract complete supplement tables and cohort-specific safety/denominators",
+          "verify DOI exact title and registry chronology against registry record",
+          "extract duration, discontinuations, dose interruptions and QoL reporting",
+          "page QA and latest roster/archive/ToD duplicate reconciliation"
+        ],
+        "release_status": "held — incomplete release verification"
+      }
     },
     {
       "trial_id": "sunmo",
@@ -839,7 +870,20 @@
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-05",
+        "verified_sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12711268/"
+        ],
+        "findings": "Full PMC primary JCO report located: randomized phase III 2:1, 208 patients (138 Mosun-Pola, 70 R-GemOx); median follow-up 23.2 months; dual primary endpoints centrally assessed ORR and PFS; median PFS 11.5 vs 3.8 months, HR 0.41 (95% CI 0.30–0.60), P<.0001; ORR 70% vs 40%, CR 51% vs 24%; patient-reported outcomes improved; grade ≥2 CRS and tocilizumab use each <5%. Full supplement safety/discontinuation details still need extraction.",
+        "unresolved_gaps": [
+          "Extract complete supplement for grade 3–5 AEs, exposure and discontinuation",
+          "verify 12-month absolute PFS rates before any absolute-effect/NNT claim",
+          "registry/protocol and DOI exact-title verification; page/duplicate/browser QA"
+        ],
+        "release_status": "held — incomplete supplement/page QA"
+      }
     },
     {
       "trial_id": "rosewood",
@@ -918,13 +962,28 @@
         "nnt": "Descriptive landmark survival NNT: 12-month OS absolute benefit 7.9 percentage points; ceil(1/0.079)=13. Label as one additional patient alive at 12 months; not derived from median OS or HR.",
         "discrepancy": "A registry-results mirror appears to label the PFS HR 0.85/p=0.137 as OS; the peer-reviewed JCO article separates OS HR 0.82/p=0.039 from PFS HR 0.85/p=0.137. Retain the peer-reviewed primary results."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-05",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-05",
+        "review_type": "additional primary full-text/PMC retrieval on 2026-12-05; still not release-ready",
+        "verified_sources": [
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746"
+        ],
+        "findings": "JCO primary article table directly retrieved: safety population 274 TTFields+gemcitabine/nab-paclitaxel and 273 chemotherapy; grade ≥3 AEs 243/274 (88.7%) vs 230/273 (84.2%); device discontinuation due to AE 23 (8.4%); chemotherapy discontinuation due to AE 47 (17.2%) vs 43 (15.8%). Serious AEs 53.6% vs 48.0%. Prior 2026 QoL analysis remains to be integrated.",
+        "unresolved_gaps": [
+          "Complete supplement/protocol review including dose intensity and QoL",
+          "verify primary DOI exact title and registry identity",
+          "primary efficacy endpoint and follow-up reconciliation; structured absolute effect only if valid same-timepoint event rates",
+          "page QA and duplicate reconciliation"
+        ],
+        "release_status": "held — incomplete release verification"
+      }
     },
     {
       "trial_id": "paradigm",
