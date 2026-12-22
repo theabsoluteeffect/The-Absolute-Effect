@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-22-am",
+  "run_timestamp": "2026-12-22T07:58:21+05:30",
+  "cycle": "morning",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "branch": "atlas-batch/2026-12-22-am",
+  "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch_head_before_report_commit": "4a5a6706467b0f93f7dde8cfc6b7dd1bda889c79",
+  "backlog": {
+    "requested_source": "30 November morning candidate set",
+    "source_status": "not retrievable",
+    "accessible_source_used": "data/daily-evidence-2026-11-30-pm.json on atlas-batch/2026-11-30-pm",
+    "note": "The 30-Nov morning evidence file and branch were not found. This report documents the accessible evening slot instead of mislabelling it as the morning set."
+  },
+  "counts": {
+    "screened": 10,
+    "duplicates": 8,
+    "provisionally_new": 2,
+    "fully_verified": 0,
+    "held": 2,
+    "published": 0,
+    "upload_target": 10,
+    "upload_shortfall": 10
+  },
+  "uploaded_cases": [],
+  "candidate_duplicate_decisions": [
+    {
+      "serial": 1,
+      "name": "AENEAS2",
+      "doi": "10.1016/S1470-2045(26)00090-2",
+      "pmid": "42296979",
+      "registry": "NCT04923906",
+      "matched_main": "No exact roster/archive/index match; exact candidate page path returned 404. Full recursive tree unavailable.",
+      "identity": "Provisionally distinct",
+      "disposition": "Held — supplement/protocol and complete safety/discontinuation/PRO verification outstanding."
+    },
+    {
+      "serial": 2,
+      "name": "ALINA",
+      "doi": "10.1056/NEJMoa2310532",
+      "pmid": "38598794",
+      "registry": "NCT03456076",
+      "matched_main": "Roster ALINA; trial-pages/alina/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 3,
+      "name": "LITESPARK-005",
+      "doi": "10.1056/NEJMoa2313906",
+      "pmid": "39167807",
+      "registry": "NCT04195750",
+      "matched_main": "Roster LITESPARK-005; trial-pages/litespark-005/; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 4,
+      "name": "NICHE-2",
+      "doi": "10.1056/NEJMoa2400634",
+      "pmid": "38838311",
+      "registry": "NCT03026140",
+      "matched_main": "Roster NICHE-2; trial-pages/niche-2/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 5,
+      "name": "SUNLIGHT",
+      "doi": "10.1056/NEJMoa2214963",
+      "pmid": "37133585",
+      "registry": "NCT04737187",
+      "matched_main": "Roster SUNLIGHT; trial-pages/sunlight/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 6,
+      "name": "ZUMA-7",
+      "doi": "10.1056/NEJMoa2116133",
+      "pmid": "34891224",
+      "registry": "NCT03391466",
+      "matched_main": "Roster ZUMA-7; trial-pages/zuma-7/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 7,
+      "name": "Early vs routine oral nutritional supplementation during CCRT in nasopharyngeal carcinoma",
+      "doi": "10.1001/jamaoncol.2026.4535",
+      "pmid": "43018988",
+      "registry": "NCT04823468",
+      "matched_main": "Roster early-ons-npc; trial-pages/early-ons-npc/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 8,
+      "name": "CUPISCO",
+      "doi": "10.1016/S0140-6736(24)00814-6",
+      "pmid": "39096924",
+      "registry": "NCT03498521",
+      "matched_main": "Roster CUPISCO; trial-pages/cupisco/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    },
+    {
+      "serial": 9,
+      "name": "GIMEMA ALL2820",
+      "doi": "10.1056/NEJMoa2606208",
+      "pmid": "42874102",
+      "registry": "NCT04722848",
+      "matched_main": "No exact roster/archive/index match; exact candidate page path returned 404. Full recursive tree unavailable.",
+      "identity": "Provisionally distinct",
+      "disposition": "Held — protocol/Supplementary Appendix, complete grade 3–5 safety, vascular events, discontinuation and PRO verification outstanding."
+    },
+    {
+      "serial": 10,
+      "name": "FIND",
+      "doi": "10.1200/JCO-25-03009",
+      "pmid": "42525894",
+      "registry": "NCT05904665",
+      "matched_main": "Roster FIND; trial-pages/find-ctdna-surveillance/index.html; evidence index",
+      "identity": "Same underlying study",
+      "disposition": "Duplicate excluded."
+    }
+  ],
+  "additional_negative_evidence": [
+    {
+      "name": "REVOL858R",
+      "doi": "10.1016/S2213-2600(26)00321-8",
+      "pmid": "43126165",
+      "registry": "jRCTs051200142 (WJOG14420L)",
+      "disposition": "Added to data/deferred-negative-evidence.json; no trial page."
+    },
+    {
+      "name": "LAGOON",
+      "doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "registry": "NCT05153239",
+      "disposition": "Added to data/deferred-negative-evidence.json; no trial page."
+    }
+  ],
+  "repair_queue": {
+    "open_before": 175,
+    "resolved_before": 80,
+    "open_after": 175,
+    "resolved_after": 80,
+    "items_reaudited": 2,
+    "items_closed": 0,
+    "notes": "AENEAS2 and GIMEMA ALL2820 hold items were rechecked and updated; no existing canonical page was manually audited or repaired."
+  },
+  "nccn": {
+    "guidelines_reviewed": 0,
+    "version_or_subset": "None exactly reviewed; no NCCN provenance claimed. Current guideline freshness remains open."
+  },
+  "qa": {
+    "doi_title": "Verified against PubMed/publisher metadata for the two provisionally new studies.",
+    "registry": "Verified for AENEAS2 and GIMEMA ALL2820.",
+    "duplicate_check": "8 exact roster/page/index duplicates confirmed; archive and current/previous ToD checked with no matches for these candidates.",
+    "recursive_tree": "Not retrieved; complete alias-level page audit remains blocked.",
+    "nnt_nnh": "No new NNT/NNH claim approved.",
+    "visualization": "No new page visualization authored or browser-rendered.",
+    "local_validator": "Not run; no ten-case release-ready batch.",
+    "pr": "Not opened; no partial release PR.",
+    "main_branch": "Unchanged.",
+    "deployment": "No production deployment for this run."
+  },
+  "chat_research_harvest": {
+    "accessible_context": "22 December morning context",
+    "identifiable_user_discussed_clinical_trials": 0,
+    "uploaded": 0
+  },
+  "next_actions": [
+    "Locate the requested 30-Nov morning evidence branch/file; the accessible 30-Nov evening candidate set is not a substitute.",
+    "Inspect complete supplements/protocols for AENEAS2 and GIMEMA ALL2820; reconcile exposure, safety, discontinuation and PRO data.",
+    "Retrieve a complete recursive trial-pages tree and finish alias/redirect/stub reconciliation before any new-page release.",
+    "Continue the remaining backlog slot only after the exact next ten candidates are identified and deduplicated.",
+    "Keep NCCN freshness mapping open; do not infer reference numbers or recommendation categories.",
+    "Do not open or merge a trial-release PR until exactly ten genuinely new studies pass every required source and QA gate."
+  ]
+}
