@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-22T19:02:51+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -1461,13 +1461,18 @@
       "severity": "high",
       "status": "open",
       "trial_id": "gimema-all2820-safety-extraction",
-      "evidence": "GIMEMA ALL2820 sample size corrected to 236 randomized (not 210); full safety extraction remains incomplete Current run: NEJM DOI/title, PMID 42874102 and NCT04722848 rechecked; 24-month EFS 86% vs 67% (P<.001) is supported, but grade ≥3 safety/discontinuation and arm-specific age table remain open.",
-      "source_urls": [],
+      "evidence": "GIMEMA ALL2820 sample size corrected to 236 randomized (not 210); full safety extraction remains incomplete Current run: NEJM DOI/title, PMID 42874102 and NCT04722848 rechecked; 24-month EFS 86% vs 67% (P<.001) is supported, but grade ≥3 safety/discontinuation and arm-specific age table remain open. Rechecked 2026-12-22: NEJM DOI/title/PMID and NCT04722848 confirmed; primary abstract reports 236 randomized and 24-month EFS 86% vs 67% (P<0.001). Official EU CTIS lists protocol ALL2820, phase III and EUCT 2023-508968-30-00. NEJM appendix/protocol links are listed but PDF retrieval failed; full safety/vascular events and baseline table remain unresolved.",
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2606208",
+        "https://clinicaltrials.gov/study/NCT04722848",
+        "https://euclinicaltrials.eu/ctis-public/view/2023-508968-30-00"
+      ],
       "action": "Extract NEJM full text and supplement before page creation",
-      "next_action": "Inspect the full NEJM baseline and safety tables/supplement, reconcile age denominators and grade 3–5 events, then browser QA.",
+      "next_action": "Retrieve NEJM supplement and protocol; reconcile arm-specific age, primary EFS event definition, grade 3–5 and vascular safety, dose modifications/discontinuations; correct malformed og:url and complete browser QA.",
       "created_on": "2026-11-16",
-      "verification": "Identity and primary abstract verified; full safety/baseline-table reconciliation remains incomplete.",
-      "last_reviewed_on": "2026-11-30"
+      "verification": "Primary publication and EU CTIS identity reverified 2026-12-22; supplementary-table verification and page metadata correction remain open.",
+      "last_reviewed_on": "2026-12-22",
+      "last_verified_on": "2026-12-22"
     },
     {
       "issue_id": "candidate-dellphi-305-release-qa-2026-11-16",
@@ -1836,15 +1841,20 @@
       "path": "trial-pages/gimema-all2820/index.html",
       "category": "primary_source_or_regimen_detail_incomplete",
       "severity": "high",
-      "evidence": "Full grade 3–5 safety table, arterial/venous vascular events and treatment discontinuations require primary supplement extraction. Current run: NEJM DOI/title, PMID 42874102 and NCT04722848 rechecked; 24-month EFS 86% vs 67% (P<.001) is supported, but grade ≥3 safety/discontinuation and arm-specific age table remain open.",
+      "evidence": "Full grade 3–5 safety table, arterial/venous vascular events and treatment discontinuations require primary supplement extraction. Current run: NEJM DOI/title, PMID 42874102 and NCT04722848 rechecked; 24-month EFS 86% vs 67% (P<.001) is supported, but grade ≥3 safety/discontinuation and arm-specific age table remain open. Rechecked 2026-12-22: NEJM DOI/title/PMID and NCT04722848 confirmed; primary abstract reports 236 randomized and 24-month EFS 86% vs 67% (P<0.001). Official EU CTIS lists protocol ALL2820, phase III and EUCT 2023-508968-30-00. NEJM appendix/protocol links are listed but PDF retrieval failed; full safety/vascular events and baseline table remain unresolved.",
       "action": "Retrieve exact primary supplement/protocol, verify all regimen doses and arm denominators, extract grade 3–5 safety/QoL and update the page; then rerun strict release validator.",
       "status": "open",
       "created_on": "2026-11-17",
-      "last_verified_on": "2026-11-17",
+      "last_verified_on": "2026-12-22",
       "branch": "atlas-batch/2026-11-17-am",
-      "last_reviewed_on": "2026-11-30",
-      "verification": "Identity and primary abstract verified; full safety/baseline-table reconciliation remains incomplete.",
-      "next_action": "Inspect the full NEJM baseline and safety tables/supplement, reconcile age denominators and grade 3–5 events, then browser QA."
+      "last_reviewed_on": "2026-12-22",
+      "verification": "Primary publication and EU CTIS identity reverified 2026-12-22; supplementary-table verification and page metadata correction remain open.",
+      "next_action": "Retrieve NEJM supplement and protocol; reconcile arm-specific age, primary EFS event definition, grade 3–5 and vascular safety, dose modifications/discontinuations; correct malformed og:url and complete browser QA.",
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2606208",
+        "https://clinicaltrials.gov/study/NCT04722848",
+        "https://euclinicaltrials.eu/ctis-public/view/2023-508968-30-00"
+      ]
     },
     {
       "issue_id": "release-hold-optical-2",
@@ -2017,17 +2027,19 @@
       "severity": "high",
       "status": "open",
       "trial_id": "aeneas2",
-      "evidence": "Primary DOI/title and registry identity are verified. Full primary/supplement extraction is incomplete: exact dose intensity, cycle completion, dose reductions, treatment discontinuation and any patient-reported outcome tables have not been reconciled. Grade 3–4 cytopenia figures are present in the draft, but the complete grade 3–5 safety table and denominators need source-table verification.",
+      "evidence": "Primary DOI/title and registry identity are verified. Full primary/supplement extraction is incomplete: exact dose intensity, cycle completion, dose reductions, treatment discontinuation and any patient-reported outcome tables have not been reconciled. Grade 3–4 cytopenia figures are present in the draft, but the complete grade 3–5 safety table and denominators need source-table verification. Rechecked 2026-12-22: PubMed primary full abstract confirms 624 randomized, BICR PFS 28.9 vs 18.9 months, HR 0.47 (95% CI 0.37–0.60), P<0.0001; grade 3–4 cytopenia and serious AE denominators confirmed. Supplement/protocol PDFs not retrieved; hold remains.",
       "source_urls": [
         "https://doi.org/10.1016/S1470-2045(26)00090-2",
+        "https://pubmed.ncbi.nlm.nih.gov/42296979/",
+        "https://clinicaltrials.gov/study/NCT04923906",
         "https://pubmed.ncbi.nlm.nih.gov/42296979/",
         "https://clinicaltrials.gov/study/NCT04923906"
       ],
       "action": "Keep the canonical draft unmerged; complete source-table/protocol/supplement extraction and correct page metadata.",
-      "next_action": "Full primary/supplement extraction is incomplete: exact dose intensity, cycle completion, dose reductions, treatment discontinuation and any patient-reported outcome tables have not been reconciled. Grade 3–4 cytopenia figures are present in the draft, but the complete grade 3–5 safety table and denominators need source-table verification.",
+      "next_action": "Retrieve the Lancet Oncology supplementary appendix and protocol; reconcile treatment exposure, dose reductions/interruptions, discontinuation, full grade 3–5 safety and PRO status; then browser QA.",
       "created_on": "2026-11-30",
-      "last_reviewed_on": "2026-11-30",
-      "verification": "Identity-level verification completed; full release-level verification not complete.",
+      "last_reviewed_on": "2026-12-22",
+      "verification": "Primary identity and abstract-level efficacy/safety reverified 2026-12-22; supplement-level verification remains incomplete.",
       "batch_branch": "atlas-batch/2026-11-30-pm",
       "candidate_disposition": "held"
     },
@@ -2513,13 +2525,19 @@
       "path": "trial-pages/gimema-all2820/index.html",
       "category": "metadata_invalid",
       "severity": "medium",
-      "evidence": "Static inspection of the staged candidate page on atlas-batch/2026-11-27-am confirms malformed og:url metadata with an extra closing angle bracket. No page has been merged to main.",
+      "evidence": "Static inspection of the staged candidate page on atlas-batch/2026-11-27-am confirms malformed og:url metadata with an extra closing angle bracket. No page has been merged to main. Rechecked 2026-12-22: NEJM DOI/title/PMID and NCT04722848 confirmed; primary abstract reports 236 randomized and 24-month EFS 86% vs 67% (P<0.001). Official EU CTIS lists protocol ALL2820, phase III and EUCT 2023-508968-30-00. NEJM appendix/protocol links are listed but PDF retrieval failed; full safety/vascular events and baseline table remain unresolved.",
       "action": "Correct og:url to the exact canonical page URL and re-read the page; verify social metadata and internal links.",
       "status": "open",
       "created_on": "2026-12-02",
-      "last_reviewed_on": "2026-12-02",
-      "verification": "static_markup_confirmed; page remains staged and unreleased",
-      "next_action": "Correct on a slot-specific branch and rerun link/metadata/browser QA."
+      "last_reviewed_on": "2026-12-22",
+      "verification": "Primary publication and EU CTIS identity reverified 2026-12-22; supplementary-table verification and page metadata correction remain open.",
+      "next_action": "Retrieve NEJM supplement and protocol; reconcile arm-specific age, primary EFS event definition, grade 3–5 and vascular safety, dose modifications/discontinuations; correct malformed og:url and complete browser QA.",
+      "last_verified_on": "2026-12-22",
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2606208",
+        "https://clinicaltrials.gov/study/NCT04722848",
+        "https://euclinicaltrials.eu/ctis-public/view/2023-508968-30-00"
+      ]
     },
     {
       "id": "browser-qa-2026-12-02-alina",
