@@ -2744,6 +2744,20 @@
       "evidence": "GitHub Actions strict validator and outcome visualization audit passed; shared renderer present, 0 manual-review pages, 0 missing primary sources, 0 missing renderers and 0 short pages; Cloudflare PR preview deployment successful. Manual visual inspection was not independently available.",
       "created_on": "2026-12-11",
       "completed_on": "2026-12-11"
+    },
+    {
+      "issue_id": "previous-tod-content-mismatch-panku-esophagus01",
+      "trial_id": "panku-esophagus01",
+      "path": "data/previous-trial-of-the-day.json",
+      "category": "trial_of_the_day_identity_content_mismatch",
+      "severity": "high",
+      "evidence": "Main-branch data/previous-trial-of-the-day.json has id/trial_id panku-esophagus01 and note saying PANKU-Esophagus01, but its title, journal, URL, site, regimen and summary describe the distinct GemX bladder chemoradiotherapy study (PMID 21205754). PR #12 contains a proposed correction but remains open and unmerged; main still has the mismatch.",
+      "action": "Apply the archive-backed PANKU-Esophagus01 record to main through a passing PR; retain GemX only in its separate archive record.",
+      "status": "open",
+      "created_on": "2026-12-22",
+      "last_reviewed_on": "2026-12-22",
+      "verification": "Compared current main previous-Trial-of-the-Day file, current Trial-of-the-Day file and PR #12 metadata/diff; main mismatch remains present.",
+      "next_action": "Resolve PR #12's mergeability/check blockers, verify the correction against the PANKU-Esophagus01 primary DOI/registry and archive, then re-read main after merge."
     }
   ],
   "resolved_items": [
@@ -4328,6 +4342,7 @@
     "held": 2,
     "published": 0,
     "repairs_made": 0,
+    "queue_items_added": 1,
     "queue_items_closed": 0,
     "recursive_tree_retrieved": false,
     "release_validator": "not run — no release-ready ten-case batch",
@@ -4335,13 +4350,13 @@
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
-    "open_items": 167,
-    "resolved_items": 80,
-    "note": "Queue counts reconciled to arrays. The 30-study backlog remains fully screened but unpublished; first 20 candidates have now been re-audited across the 2 December morning/evening slots, with 20 still held. Full existing-page clinical audit and guideline-freshness review remain incomplete. Seven new individual-addition trial pages and the ADRIATIC update are staged; browser-rendered PR preview QA remains open. 11-Dec individual addition: automated page QA and Cloudflare preview passed; manual browser inspection unavailable; RATIONALE-307 NCCN exact page mapping remains pending.",
+    "open_items": 165,
+    "resolved_items": 62,
+    "note": "22-Dec morning: 8 candidates in the accessible 30-Nov evening slot were confirmed already rostered/indexed and excluded as duplicates; AENEAS2 and GIMEMA ALL2820 remain held. A main-branch previous-ToD content/identity mismatch remains open pending PR #12; full page-tree and clinical audit remain incomplete.",
     "release_holds_in_active_batch": 10,
     "last_reconciled_on": "2026-12-11",
     "candidate_release_holds": 33,
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-22"
   },
   "run_history": [
     {
@@ -4378,6 +4393,25 @@
       "full_recursive_page_tree": "not retrieved",
       "nccn_guidelines_reviewed": 0,
       "note": "The accessible 30-Nov evening candidate set was reconciled against the live main roster, archive and evidence index. Eight studies are already canonical on main; AENEAS2 and GIMEMA ALL2820 remain held for supplement/protocol and page-tree verification. No publication PR or merge was attempted."
+    },
+    {
+      "run_date": "2026-12-22",
+      "cycle": "morning",
+      "branch": "atlas-batch/2026-12-22-am",
+      "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "backlog_source_branch": "atlas-batch/2026-11-30-pm",
+      "requested_morning_backlog_source": "not retrievable",
+      "candidates_screened": 10,
+      "duplicates_confirmed": 8,
+      "provisionally_new": 2,
+      "held": 2,
+      "published": 0,
+      "repairs_made": 0,
+      "issues_added": 1,
+      "issues_closed": 0,
+      "full_recursive_page_tree": "not retrieved",
+      "nccn_guidelines_reviewed": 0,
+      "note": "Accessible 30-Nov evening candidates were reconciled; eight duplicates and two holds. Rechecked previous Trial-of-the-Day file and confirmed the PANKU-Esophagus01/GemX identity-content mismatch remains on main because PR #12 is open/unmerged."
     }
   ]
 }
