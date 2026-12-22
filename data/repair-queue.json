@@ -2762,6 +2762,22 @@
       "evidence": "GitHub Actions strict validator and outcome visualization audit passed; shared renderer present, 0 manual-review pages, 0 missing primary sources, 0 missing renderers and 0 short pages; Cloudflare PR preview deployment successful. Manual visual inspection was not independently available.",
       "created_on": "2026-12-11",
       "completed_on": "2026-12-11"
+    },
+    {
+      "issue_id": "roster-audit-count-mismatch-2026-12-22",
+      "trial_id": "master-roster-audit-metadata",
+      "category": "stale_audit_metadata",
+      "severity": "medium",
+      "evidence": "Live main data/master-trial-roster.json contains 486 trial records and 486 distinct trial IDs, while audit.total_unique_trials remains 469 and audit.permanent_trial_pages is 462. The 17-record discrepancy may reflect stale audit metadata or a difference in canonical/shared-anchor/underlying-study counting; do not simply overwrite the count without recursive tree/archive/ToD reconciliation.",
+      "source_urls": [
+        "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/master-trial-roster.json"
+      ],
+      "action": "Reconcile the complete recursive trial-pages tree, master roster IDs and aliases, archive, evidence index and Trial-of-the-Day history; determine the canonical underlying-study count and update audit metadata only after identity-level reconciliation.",
+      "status": "open",
+      "created_on": "2026-12-22",
+      "last_reviewed_on": "2026-12-22",
+      "verification": "Live roster array length and distinct-ID count programmatically checked; full recursive page-tree and underlying-study alias reconciliation not performed in this run.",
+      "next_action": "Obtain recursive Git tree and compare all canonical pages, shared-anchor pages, redirects, archive-only records and aliases before correcting audit counts."
     }
   ],
   "resolved_items": [
