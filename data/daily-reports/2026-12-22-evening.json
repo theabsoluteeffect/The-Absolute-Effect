@@ -11,7 +11,8 @@
     "work_branch": "atlas-batch/2026-12-22-pm",
     "backlog_branch": "atlas-batch/2026-11-30-pm",
     "referenced_backlog_branch": "atlas-batch/2026-11-27-am",
-    "main_unchanged": true
+    "main_unchanged": true,
+    "latest_branch_commit": "26f8e82cf7e1eeed399b280a8fe3cdab48492ee5"
   },
   "counts": {
     "target": 10,
@@ -170,8 +171,11 @@
       "gimema-all2820-og-url-malformed-2026-12-02"
     ],
     "closed_ids": [],
-    "open_after": 175,
-    "note": "The two unique candidates remain open. Eight duplicate candidates are already represented in main; separate browser-render QA items for their published pages remain open because live rendered visual verification was not obtained."
+    "open_after": 176,
+    "note": "The two unique candidates remain open. Eight duplicate candidates are already represented in main; separate browser-render QA items for their published pages remain open because live rendered visual verification was not obtained. Added a separate open stale-audit-metadata issue: live roster array has 486 distinct IDs while audit.total_unique_trials remains 469; count not auto-corrected pending full tree reconciliation.",
+    "new_item_ids": [
+      "roster-audit-count-mismatch-2026-12-22"
+    ]
   },
   "guideline_review": {
     "nccn_guidelines_reviewed": 0,
@@ -208,7 +212,8 @@
     "AENEAS2 supplementary appendix/protocol tables were inaccessible; exposure, dose modifications, discontinuation, complete grade 3–5 safety and PRO status remain unresolved.",
     "GIMEMA ALL2820 NEJM supplementary appendix/protocol PDFs were inaccessible; full grade 3–5/vascular safety, discontinuation and arm-specific age table remain unresolved; staged page has malformed og:url.",
     "Only the 30-November evening candidate file was found; the requested 30-November morning candidate file was not found at the expected path.",
-    "No complete ten-study replacement set was fully verified; strict ten-new-study release gate therefore not met."
+    "No complete ten-study replacement set was fully verified; strict ten-new-study release gate therefore not met.",
+    "Stale roster audit metadata: 486 distinct roster IDs versus audit.total_unique_trials=469; requires recursive tree/alias reconciliation before correcting the count."
   ],
   "next_actions": [
     "Screen the ten newly surfaced Dec 2026 publication leads against the full page tree, archive, index, Trial-of-the-Day history and registry aliases before selecting any for the next batch.",
