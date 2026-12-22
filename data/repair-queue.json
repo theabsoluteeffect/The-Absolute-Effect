@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-22T07:58:21+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -1842,9 +1842,9 @@
       "created_on": "2026-11-17",
       "last_verified_on": "2026-11-17",
       "branch": "atlas-batch/2026-11-17-am",
-      "last_reviewed_on": "2026-11-30",
-      "verification": "Identity and primary abstract verified; full safety/baseline-table reconciliation remains incomplete.",
-      "next_action": "Inspect the full NEJM baseline and safety tables/supplement, reconcile age denominators and grade 3–5 events, then browser QA."
+      "last_reviewed_on": "2026-12-22",
+      "verification": "NEJM primary article exact title/DOI 10.1056/NEJMoa2606208, PMID 42874102 and NCT04722848 rechecked. Protocol and Supplementary Appendix links confirmed, but their contents and complete safety/discontinuation tables were not inspected.",
+      "next_action": "Inspect NEJM protocol and Supplementary Appendix; reconcile full grade 3–5 safety, vascular events, discontinuation and QoL/PRO status; resolve baseline-age discrepancy; complete page-tree and browser QA."
     },
     {
       "issue_id": "release-hold-optical-2",
@@ -2024,10 +2024,10 @@
         "https://clinicaltrials.gov/study/NCT04923906"
       ],
       "action": "Keep the canonical draft unmerged; complete source-table/protocol/supplement extraction and correct page metadata.",
-      "next_action": "Full primary/supplement extraction is incomplete: exact dose intensity, cycle completion, dose reductions, treatment discontinuation and any patient-reported outcome tables have not been reconciled. Grade 3–4 cytopenia figures are present in the draft, but the complete grade 3–5 safety table and denominators need source-table verification.",
+      "next_action": "Inspect the complete Lancet supplement/protocol; reconcile all exposure, dose modification, discontinuation, grade 3–5 safety and PRO data; verify recursive page tree; then author and browser-QA.",
       "created_on": "2026-11-30",
-      "last_reviewed_on": "2026-11-30",
-      "verification": "Identity-level verification completed; full release-level verification not complete.",
+      "last_reviewed_on": "2026-12-22",
+      "verification": "Primary Lancet Oncology article, exact DOI/title (10.1016/S1470-2045(26)00090-2; PMID 42296979) and NCT04923906 rechecked. Supplement/protocol, complete safety/discontinuation/PRO and page-tree alias verification remain open.",
       "batch_branch": "atlas-batch/2026-11-30-pm",
       "candidate_disposition": "held"
     },
@@ -4316,22 +4316,22 @@
     "pages_published": 0,
     "notes": "Second 10-candidate remediation slot. Primary identities and key efficacy/follow-up evidence were checked; exact cervical guideline references and several secondary publications were verified. All ten remain held pending supplement/protocol reconciliation, page updates and browser QA. Strict local release validator was not run because a network-enabled local checkout was unavailable."
   },
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-22",
   "last_run": {
-    "date": "2026-12-02",
+    "date": "2026-12-22",
     "cycle": "morning",
-    "branch": "atlas-batch/2026-12-02-am",
-    "screened_new": 0,
-    "reaudited": 10,
-    "new_unique": 0,
-    "held": 10,
+    "branch": "atlas-batch/2026-12-22-am",
+    "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "screened": 10,
+    "duplicates": 8,
+    "provisionally_new": 2,
+    "held": 2,
     "published": 0,
-    "repairs_closed": 0,
-    "validator_patch_staged": true,
-    "local_validator": "blocked — no network-enabled local checkout",
-    "main_unchanged": true,
-    "local_helper_tests": "6/6 passed locally with Node 22.16.0",
-    "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
+    "repairs_made": 0,
+    "queue_items_closed": 0,
+    "recursive_tree_retrieved": false,
+    "release_validator": "not run — no release-ready ten-case batch",
+    "main_unchanged": true
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
@@ -4360,6 +4360,24 @@
       "reason": "Strict release validator first-run failures remediated",
       "open_after": 167,
       "resolved_after": 80
+    },
+    {
+      "run_date": "2026-12-22",
+      "cycle": "morning",
+      "branch": "atlas-batch/2026-12-22-am",
+      "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "backlog_source_branch": "atlas-batch/2026-11-30-pm",
+      "requested_morning_backlog_source": "not retrievable",
+      "candidates_screened": 10,
+      "duplicates_confirmed": 8,
+      "provisionally_new": 2,
+      "held": 2,
+      "published": 0,
+      "repairs_made": 0,
+      "queue_items_closed": 0,
+      "full_recursive_page_tree": "not retrieved",
+      "nccn_guidelines_reviewed": 0,
+      "note": "The accessible 30-Nov evening candidate set was reconciled against the live main roster, archive and evidence index. Eight studies are already canonical on main; AENEAS2 and GIMEMA ALL2820 remain held for supplement/protocol and page-tree verification. No publication PR or merge was attempted."
     }
   ]
 }
