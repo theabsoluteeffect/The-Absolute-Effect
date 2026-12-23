@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-23-morning",
+  "run_timestamp": "2026-12-23T08:02:00+05:30",
+  "status": "incomplete_preflight_reconciliation_and_candidate_verification",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "base_branch": "main",
+  "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2026-12-23-am",
+  "summary": {
+    "roster_records": 486,
+    "roster_distinct_ids": "not independently recalculated",
+    "recursive_tree_entries": 1228,
+    "canonical_trial_page_index_files": 480,
+    "flat_trial_html_files": 135,
+    "archive_records": 17,
+    "repair_queue_open": 167,
+    "repair_queue_resolved": 80,
+    "candidates_screened_for_release": 0,
+    "verified_new_trials": 0,
+    "published": 0,
+    "held": 0,
+    "daily_chat_research_candidates": 0,
+    "chat_research_uploads": 0
+  },
+  "preflight": {
+    "retrieved": [
+      "data/master-trial-roster.json",
+      "data/trial-archive.json",
+      "data/repair-queue.json",
+      "data/nccn-coverage-ledger.json",
+      "evidence/index.html",
+      "data/daily-evidence-2026-12-11-immunotherapy.json",
+      "data/daily-reports/2026-12-11-immunotherapy.json",
+      "recursive Git tree"
+    ],
+    "missing": [
+      "data/daily-evidence-2026-11-30-pm.json",
+      "data/daily-reports/2026-12-22-evening.json"
+    ],
+    "notes": [
+      "The 30-November evening backlog file cited in prior run report is absent from main; its staging branch could not be inspected through the available branch-tree route. No candidate-level decisions inferred.",
+      "Main contains no 30-November morning evidence file. The live tree lists daily evidence through 2026-12-11 and reports through 2026-12-11.",
+      "Full canonical-page clinical audit not completed; tree enumerated but 480 page contents not individually fetched."
+    ]
+  },
+  "audit": {
+    "repair_queue_open": 167,
+    "repair_queue_resolved": 80,
+    "items_closed": 0,
+    "known_stale_metadata": "Roster last_quality_check=2026-11-14 despite 2026-12-11 roster modifications; queue summary last reconciled 2026-12-11. Requires full audit before correction.",
+    "known_guideline_task": "NCCN NSCLC v7.2026 exact page/reference for RATIONALE-307 remains pending per 11-Dec record."
+  },
+  "discovery": {
+    "sources": [
+      "NCCN official update/news access check",
+      "PubMed-indexed primary reports",
+      "NEJM primary publication",
+      "AACR/SABCS source"
+    ],
+    "leads": [
+      {
+        "name": "OptiTROP-Breast03",
+        "doi": "10.1056/NEJMoa2611997",
+        "pmid": null,
+        "registry": "NCT06279364",
+        "date": "2026-12-09",
+        "status": "new discovery lead; not reconciled against all aliases/pages/ToD; not published"
+      },
+      {
+        "name": "CELESTIMO",
+        "doi": "10.1016/S0140-6736(26)02364-0",
+        "pmid": "43192597",
+        "registry": null,
+        "date": "2026-12-15",
+        "status": "new discovery lead; registry and full data verification outstanding"
+      },
+      {
+        "name": "HERTHENA-Lung02",
+        "doi": "10.1016/j.annonc.2026.12.005",
+        "pmid": "43211985",
+        "registry": null,
+        "date": "2026-12-18",
+        "status": "new discovery lead; registry and full data verification outstanding"
+      },
+      {
+        "name": "REVOL858R",
+        "doi": "10.1016/S2213-2600(26)00321-8",
+        "pmid": "43126165",
+        "registry": null,
+        "date": "2026-12-02",
+        "status": "new discovery lead; registry and full data verification outstanding"
+      },
+      {
+        "name": "LAGOON",
+        "doi": "10.1016/j.jtho.2026.106248",
+        "pmid": "43143305",
+        "registry": null,
+        "date": "2026-12-05",
+        "status": "new discovery lead; registry and full data verification outstanding"
+      }
+    ],
+    "nccn": "No exact current guideline section/reference mapping performed in this run. NCCN announced Guidelines Navigator AI availability on 2026-12-01; this does not establish guideline citation provenance."
+  },
+  "qa": {
+    "doi_title_checks": "not run for new candidates",
+    "registry_identity": "not run",
+    "outcome_calculations": "not run",
+    "visualization_browser_qa": "not run",
+    "release_validator": "not run",
+    "pr": "not opened",
+    "merge": "not performed",
+    "production_deployment": "not checked"
+  },
+  "uploaded_cases": [],
+  "duplicate_decisions": [],
+  "next_actions": [
+    "Recover the actual 30-candidate backlog evidence from its live staging branch and identify the next 10 candidates.",
+    "Retrieve and reconcile all ToD records, daily evidence, and full page tree before candidate publication decisions.",
+    "Complete primary-source, supplement, protocol, registry and DOI-title verification for candidate leads.",
+    "Perform canonical-page audits and update persistent repair/NCCN/contrary-evidence queues only with verified findings.",
+    "Do not open a release PR until exactly 10 complete new unique trials pass all required gates."
+  ]
+}
