@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-23-evening",
+  "run_timestamp": "2026-12-23T19:00:00+05:30",
+  "status": "INCOMPLETE",
+  "repository": {
+    "branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-23-pm"
+  },
+  "preflight": {
+    "roster_entries": 486,
+    "recursive_tree_entries": 1228,
+    "canonical_trial_page_index_files": 480,
+    "flat_html_routes": 615,
+    "archive_records": 17,
+    "repair_queue_open": 167,
+    "repair_queue_resolved": 80,
+    "review_queue_items": 32,
+    "review_queue_next_slot": 4
+  },
+  "backlog": {
+    "total_original_candidates": 30,
+    "published_original_candidates": 8,
+    "remaining_held": 22,
+    "slot_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "screened": 10,
+    "new_unique_to_main": 10,
+    "duplicates": 0,
+    "held": 10,
+    "uploaded": 0,
+    "shortfall": 10
+  },
+  "uploaded_cases": [],
+  "candidate_disposition": [
+    {
+      "name": "Chlorophyllin TNT toxicity prevention",
+      "id": "chlorophyllin-tnt",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry": "NCT05856305",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Supplement 1 protocol and Supplement 2 eTables not independently inspected; page denominator corrections, exploratory 1-year outcomes, discontinuations/deaths, ToD label and citation metadata still need correction and browser QA.",
+      "primary_source": "https://pubmed.ncbi.nlm.nih.gov/43084277/"
+    },
+    {
+      "name": "ImmunoPRISM",
+      "id": "immunoprism",
+      "doi": "10.1038/s41591-026-04642-w",
+      "pmid": "42728379",
+      "registry": "NCT05469893",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Supplement protocol/amendments and complete grade 3–5 AE tables not reconciled; citation-title/og:url metadata and browser QA outstanding.",
+      "primary_source": "https://www.nature.com/articles/s41591-026-04642-w"
+    },
+    {
+      "name": "Nivolumab ctDNA/bTMB basket phase II",
+      "id": "nivolumab-btmb-basket",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "pmid": "42854587",
+      "registry": "UMIN000033182",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Supplement/protocol history and treatment-discontinuation/event tables not fully inspected; citation metadata and browser QA outstanding.",
+      "primary_source": "https://pubmed.ncbi.nlm.nih.gov/42854587/"
+    },
+    {
+      "name": "SUNMO",
+      "id": "sunmo",
+      "doi": "10.1200/JCO-25-01957",
+      "pmid": "41037766",
+      "registry": "NCT05171647",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Page needs grade ≥3 safety correction, structured 12-month PFS landmark absolute_effect/NNT, PRO attachment and remaining supplement/browser QA.",
+      "primary_source": "https://ascopubs.org/doi/10.1200/JCO-25-01957"
+    },
+    {
+      "name": "ROSEWOOD",
+      "id": "rosewood",
+      "doi": "10.1200/JCO.23.00775",
+      "pmid": "37506346",
+      "registry": "NCT03332017",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Attach 2026 final analysis to the same canonical trial; extract original supplement grade 3–5, dose-modification and discontinuation tables; establish PRO reporting status; browser QA.",
+      "primary_source": "https://ascopubs.org/doi/full/10.1200/JCO.23.00775"
+    },
+    {
+      "name": "PANOVA-3",
+      "id": "panova-3",
+      "doi": "10.1200/JCO-25-00746",
+      "pmid": "40448572",
+      "registry": "NCT03377491",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Add 2026 PRO paper and structured 12-month OS landmark effect; inspect device-related AE/discontinuation supplement; retain primary OS and PFS results separately; browser QA.",
+      "primary_source": "https://ascopubs.org/doi/10.1200/JCO-25-00746"
+    },
+    {
+      "name": "PARADIGM",
+      "id": "paradigm",
+      "doi": "10.1001/jama.2023.4428",
+      "pmid": "37071094",
+      "registry": "NCT02394795",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "JAMA Supplement 3 and protocol not fully reconciled; event-level safety, dose intensity and discontinuation tables and PRO status need verification; browser QA.",
+      "primary_source": "https://jamanetwork.com/journals/jama/fullarticle/2804148"
+    },
+    {
+      "name": "GOG-240",
+      "id": "gog-240",
+      "doi": "10.1056/NEJMoa1309748",
+      "pmid": "24552320",
+      "registry": "NCT00803062",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Update final OS and FACT-Cx PRO, exact guideline provenance and full supplement/protocol four-arm grade 3–5 and discontinuation tables; browser QA.",
+      "primary_source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748"
+    },
+    {
+      "name": "EMPOWER-Cervical 1",
+      "id": "empower-cervical1",
+      "doi": "10.1056/NEJMoa2112187",
+      "pmid": "35139273",
+      "registry": "NCT03257267",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Attach final OS and PRO publications; reconcile PRO domain denominators and supplement safety/discontinuation; update dated guideline context with ICI-naive restriction; browser QA.",
+      "primary_source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187"
+    },
+    {
+      "name": "innovaTV 301",
+      "id": "innovatv-301",
+      "doi": "10.1056/NEJMoa2313811",
+      "pmid": "38959480",
+      "registry": "NCT04697628",
+      "main_match": false,
+      "disposition": "held",
+      "reason": "Attach 2026 PRO analysis and structured 12-month OS landmark effect; inspect full safety/ocular care/discontinuation supplement; update ESMO context; browser QA.",
+      "primary_source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811"
+    }
+  ],
+  "duplicate_exclusions": [],
+  "repair_audit": {
+    "items_open": 167,
+    "items_closed": 0,
+    "full_existing_page_audit": "not completed; repository tree and repair queue inspected, but all 480 canonical pages not independently source-audited",
+    "known_stale_metadata": "roster last_quality_check remains 2026-11-14 while main commit is 2026-12-11; do not update without full page audit",
+    "known_unrostered_pages": "CheckMate 816, KEYNOTE-A18, LACC and SHAPE remain rostered/indexed according to current audit metadata; no new correction made"
+  },
+  "nccn": {
+    "guidelines_reviewed": 0,
+    "exact_new_mappings": 0,
+    "status": "Full current NCCN guideline source not retrieved; no provenance inferred. Existing GOG-240 and cervical mapping notes remain in review queue."
+  },
+  "visualization_qa": {
+    "status": "not completed",
+    "issues": "SUNMO, PANOVA-3 and innovaTV 301 have known structured absolute-effect updates pending; no NNT/NNH values changed."
+  },
+  "daily_chat_harvest": {
+    "accessible_conversation_context": "2026-12-23 recent context",
+    "identifiable_trials": 0,
+    "uploads": 0
+  },
+  "validation": {
+    "local_release_validator": "not run",
+    "browser_qa": "not run",
+    "pr_checks": "not applicable; no PR",
+    "merge": "not performed",
+    "cloudflare_deployment": "not checked"
+  },
+  "next_actions": [
+    "Inspect supplements/protocols and exact event-level safety/discontinuation/PRO tables for the ten next-slot candidates.",
+    "Correct pages and metadata; add verified 2026 follow-ups and structured absolute effects only after source-table validation.",
+    "Complete browser-rendered QA for all ten.",
+    "Run strict validator and outcome visualization audit; open PR only when the exact ten-page slot passes.",
+    "Continue backlog with remaining candidates in subsequent slots; preserve other 12 held candidates in the queue."
+  ],
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+    "https://www.nature.com/articles/s41591-026-04642-w",
+    "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+    "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+    "https://ascopubs.org/doi/full/10.1200/JCO.23.00775",
+    "https://ascopubs.org/doi/10.1200/JCO-25-00746",
+    "https://jamanetwork.com/journals/jama/fullarticle/2804148",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811"
+  ]
+}
