@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-24-morning",
+  "run_timestamp": "2026-12-24T08:03:48+05:30",
+  "cycle": "morning",
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-24-am"
+  },
+  "preflight": {
+    "roster_records": 486,
+    "roster_distinct_ids": 486,
+    "recursive_tree_entries": 1228,
+    "canonical_trial_page_index_files": 480,
+    "trial_archive_records": 17,
+    "repair_queue_open": 167,
+    "repair_queue_resolved": 80,
+    "review_queue_items_before": 32,
+    "review_queue_items_after": 40,
+    "deferred_negative_before": 21,
+    "deferred_negative_after": 23,
+    "nccn_guideline_records": 21,
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b"
+  },
+  "backlog": {
+    "source_branch": "atlas-batch/2026-11-27-am",
+    "total_original_candidates": 30,
+    "previously_published": 8,
+    "remaining_held": 22,
+    "next_slot": 4,
+    "slot_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "slot_reconfirmed": 10,
+    "release_ready": 0,
+    "held": 10,
+    "uploaded": 0,
+    "duplicate_exclusions": 0,
+    "reason": "All ten remain held for the exact supplement/protocol, endpoint/safety/PRO and browser-QA gaps documented in the persistent review queue."
+  },
+  "backlog_candidates": [
+    {
+      "id": "chlorophyllin-tnt",
+      "name": "Chlorophyllin TNT",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry": "NCT05856305",
+      "reason": "Supplement 1 protocol and Supplement 2 eTables still need independent extraction; denominator/exploratory endpoint and treatment exposure corrections and browser QA remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "immunoprism",
+      "name": "ImmunoPRISM",
+      "doi": "10.1038/s41591-026-04642-w",
+      "pmid": "42728379",
+      "registry": "NCT05469893",
+      "reason": "Protocol/amendments and complete grade 3–5 safety tables not reconciled; metadata and browser QA remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "name": "Nivolumab ctDNA/bTMB basket",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "pmid": "42854587",
+      "registry": "UMIN000033182",
+      "reason": "Supplement/protocol history and treatment discontinuation/event tables not fully inspected; metadata and browser QA remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "sunmo",
+      "name": "SUNMO",
+      "doi": "10.1200/JCO-25-01957",
+      "pmid": "41037766",
+      "registry": "NCT05171647",
+      "reason": "Grade ≥3 safety correction, 12-month PFS landmark absolute effect, PRO attachment and supplement/browser QA remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "rosewood",
+      "name": "ROSEWOOD",
+      "doi": "10.1200/JCO.23.00775",
+      "pmid": "37506346",
+      "registry": "NCT03332017",
+      "reason": "2026 final analysis must be attached to same study; supplement safety, dose modifications, discontinuation and PRO status require reconciliation.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "panova-3",
+      "name": "PANOVA-3",
+      "doi": "10.1200/JCO-25-00746",
+      "pmid": "40448572",
+      "registry": "NCT03377491",
+      "reason": "2026 PRO paper, 12-month OS landmark effect, device-related safety/discontinuation supplement and browser QA remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "paradigm",
+      "name": "PARADIGM",
+      "doi": "10.1001/jama.2023.4428",
+      "pmid": "37071094",
+      "registry": "NCT02394795",
+      "reason": "JAMA Supplement 3 and protocol; event-level safety, dose intensity, discontinuation and PRO status remain to be reconciled.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "gog-240",
+      "name": "GOG-240",
+      "doi": "10.1056/NEJMoa1309748",
+      "pmid": "24552320",
+      "registry": "NCT00803062",
+      "reason": "Final OS and FACT-Cx PRO plus full four-arm supplement/protocol grade 3–5 safety and discontinuation tables require reconciliation.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "empower-cervical1",
+      "name": "EMPOWER-Cervical 1",
+      "doi": "10.1056/NEJMoa2112187",
+      "pmid": "35139273",
+      "registry": "NCT03257267",
+      "reason": "Final OS/PRO publications, PRO denominators, supplement safety/discontinuation and dated ICI-naive practice context remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    },
+    {
+      "id": "innovatv-301",
+      "name": "innovaTV 301",
+      "doi": "10.1056/NEJMoa2313811",
+      "pmid": "38959480",
+      "registry": "NCT04697628",
+      "reason": "2026 PRO analysis, 12-month OS landmark effect, ocular safety/care/discontinuation supplement and current-practice context remain.",
+      "disposition": "held",
+      "matched_main_roster_page_archive_current_previous_tod": "no exact match recorded in prior 23-Dec branch evidence; historical daily-evidence rescan remains pending"
+    }
+  ],
+  "new_literature_candidates": [
+    {
+      "id": "mangrove",
+      "trial": "MANGROVE",
+      "site": "Mantle-cell lymphoma",
+      "setting": "First-line; transplant-ineligible older adults",
+      "doi": "10.1056/NEJMoa2610754",
+      "pmid": "43183195",
+      "registry": "NCT04002297",
+      "date": "2026-12-12",
+      "primary_title": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+        "https://pubmed.ncbi.nlm.nih.gov/43183195/",
+        "https://clinicaltrials.gov/study/NCT04002297"
+      ],
+      "reason": "Primary publication and registry identity found; full protocol/appendix, treatment exposure, discontinuation and PRO extraction plus historical daily-evidence duplicate scan remain.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "celestimo",
+      "trial": "CELESTIMO",
+      "site": "Follicular lymphoma",
+      "setting": "Relapsed/refractory after ≥1 prior line",
+      "doi": "10.1016/S0140-6736(26)02364-0",
+      "pmid": "43192597",
+      "registry": "NCT04712097",
+      "date": "2026-12-15",
+      "primary_title": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+        "https://clinicaltrials.gov/study/NCT04712097",
+        "https://clinicaltrials.gov/study/NCT04712097"
+      ],
+      "reason": "Primary abstract and registry identity available; supplement-level safety, dose exposure/discontinuation, PRO status and historical daily-evidence duplicate scan remain.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "herthena-lung02",
+      "trial": "HERTHENA-Lung02",
+      "site": "EGFR-mutated non-squamous NSCLC",
+      "setting": "After progression on third-generation EGFR TKI",
+      "doi": "10.1016/j.annonc.2026.12.005",
+      "pmid": "43211985",
+      "registry": "NCT05338970",
+      "date": "2026-12-18",
+      "primary_title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+        "https://clinicaltrials.gov/study/NCT05338970",
+        "https://clinicaltrialsregister.eu/ctr-search/trial/2021-005879-40/NL"
+      ],
+      "reason": "Primary abstract and registry verified; full supplement/protocol safety, dose modification, discontinuation, QoL and historical daily-evidence scan remain.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "synstar01",
+      "trial": "SYNSTAR01",
+      "site": "EGFR-mutated advanced NSCLC",
+      "setting": "After EGFR-TKI resistance",
+      "doi": "10.1016/S0140-6736(26)02337-8",
+      "pmid": "43139048",
+      "registry": "NCT06927986",
+      "date": "2026-12-04",
+      "primary_title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43139048/",
+        "https://clinicaltrials.gov/study/NCT06927986"
+      ],
+      "reason": "Interim primary report and registry identity available; full protocol/supplement, safety/discontinuation and follow-up maturity reconciliation required.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "optitrop-breast03",
+      "trial": "OptiTROP-Breast03",
+      "site": "Triple-negative breast cancer",
+      "setting": "Unresectable recurrent/metastatic; PD-L1 CPS<10 or prior early-stage ICI",
+      "doi": "10.1056/NEJMoa2611997",
+      "pmid": "43158512",
+      "registry": "NCT06279364",
+      "date": "2026-12-09",
+      "primary_title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364"
+      ],
+      "reason": "Primary publication, protocol and appendix are available; complete data extraction, safety/QoL and duplicate scan remain.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "magnetismm-32",
+      "trial": "MagnetisMM-32",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory after anti-CD38 therapy and lenalidomide",
+      "doi": "10.1056/NEJMoa2613294",
+      "pmid": "43190629",
+      "registry": "NCT06152575",
+      "date": "2026-12-15",
+      "primary_title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294",
+        "https://pubmed.ncbi.nlm.nih.gov/43190629/",
+        "https://clinicaltrials.gov/study/NCT06152575"
+      ],
+      "reason": "Primary phase III interim report and registry identity available; full protocol/appendix, safety/exposure/discontinuation and PRO extraction required.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "excaliber-rrmm",
+      "trial": "EXCALIBER-RRMM",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory",
+      "doi": "10.1016/S1470-2045(26)00450-X",
+      "followup_doi": "10.1016/S0140-6736(26)02411-6",
+      "pmid": "43179928",
+      "registry": "NCT04975997",
+      "date": "2026-12-12",
+      "primary_title": "Iberdomide plus daratumumab and dexamethasone versus daratumumab, bortezomib, and dexamethasone in patients with relapsed or refractory multiple myeloma (EXCALIBER-RRMM): an open-label, randomised, controlled, phase 3 trial",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42790445/",
+        "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+        "https://clinicaltrials.gov/study/NCT04975997"
+      ],
+      "reason": "Treat November primary report and December updated MRD/PFS paper as one underlying study; full supplement/protocol and exposure/safety reconciliation required.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    },
+    {
+      "id": "masterplan",
+      "trial": "MASTERPLAN",
+      "site": "Pancreatic adenocarcinoma",
+      "setting": "High-risk localized; perioperative",
+      "doi": "10.1016/S1470-2045(26)00532-2",
+      "pmid": "42914998",
+      "registry": "not yet independently verified",
+      "date": "2026-10-23",
+      "primary_title": "Perioperative chemotherapy and stereotactic body radiotherapy versus perioperative chemotherapy alone in patients with high-risk, localised pancreatic cancer (MASTERPLAN): an open-label, phase 2, multicentre, randomised trial of the Australasian Gastro-Intestinal Trials Group",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42914998/",
+        "https://doi.org/10.1016/S1470-2045(26)00532-2"
+      ],
+      "reason": "Primary publication identified but registry identifier and full protocol/supplement data not independently reconciled; hold pending identity completion.",
+      "disposition": "held",
+      "duplicate_check": "No exact DOI/registry match in live roster or archive; no matching canonical page path; current/previous ToD checked; historical daily-evidence files not fully swept"
+    }
+  ],
+  "deferred_negative": [
+    {
+      "trial_id": "lagoon",
+      "trial": "LAGOON",
+      "site": "Relapsed small-cell lung cancer",
+      "setting": "Second-line after one platinum-containing line",
+      "phase": "III",
+      "design": "Open-label, randomized, three-arm phase III",
+      "primary_title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial",
+      "primary_doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "registry_id": "NCT05153239",
+      "reason": "Primary OS endpoint not met. Median OS 8.7 months (lurbinectedin; n=240), 10.9 months (lurbinectedin+irinotecan; n=242), 10.7 months (control; n=242); HR 1.190 (95% CI 0.959–1.476; P=.1127) and HR 0.902 (0.729–1.116; P=.3414), respectively. Grade ≥3 treatment-related AEs 35.0%, 62.6%, 64.4%.",
+      "action": "Retain as negative/contrary phase III evidence; do not add as a positive standard-of-care trial page. Link it in SCLC guideline mapping if relevant.",
+      "primary_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+        "https://clinicaltrials.gov/study/NCT05153239",
+        "https://pubmed.ncbi.nlm.nih.gov/42955021/"
+      ],
+      "status": "deferred_negative",
+      "canonical_page_required": false,
+      "last_reviewed_on": "2026-12-24"
+    },
+    {
+      "trial_id": "revol858r",
+      "trial": "REVOL858R",
+      "site": "EGFR L858R-mutated advanced NSCLC",
+      "setting": "First-line",
+      "phase": "III",
+      "design": "Multicentre, open-label, randomized phase III",
+      "primary_title": "Erlotinib plus ramucirumab versus osimertinib in untreated patients with EGFR L858R-mutated advanced non-small-cell lung cancer (REVOL858R): a multicentre, open-label, randomised phase 3 trial",
+      "primary_doi": "10.1016/S2213-2600(26)00321-8",
+      "pmid": "43126165",
+      "registry_id": "jRCTs051200142",
+      "reason": "Sequential erlotinib/ramucirumab then osimertinib did not improve time to failure of strategy versus upfront osimertinib: 14.8 vs 16.6 months; HR 0.99 (95% CI 0.74–1.32), P=.72. Grade ≥3 AEs 44.4% vs 72.2%; three vs one treatment-related grade 5 events. Results do not support the sequential strategy.",
+      "action": "Retain as contrary evidence against the sequential first-generation EGFR-TKI strategy; do not promote as a positive new trial page.",
+      "primary_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43126165/",
+        "https://clinicaltrials.gov/study/NCT?",
+        "https://www.jRCTs051200142"
+      ],
+      "status": "deferred_negative",
+      "canonical_page_required": false,
+      "last_reviewed_on": "2026-12-24"
+    }
+  ],
+  "discovery_sources": [
+    "PubMed",
+    "NEJM",
+    "The Lancet",
+    "Annals of Oncology",
+    "ClinicalTrials.gov",
+    "EU Clinical Trials Register",
+    "jRCT",
+    "ASH meeting program"
+  ],
+  "duplicate_summary": {
+    "new_literature_leads": 10,
+    "exact_main_roster_or_archive_matches": 0,
+    "canonical_page_path_matches": 0,
+    "current_previous_tod_matches": 0,
+    "historical_daily_evidence_sweep": "incomplete",
+    "final_new_unique_count": "not yet certified",
+    "held": 8,
+    "deferred_negative": 2
+  },
+  "nccn": {
+    "guidelines_reviewed": 0,
+    "exact_mappings": 0,
+    "status": "not verified — official NCCN site search returned no results; no guideline/version/section/reference/category claimed."
+  },
+  "repair_audit": {
+    "existing_canonical_pages_individually_source_audited": 0,
+    "repairs_made": 0,
+    "repair_queue_open": 167,
+    "resolved": 80,
+    "stale_roster_audit": "486 distinct roster IDs; embedded audit.total_unique_trials remains 469 and last_quality_check 2026-11-14; discrepancy retained for full clinical audit.",
+    "full_clinical_audit_complete": false
+  },
+  "daily_chat_harvest": {
+    "cycle": "morning; daily harvest scheduled for evening",
+    "accessible_context_reviewed": "available recent conversation context for 2026-12-24",
+    "identifiable_trials": 0,
+    "uploads": 0
+  },
+  "qa": {
+    "doi_title": "candidate-level primary title matched PubMed/publisher metadata where available; final automated DOI-title cache/resolve check not run",
+    "registry": "verified for 9 leads; MASTERPLAN registry remains unverified",
+    "efficacy_safety_qol": "abstract-level review only for new leads; supplement/protocol extraction pending",
+    "nnt_nnh": "no new NNT/NNH claims made",
+    "visualization": "no pages authored or browser-tested",
+    "strict_release_validator": "not run; batch not release-ready",
+    "pr": "not opened",
+    "merge": "not performed",
+    "deployment": "no new deployment claimed"
+  },
+  "sources": [
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+    "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+    "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+    "https://pubmed.ncbi.nlm.nih.gov/43139048/",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2611997",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294",
+    "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+    "https://pubmed.ncbi.nlm.nih.gov/42914998/",
+    "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+    "https://pubmed.ncbi.nlm.nih.gov/43126165/"
+  ],
+  "next_actions": [
+    "Finish supplement/protocol extraction and page correction for all ten backlog slot-4 candidates.",
+    "Complete historical daily-evidence and alias duplicate sweep for the ten new literature leads.",
+    "Review new leads against disease-site rotation; retain LAGOON and REVOL858R in deferred-negative queue.",
+    "Complete exact NCCN mapping only when an accessible official source is available.",
+    "Run browser QA and strict validator only after exactly ten studies are fully release-ready."
+  ]
+}
