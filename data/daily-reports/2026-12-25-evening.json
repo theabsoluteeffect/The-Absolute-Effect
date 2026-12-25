@@ -1,0 +1,248 @@
+{
+  "run_date": "2026-12-25",
+  "cycle": "evening",
+  "timezone": "Asia/Kolkata",
+  "repository": {
+    "branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-25-pm"
+  },
+  "backlog": {
+    "source_branch": "atlas-batch/2026-11-27-am",
+    "total_candidates": 30,
+    "processed_candidates": 30,
+    "published_candidates": 8,
+    "held_candidates": 22,
+    "next_slot": 4,
+    "candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ]
+  },
+  "preflight": {
+    "retrieved": [
+      "data/master-trial-roster.json",
+      "evidence/index.html",
+      "data/trial-archive.json",
+      "data/repair-queue.json",
+      "data/nccn-coverage-ledger.json",
+      "data/review-queue.json"
+    ],
+    "missing": [
+      "data/deferred-negative-queue.json",
+      "data/daily-reports/2026-12-25-morning.json"
+    ],
+    "recursive_tree": "not retrieved through available GitHub action",
+    "current_previous_tod": "not independently fetched",
+    "historical_daily_evidence_sweep": "not completed"
+  },
+  "repository_metrics": {
+    "roster_records": 486,
+    "roster_embedded_audit_unique_count": 469,
+    "archive_records": 17,
+    "last_quality_check": "2026-11-14",
+    "repair_queue_open": 183,
+    "repair_queue_resolved": 80
+  },
+  "candidate_dispositions": [
+    {
+      "trial_id": "chlorophyllin-tnt",
+      "trial": "Chlorophyllin TNT toxicity prevention",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry_id": "NCT05856305",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "The full JAMA Oncology article is now retrieved and confirms 76 randomized and 73 treated/primary-analysis patients, acute toxicity ascertainment from treatment initiation through 3 months after treatment completion, no grade 4 toxicities, and no PRO. Supplement 1 (protocol) and Supplement 2 (eTables 1–2) are identified but have not yet been independently inspected. The staged page also has a false current-ToD label and incomplete citation metadata.",
+      "next_action": "Inspect Supplement 1 and Supplement 2; correct the 76-randomized/73-treated denominators, toxicity window, exploratory 1-year DFS/OS, three non-treatment-related discontinuations and two deaths; remove the ToD label; add citation metadata; browser-QA."
+    },
+    {
+      "trial_id": "immunoprism",
+      "trial": "ImmunoPRISM",
+      "doi": "10.1038/s41591-026-04642-w",
+      "pmid": "42728379",
+      "registry_id": "NCT05469893",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary full text, DOI/title and registry verified; supplement protocol/amendments and complete grade 3–5 tables remain to be reconciled, then page metadata and browser QA.",
+      "next_action": "Inspect supplementary protocol/amendments and complete AE tables; correct exact citation-title/og:url metadata; browser-QA the rendered page."
+    },
+    {
+      "trial_id": "nivolumab-btmb-basket",
+      "trial": "Nivolumab ctDNA/bTMB basket study",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "pmid": "42854587",
+      "registry_id": "UMIN000033182",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary full text, exact DOI/title and UMIN registry are verified; supplement-level discontinuation/event tables and browser-QA remain outstanding.",
+      "next_action": "Inspect linked supplement/protocol history and treatment-discontinuation tables; correct citation metadata and browser-QA the page."
+    },
+    {
+      "trial_id": "sunmo",
+      "trial": "SUNMO",
+      "doi": "10.1200/JCO-25-01957",
+      "pmid": "41037766",
+      "registry_id": "NCT05171647",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary JCO efficacy/safety and 2026 PRO evidence are reconciled. Hold remains for page correction, structured 12-month PFS absolute_effect/NNT pictogram, remaining supplement checks and browser QA.",
+      "next_action": "Correct page grade ≥3 safety values, add structured 12-month PFS landmark NNT=4, attach PRO paper, complete supplement review and browser-QA."
+    },
+    {
+      "trial_id": "rosewood",
+      "trial": "ROSEWOOD",
+      "doi": "10.1200/JCO.23.00775",
+      "pmid": "37506346",
+      "registry_id": "NCT03332017",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary JCO publication, registry and the 3 November 2026 final analysis are verified. The final analysis is a follow-up of the same underlying trial, not a new trial/page. Full primary supplement grade 3–5, dose-modification and discontinuation tables remain unextracted; no dedicated PRO publication was identified in this pass.",
+      "next_action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA."
+    },
+    {
+      "trial_id": "panova-3",
+      "trial": "PANOVA-3",
+      "doi": "10.1200/JCO-25-00746",
+      "pmid": "40448572",
+      "registry_id": "NCT03377491",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary JCO article, ClinicalTrials.gov record and a prespecified 2026 JAMA Network Open PRO analysis are verified. The 2026 PRO paper resolves the earlier QoL-source uncertainty. A valid 12-month OS landmark difference (68.1% versus 60.2%) supports a descriptive landmark survival NNT of 13. The page has not yet been updated with the PRO paper or structured absolute-effect record; complete device/safety supplement and browser QA remain outstanding.",
+      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (7.9 percentage points; NNT 13); retain the correct separation of OS HR 0.82/p=.039 and PFS HR 0.85/p=.137; inspect full device-related AE/discontinuation tables and browser-QA."
+    },
+    {
+      "trial_id": "paradigm",
+      "trial": "PARADIGM",
+      "doi": "10.1001/jama.2023.4428",
+      "pmid": "37071094",
+      "registry_id": "NCT02394795",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary JAMA publication, DOI/PMID and NCT02394795 verified; efficacy and headline grade ≥3 AE/treatment-related death data are confirmed. Full supplementary event-level safety, dose intensity and discontinuation tables remain unextracted; no validated PRO publication identified in this pass.",
+      "next_action": "Retrieve JAMA Supplement 3 and protocol; reconcile all-cause versus treatment-related AE denominators, dose intensity and discontinuation; document QoL as not reported only after full publication/supplement review; browser-QA."
+    },
+    {
+      "trial_id": "gog-240",
+      "trial": "GOG-240",
+      "doi": "10.1056/NEJMoa1309748",
+      "pmid": "24552320",
+      "registry_id": "NCT00803062",
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Primary NEJM article, final Lancet analysis, QoL publication and NCT00803062 verified. Exact historical NCCN Insights and current ESMO 2026 cervical guideline references are now mapped. Full NEJM supplement and four-arm grade 3–5/discontinuation tables still need extraction and page update.",
+      "next_action": "Update the page with the final OS analysis, FACT-Cx PRO results and exact NCCN/ESMO provenance; inspect the complete NEJM supplement and protocol for arm-level safety/discontinuation; browser-QA."
+    },
+    {
+      "trial_id": "empower-cervical-1",
+      "trial": "empower-cervical-1",
+      "doi": null,
+      "pmid": null,
+      "registry_id": null,
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Candidate record not found in current review-queue items; source identity and completeness require revalidation",
+      "next_action": "Recover source page and complete primary/supplement/protocol and registry reconciliation."
+    },
+    {
+      "trial_id": "innovativ-301",
+      "trial": "innovativ-301",
+      "doi": null,
+      "pmid": null,
+      "registry_id": null,
+      "existing_match": "review-queue identity reconciliation says no canonical roster/page/archive/ToD match; full recursive tree and daily-evidence reconciliation not independently repeated this run",
+      "disposition": "held",
+      "hold_reason": "Candidate record not found in current review-queue items; source identity and completeness require revalidation",
+      "next_action": "Recover source page and complete primary/supplement/protocol and registry reconciliation."
+    }
+  ],
+  "counts": {
+    "screened_for_new_release": 0,
+    "existing_backlog_candidates_reaudited_from_persistent_queue": 10,
+    "duplicates_confirmed": 0,
+    "new_unique_confirmed": 0,
+    "held": 10,
+    "published": 0
+  },
+  "discovery": {
+    "sources": "Fresh PubMed and authoritative oncology literature search across haematology, thoracic, breast and GI oncology.",
+    "leads": [
+      {
+        "study": "HERTHENA-Lung02",
+        "pmid": "43211985",
+        "doi": "10.1016/j.annonc.2026.12.005",
+        "publication_date": "2026-12-18",
+        "status": "discovery lead; full registry/duplicate and supplement review pending"
+      },
+      {
+        "study": "CELESTIMO",
+        "pmid": "43192597",
+        "doi": "10.1016/S0140-6736(26)02364-0",
+        "publication_date": "2026-12-15",
+        "status": "discovery lead; full registry/duplicate and supplement review pending"
+      },
+      {
+        "study": "CAPRI-3",
+        "pmid": "43141778",
+        "doi": "10.1016/j.esmogo.2026.100456",
+        "publication_date": "2026-11-26",
+        "status": "discovery lead; full registry/duplicate and supplement review pending"
+      },
+      {
+        "study": "REVOL858R",
+        "pmid": "43126165",
+        "doi": "10.1016/S2213-2600(26)00321-8",
+        "publication_date": "2026-12-02",
+        "status": "negative/contrary evidence lead; full guideline mapping pending"
+      },
+      {
+        "study": "OptiTROP-Breast03",
+        "pmid": "43158512",
+        "doi": "10.1056/NEJMoa2611997",
+        "publication_date": "2026-12-09",
+        "status": "discovery lead; full registry/duplicate and supplement review pending"
+      },
+      {
+        "study": "LAGOON",
+        "pmid": "43143305",
+        "doi": "10.1016/j.jtho.2026.106248",
+        "publication_date": "2026-12-05",
+        "status": "negative/contrary evidence lead; full guideline mapping pending"
+      },
+      {
+        "study": "Elranatamab after anti-CD38 therapy",
+        "pmid": "43190629",
+        "doi": "10.1056/NEJMoa2613294",
+        "publication_date": "2026-12-15",
+        "status": "discovery lead; full registry/duplicate and supplement review pending"
+      }
+    ]
+  },
+  "nccn": {
+    "status": "not reviewed successfully",
+    "official_search": "No results returned for site:nccn.org guidelines insights 2026; no citation provenance inferred",
+    "follow_up": "Keep NCCN guideline freshness and citation-to-trial mapping open."
+  },
+  "qa": {
+    "pages_individually_audited": 0,
+    "repairs_made": 0,
+    "nnt_nnh_visualization_qa": "not performed for candidate pages; existing queue identifies required SUNMO/PANOVA-3 corrections",
+    "strict_validator": "not run",
+    "browser_qa": "not run",
+    "pr": "not opened",
+    "merge": "not performed",
+    "deployment": "not checked"
+  },
+  "chat_research_harvest": {
+    "status": "accessible same-day chat context did not expose a specifically named new clinical trial; 0 uploads; inaccessible chats not assumed reviewed"
+  },
+  "conclusion": "INCOMPLETE. No trial pages modified or uploaded. Ten candidates remain held. Full duplicate reconciliation, source supplements, browser QA and exact ten-case release gate remain incomplete."
+}
