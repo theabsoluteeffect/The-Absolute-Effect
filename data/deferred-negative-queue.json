@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-25T19:01:00+05:30",
+  "purpose": "Deferred negative/contrary evidence; not eligible for positive-evidence release without explicit clinical-context review.",
+  "items": [
+    {
+      "trial_id": "revol858r",
+      "trial": "REVOL858R",
+      "site": "EGFR L858R-mutated advanced NSCLC",
+      "primary_doi": "10.1016/S2213-2600(26)00321-8",
+      "pmid": "43126165",
+      "status": "deferred_pending_full_review",
+      "reason": "Recent randomized phase III publication identified; requires full primary endpoint and safety extraction plus current guideline context before characterizing as contrary evidence.",
+      "next_action": "Retrieve full paper/supplement and protocol; establish primary endpoint result, safety, registry identity and recommendation relevance.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126165/"
+    },
+    {
+      "trial_id": "lagoon",
+      "trial": "LAGOON",
+      "site": "Relapsed small-cell lung cancer",
+      "primary_doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "status": "deferred_pending_full_review",
+      "reason": "Recent phase III primary report identified; negative/superseded status not independently confirmed from full publication in this run.",
+      "next_action": "Extract primary endpoint, comparator arms, efficacy and grade 3-5 toxicity; map current guideline context before final contrary-evidence classification.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43143305/"
+    }
+  ],
+  "note": "Created because no deferred-negative-queue.json existed on main. Items are provisional evidence-review leads, not definitive negative-trial classifications."
+}
