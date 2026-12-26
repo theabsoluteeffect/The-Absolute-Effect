@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-26-evening-atlas",
+  "run_timestamp": "2026-12-26T19:01:34+05:30",
+  "cycle": "evening",
+  "status": "INCOMPLETE — no trial release",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "work_branch": "atlas-batch/2026-12-26-pm",
+    "main_modified": false
+  },
+  "preflight": {
+    "recursive_tree_entries": 1228,
+    "trial_html_files": 1095,
+    "roster_entries": 486,
+    "roster_embedded_unique_trial_audit": 469,
+    "archive_records": 17,
+    "repair_queue_open": 175,
+    "repair_queue_resolved": 80,
+    "repair_queue_updated_at": "2026-12-02T19:31:04+05:30",
+    "evidence_index_retrieved": true,
+    "full_tree_retrieved": true,
+    "full_clinical_audit": "not completed",
+    "reconciliation": "Main roster audit count 469 differs from 486 roster records. Current/previous ToD records both dated 2026-12-02; require investigation. Existing 26-Dec AM run report and daily-evidence reviewed. PR #12 remains open/unmerged and non-mergeable; it concerns 7-Dec ToD metadata, not this batch."
+  },
+  "backlog": {
+    "source_branch": "atlas-batch/2026-11-27-am",
+    "slot": 4,
+    "target": 10,
+    "previously_reported_held": 10,
+    "source_page_drafts_found": 8,
+    "source_page_drafts_absent": 2,
+    "fully_verified_for_release": 0,
+    "published": 0,
+    "disposition": "all ten remain held; no candidate promoted. Eight draft pages inspected for existence/head only; no full page/primary/supplement QA completed this run.",
+    "present_pages": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240"
+    ],
+    "absent_pages": [
+      "empower-cervical-1",
+      "innova-tv-301"
+    ],
+    "note": "The 26-Dec AM run's report remains the latest full slot-4 candidate ledger; this evening pass did not complete supplement-level review. The ten-candidate slot is not release-ready."
+  },
+  "candidate_dispositions": [
+    {
+      "id": "optitrop-breast03",
+      "trial": "OptiTROP-Breast03",
+      "site": "TNBC",
+      "setting": "first-line unresectable recurrent/metastatic",
+      "doi": "10.1056/NEJMoa2611997",
+      "pmid": null,
+      "registry": "NCT06279364",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "new unique candidate — held",
+      "reason": "NEJM primary article identified; full article/protocol/supplement extraction, exact registry history, denominator-level outcomes, grade 3–5 toxicity, QoL and page QA not completed.",
+      "sources": [
+        "https://www.nejm.org/doi/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364"
+      ]
+    },
+    {
+      "id": "celestimo",
+      "trial": "CELESTIMO",
+      "site": "Follicular lymphoma",
+      "setting": "relapsed/refractory",
+      "doi": "10.1016/S0140-6736(26)02364-0",
+      "pmid": "43192597",
+      "registry": "NCT04712097",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "new unique candidate — held",
+      "reason": "Lancet primary publication and registry identified; full supplement/protocol, arm-level safety/discontinuation, QoL and full clinical extraction/page QA not completed.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+        "https://clinicaltrials.gov/study/NCT04712097"
+      ]
+    },
+    {
+      "id": "excaliber-rrmm",
+      "trial": "EXCALIBER-RRMM",
+      "site": "Multiple myeloma",
+      "setting": "relapsed/refractory after 1–2 prior lines",
+      "doi": "10.1016/S0140-6736(26)02411-6",
+      "pmid": "43179928",
+      "registry": "NCT04975997",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "new unique candidate — held",
+      "reason": "New Lancet PFS/updated MRD analysis identified; reconcile with prior Lancet Oncology primary report as one underlying trial; full article/supplement, primary endpoint hierarchy, arm-level safety and duplicate alias review pending.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+        "https://pubmed.ncbi.nlm.nih.gov/42790445/",
+        "https://clinicaltrials.gov/study/NCT04975997"
+      ]
+    },
+    {
+      "id": "epcore-dlbcl-4",
+      "trial": "EPCORE DLBCL-4",
+      "site": "DLBCL / LBCL",
+      "setting": "R/R after ≥1 prior line; ASCT/CAR-T ineligible",
+      "doi": null,
+      "pmid": null,
+      "registry": "NCT06508658",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "held — conference abstract only",
+      "reason": "ASH 2026 abstract and sponsor release identified; peer-reviewed full primary paper not identified in this pass. Verify ASH abstract denominators, data cutoff, efficacy/safety tables and registry record before page authoring.",
+      "sources": [
+        "https://ashpublications.org/blood/article/148/Supplement%201/919/580169/Epcoritamab-plus-lenalidomide-E-Len-compared-to",
+        "https://clinicaltrials.gov/study/NCT06508658"
+      ]
+    }
+  ],
+  "counts": {
+    "new_candidates_screened": 4,
+    "provisional_new_unique": 4,
+    "duplicates_excluded": 0,
+    "held": 4,
+    "rejected": 0,
+    "verified_for_release": 0,
+    "published": 0,
+    "backlog_candidates_reaudited": 10,
+    "backlog_release_ready": 0
+  },
+  "chat_research_harvest": {
+    "date": "2026-12-26",
+    "accessible_context_reviewed": "Recent conversation context available in this run; no named oncology clinical trial/study was explicitly searched or discussed on 26 December. Generic TNBC guideline-management discussion is not sufficient to attribute a named study.",
+    "identifiable_studies": [],
+    "eligible_new_uploads": 0
+  },
+  "nccn": {
+    "source_status": "official full guideline/reference list not retrieved during this run",
+    "guideline_subsets_mined": 0,
+    "exact_citation_provenance_claimed": false,
+    "next_action": "Continue current NCCN guideline rotation and citation mapping; do not infer section/reference/category."
+  },
+  "repairs": {
+    "canonical_pages_manually_audited_against_primary_sources": 0,
+    "repairs": 0,
+    "repair_queue_open": 175,
+    "resolved": 80,
+    "guideline_freshness": "open"
+  },
+  "visualization_qa": {
+    "candidate_pages_browser_checked": 0,
+    "nnt_nnh_claims_approved": 0,
+    "notes": "No new NNT/NNH or chart values approved. No visual claims accepted without browser/source review."
+  },
+  "repository_changes": {
+    "trial_pages": 0,
+    "roster": 0,
+    "evidence_index": 0,
+    "archive": 0,
+    "trial_of_day": 0,
+    "repair_queue": 0,
+    "nccn_coverage_ledger": 0,
+    "daily_report_added": true,
+    "daily_evidence_added": true
+  },
+  "validation": {
+    "local_release_validator": "not run — no ten-case release-ready batch",
+    "pr_opened": false,
+    "pr_checks": "not run",
+    "merge": false,
+    "production_deployment": "not applicable"
+  },
+  "sources_checked": [
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/tree/main",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/master-trial-roster.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/repair-queue.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/nccn-coverage-ledger.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/trial-archive.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/evidence/index.html"
+  ],
+  "next_actions": [
+    "Complete supplement/protocol review for slot-4 candidates; resolve the two absent staged pages and confirm correct canonical identity before any release.",
+    "Reconcile all ten backlog candidates against current main roster, recursive page tree, archive, current/previous ToD and all daily-evidence records.",
+    "Independently verify the four new literature leads, including primary DOI/title, registry history, supplements and outcomes; attach EXCALIBER follow-up to the same study.",
+    "Resolve roster 486 versus embedded unique audit 469 and current/previous ToD dated 2 December.",
+    "Continue page-by-page clinical and dated guideline-freshness audit; do not close queue items based on static checks alone.",
+    "Do not open or merge a partial PR. A complete ten-study release batch is required."
+  ]
+}
