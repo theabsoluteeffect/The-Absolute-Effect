@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-26-morning-atlas",
+  "run_timestamp": "2026-12-26T08:03:14+05:30",
+  "cycle": "morning",
+  "status": "INCOMPLETE — no trial release; slot 4 remains held",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "work_branch": "atlas-batch/2026-12-26-am",
+    "main_modified": false
+  },
+  "preflight": {
+    "roster_entries": 486,
+    "roster_embedded_unique_trial_audit": 469,
+    "permanent_page_tree_files": 1095,
+    "recursive_tree_entries": 1228,
+    "tree_truncated": false,
+    "archive_records": 17,
+    "repair_queue_open": 175,
+    "resolved": 80,
+    "review_queue_backlog": {
+      "total": 30,
+      "published_from_original_backlog": 8,
+      "held": 22,
+      "next_slot": 4
+    },
+    "evidence_index_retrieved": true,
+    "current_tod_date": "2026-12-02",
+    "previous_tod_date": "2026-12-02",
+    "full_clinical_audit": "not completed",
+    "note": "The recursive Git tree was retrieved. A complete page-by-page clinical audit and full crosswalk of all daily-evidence/ToD records were not completed. Roster embedded audit (469) does not reconcile with 486 roster entries; treat as unresolved."
+  },
+  "backlog": {
+    "slot": 4,
+    "target": 10,
+    "candidates_reaudited_this_run": 0,
+    "existing_candidates_in_slot": 10,
+    "fully_verified_for_release": 0,
+    "published": 0,
+    "held": 10,
+    "duplicates_newly_confirmed": 0,
+    "unique_status": "provisional from prior queue; full current-main duplicate audit incomplete"
+  },
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry": "NCT05856305",
+      "disposition": "held — supplement/protocol and denominator/safety/QoL reconciliation pending"
+    },
+    {
+      "id": "immunoprism",
+      "doi": "10.1038/s41591-026-04642-w",
+      "pmid": "42728379",
+      "registry": "NCT05469893",
+      "disposition": "held — supplement amendments and full grade 3–5 safety pending"
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "pmid": "42854587",
+      "registry": "UMIN000033182",
+      "disposition": "held — supplement, discontinuation, cohort safety and registry chronology pending"
+    },
+    {
+      "id": "sunmo",
+      "doi": "10.1200/JCO-25-01957",
+      "pmid": "41037766",
+      "registry": "NCT05171647",
+      "disposition": "held — supplement safety/discontinuation, landmark verification and page QA pending"
+    },
+    {
+      "id": "rosewood",
+      "doi": "10.1200/JCO.23.00775; follow-up 10.1007/s11523-026-01268-3",
+      "pmid": "37506346; follow-up 42975620",
+      "registry": "NCT03332017",
+      "disposition": "held — final analysis verified and attached to same study; supplement/page/duplicate/browser QA pending"
+    },
+    {
+      "id": "panova-3",
+      "doi": "10.1200/JCO-25-00746",
+      "pmid": "40448572",
+      "registry": "NCT03377491",
+      "disposition": "held — supplement, PRO, dose/exposure and device-related safety/page QA pending"
+    },
+    {
+      "id": "paradigm",
+      "doi": "10.1001/jama.2023.4428",
+      "pmid": "37071094",
+      "registry": "NCT02394795",
+      "disposition": "held — supplement 3, denominators, dose intensity, discontinuation and QoL review pending"
+    },
+    {
+      "id": "gog-240",
+      "doi": "10.1056/NEJMoa1309748",
+      "pmid": "24552320",
+      "registry": "NCT00803062",
+      "disposition": "held — final OS/PRO and complete supplement safety/discontinuation/page QA pending"
+    },
+    {
+      "id": "empower-cervical-1",
+      "doi": "10.1016/j.ejca.2024.115146",
+      "pmid": "39798514",
+      "registry": "NCT03257267",
+      "disposition": "held — final OS paper identified; original publication/protocol consolidation and page QA pending"
+    },
+    {
+      "id": "innovativ-301",
+      "doi": "10.1056/NEJMoa2313811",
+      "pmid": "38959480",
+      "registry": "NCT04697628",
+      "disposition": "held — registry ID corrected; full safety/efficacy/QoL and page QA pending"
+    }
+  ],
+  "source_review": {
+    "newly_advanced_existing_candidate": [
+      "ROSEWOOD"
+    ],
+    "new_unique_candidates_screened": 0,
+    "findings": "ROSEWOOD 3 Nov 2026 final analysis checked against full PMC article and PubMed record. Median follow-up 34.6 months; ORR 70.3% vs 44.4%, RD 25.5 pp (95% CI 11.8–39.3; P=.0003); PFS HR 0.54 (95% CI 0.37–0.79; nominal P=.0012); OS HR 0.66 (95% CI 0.43–1.04; P=.0698); any grade ≥3 TEAEs 72.0% vs 47.9%; discontinuation due to TEAEs 21.7% vs 12.7%. Final analysis is follow-up of NCT03332017, not a new underlying study. Kept held pending supplement/page QA."
+  },
+  "nccn": {
+    "sources_checked": [
+      {
+        "title": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines in Oncology",
+        "doi": "10.6004/jnccn.2026.0055",
+        "pmid": "43165961",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165961/",
+        "scope": "CNS guideline publication identified; exact pathway citations/recommendation categories not extracted."
+      }
+    ],
+    "full_guideline_access": "not verified; exact section/reference mapping not performed",
+    "guideline_subsets_mined": 0
+  },
+  "repairs": {
+    "canonical_pages_manually_audited": 0,
+    "repairs": 0,
+    "repair_queue_open": 175,
+    "resolved": 80,
+    "clinical_freshness": "incomplete; existing dated-context items remain open"
+  },
+  "visualization_qa": {
+    "candidate_pages_checked": 0,
+    "nnt_nnh_approved": 0,
+    "notes": "No new pictogram or absolute-effect value approved. ROSEWOOD follow-up includes fixed 36-month OS rates but no NNT generated; primary release page has not been updated or browser checked."
+  },
+  "repository_changes": {
+    "review_queue_updated": true,
+    "changed_trial_pages": false,
+    "roster_index_archive_changed": false,
+    "daily_report_added": true,
+    "daily_evidence_added": true,
+    "deferred_negative_queue_created": true,
+    "nccn_ledger_changed": false
+  },
+  "validation": {
+    "local_release_validator": "not run — no complete 10-trial batch",
+    "pr_opened": false,
+    "pr_checks": "not run",
+    "merge": false,
+    "production_deployment": "not applicable"
+  },
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844747/",
+    "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+    "https://doi.org/10.1007/s11523-026-01268-3",
+    "https://clinicaltrials.gov/study/NCT03332017",
+    "https://pubmed.ncbi.nlm.nih.gov/43165961/",
+    "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/",
+    "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+    "https://clinicaltrials.gov/study/NCT04697628"
+  ],
+  "next_actions": [
+    "Complete primary JCO supplement extraction for ROSEWOOD, including grade 3–5 event-level data and dose modifications/discontinuation definitions.",
+    "Continue supplement/protocol extraction for remaining nine candidates; do not replace held candidates without definitive duplicate/rejection evidence.",
+    "Reconcile all 10 candidates against full page tree, roster, archive, ToD and daily evidence.",
+    "Resolve roster 486 versus embedded audit 469 discrepancy; complete actual page-level clinical and browser audit.",
+    "Do not open PR until exactly ten unique candidates pass the strict validator and all checks."
+  ]
+}
