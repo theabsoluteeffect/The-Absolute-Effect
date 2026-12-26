@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-26T08:03:14+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -853,8 +853,8 @@
       },
       "registry_id": "NCT03332017",
       "status": "held",
-      "hold_reason": "Primary JCO publication, registry and the 3 November 2026 final analysis are verified. The final analysis is a follow-up of the same underlying trial, not a new trial/page. Full primary supplement grade 3–5, dose-modification and discontinuation tables remain unextracted; no dedicated PRO publication was identified in this pass.",
-      "next_action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA.",
+      "hold_reason": "Follow-up paper and final efficacy/safety summary are now verified, but primary JCO supplement-level event details, page update, duplicate reconciliation against full current-main tree and browser QA remain incomplete. Keep held.",
+      "next_action": "Attach final-analysis outcomes and safety denominators to the existing canonical ROSEWOOD page without creating a new trial. Inspect the original JCO supplement for dose modifications, event-level grade 3–5 and treatment discontinuation definitions; review full bibliography for PRO; reconcile current main page/roster/archive/ToD; run browser QA.",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/rosewood/index.html",
       "source_verification": {
@@ -863,7 +863,8 @@
         "registry": "NCT03332017 verified",
         "primary_efficacy": "verified",
         "supplement_protocol": "not fully inspected",
-        "follow_up": "2026 final analysis verified"
+        "follow_up": "2026-11-03 final analysis independently checked against full PMC article; exact DOI 10.1007/s11523-026-01268-3, PMID 42975620, registry NCT03332017.",
+        "final_analysis_doi": "10.1007/s11523-026-01268-3 verified against exact publisher/PMC title; PMID 42975620."
       },
       "source_findings": {
         "design": "Randomized phase II study, 2:1; 217 patients (145 ZO, 72 O), R/R grade 1–3a FL after at least two prior systemic lines including anti-CD20 and alkylator.",
@@ -873,15 +874,16 @@
         "efficacy": "Primary analysis ORR 69% versus 46%; p=0.0012; CR 39% versus 19%; median PFS 28.0 versus 10.4 months (HR 0.50; 95% CI 0.33–0.75; p<0.001). Final analysis at median follow-up 34.6 months: ORR 70.3% versus 44.4%, risk difference 25.5 percentage points (95% CI 11.8–39.3; p=0.0003); CR 42.1% versus 19.4%; median DoR 32.9 versus 14.0 months; PFS 22.1 versus 10.3 months; OS HR 0.66 (95% CI 0.43–1.04), not statistically significant.",
         "toxicity": "Final analysis reports no new safety signals; full primary supplement required for complete grade 3–5 event and discontinuation tables.",
         "qol": "No dedicated validated PRO paper identified in this pass; do not infer absence without a full bibliography check.",
-        "nnt": "Not calculated from ORR without a fixed assessment horizon or from median survival."
+        "nnt": "Not calculated from ORR without a fixed assessment horizon or from median survival.",
+        "final_analysis": "At median follow-up 34.6 months: ORR 70.3% vs 44.4%, risk difference 25.5 pp (95% CI 11.8–39.3; P=.0003); CR 42.1% vs 19.4%; median DoR 32.9 vs 14.0 months; median PFS 22.1 vs 10.3 months, HR 0.54 (95% CI 0.37–0.79; nominal P=.0012); median TTNT 51.7 vs 12.1 months, HR 0.37 (95% CI 0.25–0.55; nominal P<.0001); OS HR 0.66 (95% CI 0.43–1.04; P=.0698), 36-month OS 66.7% vs 56.3%. Any grade ≥3 TEAEs 72.0% vs 47.9%; serious TEAEs 52.4% vs 31.0%; TEAEs leading to discontinuation 21.7% vs 12.7%; TEAEs leading to death 10.5% vs 9.9%; grade ≥3 pneumonia 14.7% vs 4.2%. Median exposure 12.4 vs 6.5 months. Cross-over adjusted OS HRs are exploratory and must be labelled as such."
       },
-      "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_on": "2026-12-26",
+      "last_reviewed_cycle": "morning",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "existing underlying ROSEWOOD study; follow-up publication attached; held; not uploaded"
     },
     {
       "trial_id": "panova-3",
@@ -1803,6 +1805,14 @@
       "staged_for_PR": 10,
       "published_to_main": 0,
       "branch": "atlas-batch/2026-12-02-pm"
+    },
+    {
+      "date": "2026-12-26",
+      "cycle": "morning",
+      "branch": "atlas-batch/2026-12-26-am",
+      "trial_id": "rosewood",
+      "status": "follow_up_source_review_advanced_but_held",
+      "note": "Verified final analysis full-text and detailed efficacy/safety results; no new trial page authored or released."
     }
   ],
   "notes": [
