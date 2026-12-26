@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "cycle": "evening",
+  "run_id": "2026-12-26-evening-atlas",
+  "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2026-12-26-pm",
+  "backlog_slot": {
+    "slot": 4,
+    "target": 10,
+    "held": 10,
+    "published": 0
+  },
+  "screened_new_candidates": 4,
+  "candidate_dispositions": [
+    {
+      "id": "optitrop-breast03",
+      "trial": "OptiTROP-Breast03",
+      "site": "TNBC",
+      "setting": "first-line unresectable recurrent/metastatic",
+      "doi": "10.1056/NEJMoa2611997",
+      "pmid": null,
+      "registry": "NCT06279364",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "new unique candidate — held",
+      "reason": "NEJM primary article identified; full article/protocol/supplement extraction, exact registry history, denominator-level outcomes, grade 3–5 toxicity, QoL and page QA not completed.",
+      "sources": [
+        "https://www.nejm.org/doi/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364"
+      ]
+    },
+    {
+      "id": "celestimo",
+      "trial": "CELESTIMO",
+      "site": "Follicular lymphoma",
+      "setting": "relapsed/refractory",
+      "doi": "10.1016/S0140-6736(26)02364-0",
+      "pmid": "43192597",
+      "registry": "NCT04712097",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "new unique candidate — held",
+      "reason": "Lancet primary publication and registry identified; full supplement/protocol, arm-level safety/discontinuation, QoL and full clinical extraction/page QA not completed.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+        "https://clinicaltrials.gov/study/NCT04712097"
+      ]
+    },
+    {
+      "id": "excaliber-rrmm",
+      "trial": "EXCALIBER-RRMM",
+      "site": "Multiple myeloma",
+      "setting": "relapsed/refractory after 1–2 prior lines",
+      "doi": "10.1016/S0140-6736(26)02411-6",
+      "pmid": "43179928",
+      "registry": "NCT04975997",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "new unique candidate — held",
+      "reason": "New Lancet PFS/updated MRD analysis identified; reconcile with prior Lancet Oncology primary report as one underlying trial; full article/supplement, primary endpoint hierarchy, arm-level safety and duplicate alias review pending.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+        "https://pubmed.ncbi.nlm.nih.gov/42790445/",
+        "https://clinicaltrials.gov/study/NCT04975997"
+      ]
+    },
+    {
+      "id": "epcore-dlbcl-4",
+      "trial": "EPCORE DLBCL-4",
+      "site": "DLBCL / LBCL",
+      "setting": "R/R after ≥1 prior line; ASCT/CAR-T ineligible",
+      "doi": null,
+      "pmid": null,
+      "registry": "NCT06508658",
+      "main_roster_match": false,
+      "main_page_match": false,
+      "disposition": "held — conference abstract only",
+      "reason": "ASH 2026 abstract and sponsor release identified; peer-reviewed full primary paper not identified in this pass. Verify ASH abstract denominators, data cutoff, efficacy/safety tables and registry record before page authoring.",
+      "sources": [
+        "https://ashpublications.org/blood/article/148/Supplement%201/919/580169/Epcoritamab-plus-lenalidomide-E-Len-compared-to",
+        "https://clinicaltrials.gov/study/NCT06508658"
+      ]
+    }
+  ],
+  "chat_research_harvest": {
+    "date": "2026-12-26",
+    "accessible_context_reviewed": "Recent conversation context available in this run; no named oncology clinical trial/study was explicitly searched or discussed on 26 December. Generic TNBC guideline-management discussion is not sufficient to attribute a named study.",
+    "identifiable_studies": [],
+    "eligible_new_uploads": 0
+  },
+  "sources": [
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/tree/main",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/master-trial-roster.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/repair-queue.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/nccn-coverage-ledger.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/data/trial-archive.json",
+    "https://github.com/theabsoluteeffect/The-Absolute-Effect/blob/main/evidence/index.html"
+  ],
+  "uploads": 0
+}
