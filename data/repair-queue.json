@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-27T19:03:46+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -4235,6 +4235,23 @@
       "issues_closed": 0,
       "note": "No trial page, roster, index or archive entry changed; full 460-page clinical audit remains incomplete.",
       "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
+    },
+    {
+      "date": "2026-12-27",
+      "cycle": "evening",
+      "branch": "atlas-batch/2026-12-27-pm",
+      "scope": "Backlog slot 4 review and main-branch structural reconciliation",
+      "result": "partial",
+      "canonical_pages_independently_clinically_audited": 0,
+      "backlog_drafts_metadata_checked": 10,
+      "repairs": 0,
+      "items_closed": 0,
+      "open_items": 175,
+      "notes": [
+        "All ten slot-4 draft pages exist on the historical backlog branch atlas-batch/2026-11-27-am; none is on main.",
+        "Main has 486 unique roster records and 480 canonical trial-page index files; normalized roster path reconciliation resolves all roster paths, with one extra redirect-only ROSEL wrapper.",
+        "No clinical repair or visual QA item was closed."
+      ]
     }
   ],
   "previous_partial_runs": [
@@ -4316,22 +4333,19 @@
     "pages_published": 0,
     "notes": "Second 10-candidate remediation slot. Primary identities and key efficacy/follow-up evidence were checked; exact cervical guideline references and several secondary publications were verified. All ten remain held pending supplement/protocol reconciliation, page updates and browser QA. Strict local release validator was not run because a network-enabled local checkout was unavailable."
   },
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-27T19:03:46+05:30",
   "last_run": {
-    "date": "2026-12-02",
-    "cycle": "morning",
-    "branch": "atlas-batch/2026-12-02-am",
-    "screened_new": 0,
-    "reaudited": 10,
-    "new_unique": 0,
-    "held": 10,
-    "published": 0,
-    "repairs_closed": 0,
-    "validator_patch_staged": true,
-    "local_validator": "blocked — no network-enabled local checkout",
-    "main_unchanged": true,
-    "local_helper_tests": "6/6 passed locally with Node 22.16.0",
-    "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
+    "date": "2026-12-27",
+    "cycle": "evening",
+    "branch": "atlas-batch/2026-12-27-pm",
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "canonical_pages_independently_clinically_audited": 0,
+    "source_pages_metadata_checked": 10,
+    "repairs_made": 0,
+    "open_items": 175,
+    "resolved_items": 80,
+    "items_closed": 0,
+    "note": "No flagged item closed. Full manual page-by-page source audit and browser-rendered visual QA remain incomplete."
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
