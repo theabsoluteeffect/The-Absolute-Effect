@@ -199,12 +199,20 @@
     "merged": false,
     "main_commit_unchanged": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
     "production_deployment_verified": false,
-    "uploaded_count": 0
+    "uploaded_count": 0,
+    "branch_latest_commit": "8b7d272ae4a2642c76833dca5bc981fed520d91f",
+    "reason": "No PR opened: no trial page additions; ten-candidate slot is not release-ready and the strict ten-study release gate must not be bypassed."
   },
   "next_actions": [
     "Retrieve all protocols and supplements.",
     "Verify exact DOI-to-title metadata, especially abstract DOI identifiers.",
     "Reconcile grade 3–5 safety, discontinuation, treatment exposure and QoL.",
     "Complete duplicate reconciliation against full roster/page/archive/ToD history before authoring."
-  ]
+  ],
+  "review_queue": {
+    "main_items_before": "read",
+    "new_held_candidates_added": 10,
+    "total_items_on_branch": 42,
+    "duplicate_reconciliation": "explicitly pending; no candidate marked duplicate or publication-ready"
+  }
 }
