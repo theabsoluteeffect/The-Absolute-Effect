@@ -4254,6 +4254,39 @@
       "summary_resolved_count_before": 80,
       "full_clinical_audit_complete": false,
       "note": "Structural preflight only. Repair queue array count is 175 open/80 resolved while summary metadata says 167 open/80 resolved; discrepancy recorded and not bulk-reconciled. Clinical page-by-page audit not performed."
+    },
+    {
+      "run_date": "2026-12-28",
+      "run_id": "2026-12-28-am-backlog-draft-inspection",
+      "cycle": "morning",
+      "branch": "atlas-batch/2026-12-28-am",
+      "backlog_branch": "atlas-batch/2026-11-27-am",
+      "backlog_candidates": 10,
+      "staged_html_pages_found": 8,
+      "staged_html_pages_missing": 2,
+      "staged_pages_inspected": 8,
+      "css_bar_chart_markup_present": 8,
+      "browser_rendered": 0,
+      "structured_absolute_effect_pages": 1,
+      "structured_absolute_effect_records": 2,
+      "nnt_pictograms": 2,
+      "nnt_arithmetic_checks": {
+        "grade2": {
+          "benefit_pp": 29.6,
+          "nnt": 4,
+          "pass": true
+        },
+        "grade3": {
+          "benefit_pp": 25.8,
+          "nnt": 4,
+          "pass": true
+        }
+      },
+      "other_seven_pages": "No NNT/NNH pictogram markup or structured absolute_effect; text states no NNT or not applicable.",
+      "clinical_source_reconciliation_complete": false,
+      "canonical_main_pages_modified": 0,
+      "queue_items_closed": 0,
+      "note": "This is draft HTML structural review only. No browser rendering and no complete primary-source/supplement clinical QA. Two candidate HTML paths are absent from the backlog branch."
     }
   ],
   "previous_partial_runs": [
