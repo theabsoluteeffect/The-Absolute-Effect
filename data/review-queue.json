@@ -2008,8 +2008,12 @@
         "archive_match": [],
         "current_or_previous_tod_match": [],
         "same_underlying_study_as_existing": false,
-        "prior_daily_evidence_matches": [],
-        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-11-15-morning.json",
+          "data/daily-evidence-2026-11-15-evening.json",
+          "data/daily-evidence-2026-11-17-evening.json"
+        ],
+        "disposition": "previously screened/carry-forward; not a fresh candidate in the 2026-12-28 run; no canonical page match"
       },
       "last_reviewed_on": "2026-12-28",
       "source_review_progress": {
@@ -2020,7 +2024,7 @@
           "https://doi.org/10.1016/S0140-6736(26)02411-6",
           "https://clinicaltrials.gov/study/NCT04975997"
         ],
-        "findings": "PubMed primary Lancet report confirms NCT04975997, DOI 10.1016/S0140-6736(26)02411-6, PMID 43179928. Phase III, 800 randomized in confirmatory PFS analysis; 1–2 prior lines; median follow-up 23.0 months; median PFS 42.1 vs 19.7 months, HR 0.49 (95% CI 0.39–0.61), p<0.0001. Grade 3–4 TEAEs 95% vs 76%; grade 3–4 neutropenia 82% vs 12%; grade 5 TEAEs 6% vs 3%. Supplement/protocol and full discontinuation/PRO extraction remain open.",
+        "findings": "PubMed primary Lancet report confirms NCT04975997, DOI 10.1016/S0140-6736(26)02411-6, PMID 43179928. Phase III, 800 randomized in confirmatory PFS analysis; 1–2 prior lines; median follow-up 23.0 months; median PFS 42.1 vs 19.7 months, HR 0.49 (95% CI 0.39–0.61), p<0.0001. Grade 3–4 TEAEs 95% vs 76%; grade 3–4 neutropenia 82% vs 12%; grade 5 TEAEs 6% vs 3%. Supplement/protocol and full discontinuation/PRO extraction remain open. Duplicate provenance check: this same underlying trial (NCT04975997) is present in three earlier main-branch daily-evidence records (2026-11-15 morning/evening and 2026-11-17 evening). It is not a new candidate for this run and must be treated as a carry-forward review item, not counted toward the fresh 10.",
         "unresolved_gaps": [
           "complete protocol/supplement extraction",
           "full endpoint/denominator/follow-up reconciliation",
@@ -2306,6 +2310,62 @@
         ],
         "release_status": "held — no DOI/PMID verified; not release-ready"
       }
+    },
+    {
+      "trial_id": "monumental-6",
+      "trial": "MonumenTAL-6",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory after 1–4 prior lines including anti-CD38 antibody and lenalidomide",
+      "primary_publication": {
+        "title": "Primary Analysis of the Phase 3 Randomized MonumenTAL-6 Study of Teclistamab Plus Talquetamab or Talquetamab Plus Pomalidomide vs Investigator’s Choice of Elotuzumab, Pomalidomide, and Dexamethasone or Pomalidomide, Bortezomib, and Dexamethasone in Patients With Relapsed/Refractory Multiple Myeloma and 1–4 Prior Lines of Therapy",
+        "doi": "10.1182/blood-2026-426",
+        "pmid": null,
+        "publication_date": "2026-12-12",
+        "publication_type": "Blood/ASH 2026 conference abstract 426; NEJM article reported in press"
+      },
+      "registry_id": "NCT06208150",
+      "status": "held",
+      "hold_reason": "ASH primary abstract and detailed sponsor scientific slide deck plus registry identity located; exact Blood DOI-to-title resolution and complete published article/supplement not independently retrieved. The NEJM report is described as in press. Full toxicity, treatment discontinuation, PRO/QoL and exposure reconciliation remain incomplete; strict release gate not passed.",
+      "next_action": "Verify DOI 10.1182/blood-2026-426 resolves to exact Blood abstract title via Crossref/PubMed; retrieve full NEJM article when available and protocol/supplement; reconcile 3-arm endpoints, intercurrent-event censoring, grade 3–5 safety, treatment discontinuation, PRO/QoL and follow-up before authoring.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=692431",
+        "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/ash/primary-analysis-of-the-phase-3-randomized-monumental6-study-of-teclistamab-te.pdf",
+        "https://clinicaltrials.gov/study/NCT06208150",
+        "https://doi.org/10.1182/blood-2026-426"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "prior_daily_evidence_matches": [],
+        "same_underlying_study_as_existing": false,
+        "exact_registry_code_search": "no match returned",
+        "full_historical_alias_reconciliation": "pending",
+        "disposition": "provisionally new underlying study; held pending DOI-title resolver and complete supplement/protocol"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "official ASH abstract, JNJ scientific slide deck and ClinicalTrials.gov registry",
+        "verified_sources": [
+          "https://onlineprogram.hematology.org/paper-details.aspx?pid=692431",
+          "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/ash/primary-analysis-of-the-phase-3-randomized-monumental6-study-of-teclistamab-te.pdf",
+          "https://clinicaltrials.gov/study/NCT06208150"
+        ],
+        "findings": "Phase III, open-label randomized 1:1:1; 838 randomized (Tec+Tal 278, Tal+Pom 282, EPd/PVd 278), RRMM after 1–4 prior lines including anti-CD38 and lenalidomide. Median follow-up 13.4 months. Tec+Tal vs EPd/PVd: 12-month PFS 88.6% vs 30.4%, HR 0.11 (95% CI 0.08–0.16), P<0.0001; median PFS NR vs 7.4 months. 12-month OS 91.3% vs 79.6%, HR 0.38 (95% CI 0.23–0.60), P<0.0001. Tal+Pom also improved PFS (HR 0.27, 95% CI 0.20–0.35) and OS (HR 0.55, 95% CI 0.36–0.83). Grade 3/4 TEAEs reported 84.9% (Tec+Tal), 85.0% (Tal+Pom), 77.4% (EPd/PVd); grade 5 TEAEs 3.3%, 2.9%, 2.3%. Grade 3/4 infections 31.7%, 25.4%, 24.8%. Full discontinuation and PRO/QoL data and source denominator reconciliation remain open.",
+        "unresolved_gaps": [
+          "Crossref/PubMed DOI-title resolution for Blood abstract DOI",
+          "full NEJM primary publication and supplement/protocol",
+          "full safety/serious AE/discontinuation tables",
+          "PRO/QoL status",
+          "full historical alias/ToD manual reconciliation",
+          "rendered page and visualization QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     }
   ],
   "backlog": [
@@ -2509,13 +2569,14 @@
       "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
       "backlog_candidates_reviewed": 10,
       "missing_backlog_queue_records_added": 2,
-      "new_candidates_screened": 10,
+      "new_candidates_screened": 11,
       "new_unique_provisional": 10,
       "duplicates": 0,
       "held": 20,
       "published": 0,
       "report_path": "data/daily-reports/2026-12-28-morning.json",
-      "note": "No trial pages were created. Nine new-to-main candidate leads were screened; six have peer-reviewed primary DOI/PMID records, three remain conference/sponsor-only. All nine held pending full protocol/supplement and release QA. MagnetisMM-5 (NCT05020236) is a separate trial from MagnetisMM-32 and was added as a held conference candidate; no DOI/PMID verified."
+      "note": "No trial pages were created. Nine new-to-main candidate leads were screened; six have peer-reviewed primary DOI/PMID records, three remain conference/sponsor-only. All nine held pending full protocol/supplement and release QA. MagnetisMM-5 (NCT05020236) is a separate trial from MagnetisMM-32 and was added as a held conference candidate; no DOI/PMID verified. Candidate accounting corrected after full daily-evidence sweep: EXCALIBER-RRMM appears in three earlier daily-evidence files, so it is a carry-forward and not fresh; MonumenTAL-6 added as the tenth fresh candidate.",
+      "previously_screened_repeats": 1
     }
   ],
   "notes": [
@@ -2544,9 +2605,10 @@
     "release_ready": 0,
     "full_page_audit_complete": false,
     "next_action": "Complete primary supplement/protocol and page QA for the six new peer-reviewed candidates; obtain full authoritative results for EPCORE DLBCL-4, LOTIS-5 and MagnetisMM-32; remediate the ten held backlog candidates without partial release.",
-    "note": "Main-branch roster, page tree, evidence index, archive, ToD records and daily-evidence path list were retrieved. Exact registry/DOI code searches across the repository returned no matches for the nine fresh candidates. Full clinical page audit and complete historical alias/ToD reconciliation remain incomplete. MagnetisMM-5 (NCT05020236) added as a distinct phase III trial from MagnetisMM-32; official ASH abstract/registry verified, but no primary DOI/PMID resolved, so held.",
-    "conference_abstract_doi_verified": 3,
-    "primary_conference_abstract_without_doi": 1
+    "note": "Main-branch roster, page tree, evidence index, archive, ToD records and daily-evidence path list were retrieved. Exact registry/DOI code searches across the repository returned no matches for the nine fresh candidates. Full clinical page audit and complete historical alias/ToD reconciliation remain incomplete. MagnetisMM-5 (NCT05020236) added as a distinct phase III trial from MagnetisMM-32; official ASH abstract/registry verified, but no primary DOI/PMID resolved, so held. EXCALIBER-RRMM was found in three earlier daily-evidence files and is a carry-forward, not a fresh candidate; MonumenTAL-6 (NCT06208150) replaces it in the fresh ten.",
+    "conference_abstract_doi_verified": 4,
+    "primary_conference_abstract_without_doi": 1,
+    "previous_evidence_repeat": 1
   },
   "last_updated": "2026-12-28T08:02:42+05:30"
 }
