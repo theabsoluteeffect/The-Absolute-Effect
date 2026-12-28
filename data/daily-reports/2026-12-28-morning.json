@@ -13,7 +13,7 @@
     "master_roster_records": 486,
     "master_roster_unique_ids": 486,
     "archive_records": 17,
-    "daily_evidence_files": 35,
+    "daily_evidence_files": 34,
     "daily_reports_on_main": 13,
     "repair_queue_open_items": 175,
     "resolved_items": 80,
@@ -21,7 +21,48 @@
     "repair_queue_summary_corrected_to_array_count": true,
     "review_queue_items_before": 32,
     "review_queue_items_after": 45,
-    "full_page_clinical_audit_complete": false
+    "full_page_clinical_audit_complete": false,
+    "tod_records": 14,
+    "deferred_negative_queue_items": 21,
+    "unique_roster_page_paths": 479,
+    "evidence_index_unique_base_paths": 479,
+    "evidence_index_missing_roster_paths": 0,
+    "evidence_index_unrostered_paths": 0,
+    "roster_embedded_audit_total_unique_trials": 469,
+    "roster_embedded_audit_permanent_trial_pages": 462,
+    "roster_embedded_audit_daily_evidence_file_count": 24,
+    "roster_embedded_audit_last_full_reconciliation": "2026-12-02",
+    "roster_embedded_audit_last_quality_check": "2026-12-06",
+    "current_trial_of_the_day": {
+      "date": "2026-12-02",
+      "trial": "lidERA",
+      "registry_id": "NCT04961996",
+      "doi": "10.1056/NEJMoa2608669"
+    },
+    "previous_trial_of_the_day": {
+      "date": "2026-12-02",
+      "trial": "PANKU-Esophagus01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21205754/"
+    },
+    "roster_tod_metadata_conflicts": {
+      "embedded_current_id": "gemx",
+      "actual_current_id": "lidera",
+      "embedded_previous_id": "acosog-z11102",
+      "actual_previous_id": "panku-esophagus01"
+    },
+    "orphan_page_rechecks": {
+      "checkmate_816": "rostered, canonical path exists, evidence index linked",
+      "keynote_a18": "rostered, canonical path exists, evidence index linked",
+      "lacc": "rostered, canonical path exists, evidence index linked",
+      "shape": "rostered, canonical path exists, evidence index linked",
+      "rosel": "redirect-only wrapper to shared page anchor; not a separate canonical dossier"
+    },
+    "roster_audit_unique_count_discrepancy": {
+      "embedded_total_unique_trials": 469,
+      "actual_roster_records": 486,
+      "actual_unique_page_paths": 479,
+      "action": "open repair item; no cumulative unique-study target count claimed"
+    }
   },
   "backlog": {
     "total_candidates": 30,
@@ -156,7 +197,7 @@
   "screening": {
     "candidates_screened": 11,
     "provisionally_new_to_main": 10,
-    "primary_peer_reviewed_doi_pmid_verified": 6,
+    "primary_peer_reviewed_doi_pmid_verified": 5,
     "conference_or_sponsor_only": 5,
     "duplicates": 0,
     "held": 10,
@@ -470,10 +511,12 @@
       "monumental-6"
     ],
     "repair_queue_items_closed": 0,
-    "repair_queue_open_items": 175,
+    "repair_queue_open_items": 177,
     "repair_queue_resolved_items": 80,
     "nccn_coverage_source_logs_added": 1,
-    "deferred_negative_queue_changed": false
+    "deferred_negative_queue_changed": false,
+    "repair_queue_items_added": 2,
+    "deferred_negative_queue_items": 21
   },
   "validation": {
     "local_release_validator": "not run — no ten-page release batch",
@@ -489,7 +532,10 @@
     "final_candidate_count": 10,
     "final_uploaded_count": 0,
     "final_shortfall": 10,
-    "backlog_draft_visual_markup": "8/8 inspected drafts contain CSS bar-row/bar-track chart markup; no SVG/canvas; browser rendering not performed"
+    "backlog_draft_visual_markup": "8/8 inspected drafts contain CSS bar-row/bar-track chart markup; no SVG/canvas; browser rendering not performed",
+    "evidence_index_reconciliation": "PASS — 479 unique normalized roster paths and 479 unique index paths; 0 missing and 0 unrostered after normalizing shared anchors and index.html",
+    "orphan_page_rechecks": "CheckMate 816, KEYNOTE-A18, LACC and SHAPE all rostered and indexed; ROSEL is a redirect-only wrapper",
+    "stale_roster_metadata": "OPEN — embedded unique-study count, daily-evidence count and ToD IDs conflict with live sources"
   },
   "next_actions": [
     "Complete slot-4 backlog evidence and page QA; all ten currently held.",
@@ -520,6 +566,8 @@
     "report_snapshot_before_final_draft_audit_commit": "b6e4fedbdf8a40611f0fd882f9e98468b8f1855d",
     "review_queue_after_monumental6": "745883b75c22dc66c003affed99b7b5a7786f17f",
     "daily_evidence_after_monumental6": "e6cad17045c3f6374dc6db05a1bd31609381e6b2",
-    "report_snapshot_before_final_carryforward_reconciliation": "49cfdd78dc44a52205d16fc088061ddbc0ffce00"
+    "report_snapshot_before_final_carryforward_reconciliation": "49cfdd78dc44a52205d16fc088061ddbc0ffce00",
+    "repair_queue_final_reconciled": "7339042dbf807426e5184da6eef78ec9cac0efdf",
+    "report_snapshot_before_final_main_reconciliation": "4abc86230d377589cff1492c2754ab92055c1af0"
   }
 }
