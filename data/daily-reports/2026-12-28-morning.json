@@ -20,7 +20,7 @@
     "repair_queue_summary_open_before": 167,
     "repair_queue_summary_corrected_to_array_count": true,
     "review_queue_items_before": 32,
-    "review_queue_items_after": 44,
+    "review_queue_items_after": 45,
     "full_page_clinical_audit_complete": false
   },
   "backlog": {
@@ -154,7 +154,7 @@
     "other_seven_pages_nnt_status": "No NNT/NNH pictogram markup or structured absolute_effect record found; page text states not calculated/not applicable; no NNT/NNH claim to verify."
   },
   "screening": {
-    "candidates_screened": 10,
+    "candidates_screened": 11,
     "provisionally_new_to_main": 10,
     "primary_peer_reviewed_doi_pmid_verified": 6,
     "conference_or_sponsor_only": 4,
@@ -251,30 +251,6 @@
         ],
         "primary_title": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial",
         "primary_source_findings": "PubMed/Lancet primary report confirms DOI 10.1016/S0140-6736(26)02365-2, PMID 43172233, NCT06158841. Phase III, 393 randomized (196 vs 197), median follow-up 11.4 months; ORR 145/196 (74%) vs 90/197 (46%), rate difference 28.3 percentage points (95% CI 18.48–37.46), p<0.0001; median PFS NR vs 6.2 months, HR 0.40 (95% CI 0.29–0.54), p<0.0001. Grade 3–4 AEs 71% vs 60%; grade 3–4 infections 28% vs 19%; serious CRS 16% vs 0%. Interim and ongoing; supplement/PRO and complete exposure/discontinuation tables remain open."
-      },
-      {
-        "trial_id": "excaliber-rrmm",
-        "trial": "EXCALIBER-RRMM",
-        "site": "Multiple myeloma",
-        "registry_id": "NCT04975997",
-        "doi": "10.1016/S0140-6736(26)02411-6",
-        "pmid": "43179928",
-        "matched_main_roster": null,
-        "matched_page_path": null,
-        "matched_archive": false,
-        "matched_current_or_previous_tod": false,
-        "prior_daily_evidence_code_search": "no match returned for exact NCT query",
-        "identity_disposition": "provisionally new to main; full historical alias/manual reconciliation pending",
-        "final_disposition": "held",
-        "reason": "Primary Lancet report/DOI/registry identity surfaced; exact publisher title metadata and supplement/protocol need final cross-check; MRD-negative CR and PFS are dual primary endpoints and must be represented together.",
-        "next_action": "Resolve exact Crossref/PubMed primary_title; extract full protocol/supplement, both primary endpoints, confirmatory analysis populations, grade 3–5 events, dose reductions, discontinuation and QoL.",
-        "source_urls": [
-          "https://pubmed.ncbi.nlm.nih.gov/43179928/",
-          "https://doi.org/10.1016/S0140-6736(26)02411-6",
-          "https://clinicaltrials.gov/study/NCT04975997"
-        ],
-        "primary_title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial",
-        "primary_source_findings": "PubMed primary Lancet report confirms NCT04975997, DOI 10.1016/S0140-6736(26)02411-6, PMID 43179928. Phase III, 800 randomized in confirmatory PFS analysis; 1–2 prior lines; median follow-up 23.0 months; median PFS 42.1 vs 19.7 months, HR 0.49 (95% CI 0.39–0.61), p<0.0001. Grade 3–4 TEAEs 95% vs 76%; grade 3–4 neutropenia 82% vs 12%; grade 5 TEAEs 6% vs 3%. Supplement/protocol and full discontinuation/PRO extraction remain open."
       },
       {
         "trial_id": "optitrop-breast03",
@@ -405,10 +381,52 @@
           "https://www.hematology.org/News-and-Media/Press-Releases/2026/Elranatamab-Monotherapy-Prolongs-Progression-Free-Survival-in-Previously-Treated-Multiple-Myeloma",
           "https://clinicaltrials.gov/study/NCT05020236"
         ]
+      },
+      {
+        "trial_id": "monumental-6",
+        "trial": "MonumenTAL-6",
+        "site": "Multiple myeloma",
+        "setting": "Relapsed/refractory after 1–4 prior lines including anti-CD38 antibody and lenalidomide",
+        "registry_id": "NCT06208150",
+        "doi": "10.1182/blood-2026-426",
+        "pmid": null,
+        "primary_title": "Primary Analysis of the Phase 3 Randomized MonumenTAL-6 Study of Teclistamab Plus Talquetamab or Talquetamab Plus Pomalidomide vs Investigator’s Choice of Elotuzumab, Pomalidomide, and Dexamethasone or Pomalidomide, Bortezomib, and Dexamethasone in Patients With Relapsed/Refractory Multiple Myeloma and 1–4 Prior Lines of Therapy",
+        "publication_type": "Blood/ASH 2026 conference abstract 426",
+        "primary_publication_date": "2026-12-12",
+        "matched_main_roster": null,
+        "matched_page_path": null,
+        "matched_archive": false,
+        "matched_current_or_previous_tod": false,
+        "prior_daily_evidence_code_search": "no exact NCT match in all 34 daily-evidence files",
+        "identity_disposition": "provisionally new underlying study; full historical alias reconciliation pending",
+        "final_disposition": "held",
+        "reason": "ASH primary abstract and detailed sponsor scientific slide deck plus registry identity located; exact Blood DOI-to-title resolution and complete published article/supplement not independently retrieved. The NEJM report is described as in press. Full toxicity, treatment discontinuation, PRO/QoL and exposure reconciliation remain incomplete; strict release gate not passed.",
+        "next_action": "Verify DOI 10.1182/blood-2026-426 resolves to exact Blood abstract title via Crossref/PubMed; retrieve full NEJM article when available and protocol/supplement; reconcile 3-arm endpoints, intercurrent-event censoring, grade 3–5 safety, treatment discontinuation, PRO/QoL and follow-up before authoring.",
+        "source_urls": [
+          "https://onlineprogram.hematology.org/paper-details.aspx?pid=692431",
+          "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/ash/primary-analysis-of-the-phase-3-randomized-monumental6-study-of-teclistamab-te.pdf",
+          "https://clinicaltrials.gov/study/NCT06208150",
+          "https://doi.org/10.1182/blood-2026-426"
+        ]
       }
     ],
-    "primary_conference_abstract_DOI_verified": 3,
-    "primary_conference_abstract_without_doi": 1
+    "primary_conference_abstract_DOI_verified": 4,
+    "primary_conference_abstract_without_doi": 1,
+    "previous_evidence_repeats": 1,
+    "prior_evidence_carryforward": [
+      {
+        "trial": "EXCALIBER-RRMM",
+        "registry_id": "NCT04975997",
+        "doi": "10.1016/S0140-6736(26)02411-6",
+        "pmid": "43179928",
+        "daily_evidence_matches": [
+          "2026-11-15-morning",
+          "2026-11-15-evening",
+          "2026-11-17-evening"
+        ],
+        "disposition": "carry-forward; not fresh; no main canonical page match"
+      }
+    ]
   },
   "uploaded_trials": [],
   "duplicate_exclusions": [],
@@ -447,7 +465,8 @@
       "epcore-dlbcl-4",
       "lotis-5",
       "magnetismm-32",
-      "magnetismm-5"
+      "magnetismm-5",
+      "monumental-6"
     ],
     "repair_queue_items_closed": 0,
     "repair_queue_open_items": 175,
@@ -497,6 +516,8 @@
     "review_queue_after_draft_audit": "c96bdf99b5d7d46e858d2ca1cee62fda124d09fc",
     "daily_evidence_after_draft_audit": "504dfa06f3733632161b90d6a8722c1766f68fc6",
     "repair_queue_after_draft_audit": "e1190ead4beb81862ee29f560e79de6571379376",
-    "report_snapshot_before_final_draft_audit_commit": "b6e4fedbdf8a40611f0fd882f9e98468b8f1855d"
+    "report_snapshot_before_final_draft_audit_commit": "b6e4fedbdf8a40611f0fd882f9e98468b8f1855d",
+    "review_queue_after_monumental6": "pending",
+    "daily_evidence_after_monumental6": "pending"
   }
 }
