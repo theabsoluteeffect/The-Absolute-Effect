@@ -32,7 +32,99 @@
     "held": 10,
     "release_ready": 0,
     "published": 0,
-    "next_action": "Complete supplements/protocols, denominator and safety/QoL reconciliation, page edits and browser QA for all ten; do not merge a partial slot."
+    "next_action": "Complete supplements/protocols, denominator and safety/QoL reconciliation, page edits and browser QA for all ten; do not merge a partial slot.",
+    "candidate_dispositions": [
+      {
+        "trial_id": "chlorophyllin-tnt",
+        "trial": "Chlorophyllin TNT",
+        "doi": "10.1001/jamaoncol.2026.4843",
+        "pmid": "43084277",
+        "registry_id": "NCT05856305",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "immunoprism",
+        "trial": "ImmunoPRISM",
+        "doi": "10.1038/s41591-026-04642-w",
+        "pmid": "42728379",
+        "registry_id": "NCT05469893",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "nivolumab-btmb-basket",
+        "trial": "Nivolumab ctDNA/bTMB basket",
+        "doi": "10.1016/j.esmoop.2026.108578",
+        "pmid": "42854587",
+        "registry_id": "UMIN000033182",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "sunmo",
+        "trial": "SUNMO",
+        "doi": "10.1200/JCO-25-01957",
+        "pmid": "41037766",
+        "registry_id": "NCT05171647",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "rosewood",
+        "trial": "ROSEWOOD",
+        "doi": "10.1200/JCO.23.00775",
+        "pmid": "37506346",
+        "registry_id": "NCT03332017",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "panova-3",
+        "trial": "PANOVA-3",
+        "doi": "10.1200/JCO-25-00746",
+        "pmid": "40448572",
+        "registry_id": "NCT03377491",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "paradigm",
+        "trial": "PARADIGM",
+        "doi": "10.1001/jama.2023.4428",
+        "pmid": "37071094",
+        "registry_id": "NCT02394795",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "gog-240",
+        "trial": "GOG-240",
+        "doi": "10.1056/NEJMoa1309748",
+        "pmid": "24552320",
+        "registry_id": "NCT00803062",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "empower-cervical-1",
+        "trial": "EMPOWER-Cervical 1",
+        "doi": "10.1056/NEJMoa2112187",
+        "pmid": "35139273",
+        "registry_id": "NCT03257267",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      },
+      {
+        "trial_id": "innovativ-301",
+        "trial": "innovaTV 301",
+        "doi": "10.1056/NEJMoa2313811",
+        "pmid": "38959480",
+        "registry_id": "NCT04697628",
+        "disposition": "held",
+        "duplicate_check": "carried forward from review queue; full independent alias/page/ToD recheck not completed this run"
+      }
+    ]
   },
   "screening": {
     "candidates_screened": 9,
@@ -294,7 +386,8 @@
     "pr_checks": "not applicable",
     "merged": false,
     "main_modified": false,
-    "production_deployment": "not applicable / not claimed"
+    "production_deployment": "not applicable / not claimed",
+    "branch_commit_with_backlog_evidence": "73e6b5268229fabdf9c3b883ff965a6e15b058e0"
   },
   "next_actions": [
     "Complete slot-4 backlog evidence and page QA; all ten currently held.",
@@ -303,5 +396,13 @@
     "Perform full alias, historical ToD and daily-evidence reconciliation; current exact-ID searches found no matches but do not replace manual review.",
     "Map current NCCN AML, MCL, myeloma and NSCLC recommendations using exact official guideline sections/references where accessible.",
     "Audit roster/index/archive count discrepancy and inspect actual page rendering before closing repair items."
-  ]
+  ],
+  "branch_commits": {
+    "review_queue": "ac466e2811f6174981e374375cb065cad842cf6b",
+    "repair_queue": "48241e53143867b036bec6c722e0c5bb0fdc2c5c",
+    "nccn_ledger": "ec4da67e84c85a5f7e48fe9a5276ee0956504e80",
+    "daily_evidence_initial": "e36371119890f6b26e48caa104b78499a8d8e994",
+    "report_initial": "0f0dfb524f8b54292550d39a12ea953344ada5ee",
+    "daily_evidence_with_backlog": "73e6b5268229fabdf9c3b883ff965a6e15b058e0"
+  }
 }
