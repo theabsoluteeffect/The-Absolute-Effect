@@ -127,12 +127,12 @@
     ]
   },
   "screening": {
-    "candidates_screened": 9,
-    "provisionally_new_to_main": 9,
+    "candidates_screened": 10,
+    "provisionally_new_to_main": 10,
     "primary_peer_reviewed_doi_pmid_verified": 6,
-    "conference_or_sponsor_only": 3,
+    "conference_or_sponsor_only": 4,
     "duplicates": 0,
-    "held": 9,
+    "held": 10,
     "published": 0,
     "candidates": [
       {
@@ -352,9 +352,36 @@
         "primary_title": "Elranatamab monotherapy versus investigator's choice of therapy in anti-CD38-exposed relapsed or refractory multiple myeloma (RRMM): Results from the phase 3 MagnetisMM-32 trial",
         "publication_type": "Blood conference abstract",
         "primary_publication_date": "2026-12-11"
+      },
+      {
+        "trial_id": "magnetismm-5",
+        "trial": "MagnetisMM-5",
+        "site": "Multiple myeloma",
+        "setting": "Relapsed/refractory after 1–4 prior lines including lenalidomide and a proteasome inhibitor; predominantly anti-CD38-naïve/non-refractory",
+        "registry_id": "NCT05020236",
+        "doi": null,
+        "pmid": null,
+        "primary_title": "Elranatamab (ELRA) monotherapy versus daratumumab plus pomalidomide and dexamethasone (DPd) in patients with relapsed or refractory multiple myeloma (RRMM): Results from the phase 3 MagnetisMM-5 trial",
+        "publication_type": "ASH 2026 oral abstract 424",
+        "primary_publication_date": "2026-12-12",
+        "matched_main_roster": null,
+        "matched_page_path": null,
+        "matched_archive": false,
+        "matched_current_or_previous_tod": false,
+        "prior_daily_evidence_code_search": "no exact NCT match",
+        "identity_disposition": "provisionally new underlying study; distinct from MagnetisMM-32",
+        "final_disposition": "held",
+        "reason": "Official ASH primary abstract and registry identity verified; no primary DOI or PMID for the abstract was verified, so the strict release gate cannot accept this candidate until an exact primary DOI/title is resolved or the release validator's DOI requirement is satisfied. Full supplement/protocol and PRO/QoL status also require reconciliation.",
+        "next_action": "Retrieve the complete Blood supplement record and any DOI; inspect protocol/registry history, dose/exposure and infection prophylaxis amendment; reconcile all grade 3–5 events, discontinuations, PRO and OS maturity; do not confuse with MagnetisMM-32 (NCT06152575), a distinct trial.",
+        "source_urls": [
+          "https://onlineprogram.hematology.org/paper-details.aspx?pid=695073",
+          "https://www.hematology.org/News-and-Media/Press-Releases/2026/Elranatamab-Monotherapy-Prolongs-Progression-Free-Survival-in-Previously-Treated-Multiple-Myeloma",
+          "https://clinicaltrials.gov/study/NCT05020236"
+        ]
       }
     ],
-    "primary_conference_abstract_DOI_verified": 3
+    "primary_conference_abstract_DOI_verified": 3,
+    "primary_conference_abstract_without_doi": 1
   },
   "uploaded_trials": [],
   "duplicate_exclusions": [],
@@ -409,7 +436,7 @@
     "main_modified": false,
     "production_deployment": "not applicable / not claimed",
     "branch_commit_with_backlog_evidence": "73e6b5268229fabdf9c3b883ff965a6e15b058e0",
-    "last_evidence_update": "Blood abstracts for EPCORE DLBCL-4, LOTIS-5 and MagnetisMM-32 DOI/title reconciled; all remain held.",
+    "last_evidence_update": "Blood abstracts for EPCORE DLBCL-4, LOTIS-5 and MagnetisMM-32 DOI/title reconciled; all remain held. MagnetisMM-5 (NCT05020236) added as a distinct ASH phase III abstract; DOI/PMID unresolved, held.",
     "main_branch_verified_unchanged": "f79e2e53ac26af03c722a9a7366c9fb19d38366b"
   },
   "next_actions": [
@@ -429,6 +456,7 @@
     "daily_evidence_with_backlog": "73e6b5268229fabdf9c3b883ff965a6e15b058e0",
     "review_queue_final": "db28f8b2ca0d009b317cf205fa29c4ef05ee2a6d",
     "daily_evidence_final": "c0bfa690b022854e4418170864857c5753f1a9fa",
-    "report_snapshot_before_commit_metadata": "02239f06ef02c9c8fe97504ced34a8b0b4fcd03a"
+    "report_snapshot_before_commit_metadata": "02239f06ef02c9c8fe97504ced34a8b0b4fcd03a",
+    "review_queue_before_magnetismm5": "db28f8b2ca0d009b317cf205fa29c4ef05ee2a6d"
   }
 }
