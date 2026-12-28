@@ -2744,6 +2744,30 @@
       "evidence": "GitHub Actions strict validator and outcome visualization audit passed; shared renderer present, 0 manual-review pages, 0 missing primary sources, 0 missing renderers and 0 short pages; Cloudflare PR preview deployment successful. Manual visual inspection was not independently available.",
       "created_on": "2026-12-11",
       "completed_on": "2026-12-11"
+    },
+    {
+      "issue_id": "stale-master-roster-audit-2026-12-28",
+      "trial_id": "master-trial-roster",
+      "trial": "Master trial roster audit metadata",
+      "path": "data/master-trial-roster.json",
+      "category": "stale_audit_metadata",
+      "severity": "moderate",
+      "evidence": "Live main: 486 roster entries and 479 unique normalized page paths; embedded audit reports total_unique_trials=469 and permanent_trial_pages=462. Live tree contains 480 trial-pages/*/index.html files, including one redirect-only ROSEL wrapper. Embedded daily_evidence_file_count=24 while 34 daily-evidence JSON files exist. Audit last full reconciliation is 2026-12-02 and last quality check 2026-12-06; main head is newer.",
+      "action": "Recompute roster, unique underlying study, canonical path, redirect/shared-anchor, archive, ToD and daily-evidence counters from live main; preserve alias collapses; update audit metadata only after all sources are reconciled.",
+      "status": "open",
+      "created_on": "2026-12-28"
+    },
+    {
+      "issue_id": "stale-trial-of-day-roster-metadata-2026-12-28",
+      "trial_id": "trial-of-the-day-metadata",
+      "trial": "Trial-of-the-Day current/previous metadata",
+      "path": "data/master-trial-roster.json",
+      "category": "trial_of_the_day_metadata_mismatch",
+      "severity": "moderate",
+      "evidence": "Live data/trial-of-the-day.json is dated 2026-12-02 and identifies lidERA; data/previous-trial-of-the-day.json is dated 2026-12-02 and identifies PANKU-Esophagus01. Embedded roster audit also names lidERA/PANKU in one field but later fields trial_of_day_current_id=gemx and previous_trial_of_the_day_id=acosog-z11102.",
+      "action": "Reconcile current and previous ToD files, ToD history, page/roster/archive records and deployment status; update stale embedded IDs/date only after verifying the actual published state.",
+      "status": "open",
+      "created_on": "2026-12-28"
     }
   ],
   "resolved_items": [
@@ -4287,6 +4311,47 @@
       "canonical_main_pages_modified": 0,
       "queue_items_closed": 0,
       "note": "This is draft HTML structural review only. No browser rendering and no complete primary-source/supplement clinical QA. Two candidate HTML paths are absent from the backlog branch."
+    },
+    {
+      "run_date": "2026-12-28",
+      "run_id": "2026-12-28-am-main-reconciliation",
+      "cycle": "morning",
+      "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "recursive_tree_entries": 1228,
+      "canonical_index_html_files": 480,
+      "roster_entries": 486,
+      "roster_unique_page_paths": 479,
+      "evidence_index_unique_base_paths": 479,
+      "roster_index_missing": 0,
+      "index_unrostered_paths": 0,
+      "archive_records": 17,
+      "daily_evidence_files": 34,
+      "tod_history_records": 14,
+      "current_tod": "lidERA",
+      "previous_tod": "PANKU-Esophagus01",
+      "deferred_negative_items": 21,
+      "known_unrostered_page_checks": {
+        "checkmate_816": "rostered and indexed",
+        "keynote_a18": "rostered and indexed",
+        "lacc": "rostered and indexed",
+        "shape": "rostered and indexed"
+      },
+      "redirect_only_wrapper": "trial-pages/rosel/index.html redirects to shared lung-sabr-definitions#rosel; not a second canonical trial page",
+      "stale_metadata": {
+        "embedded_total_unique_trials": 469,
+        "actual_roster_entries": 486,
+        "actual_unique_page_paths": 479,
+        "embedded_daily_evidence_file_count": 24,
+        "actual_daily_evidence_files": 34,
+        "embedded_current_tod_id": "gemx",
+        "actual_current_tod": "lidera",
+        "embedded_previous_tod_id": "acosog-z11102",
+        "actual_previous_tod": "panku-esophagus01"
+      },
+      "clinical_page_audit_complete": false,
+      "repair_items_added": 2,
+      "repair_items_closed": 0,
+      "note": "Evidence-index reconciliation passed after normalizing shared anchors and index.html paths: 479 unique roster paths, 479 index paths, zero missing/unrostered paths. Structural metadata audit found stale embedded counters and conflicting ToD IDs."
     }
   ],
   "previous_partial_runs": [
@@ -4387,9 +4452,9 @@
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
-    "open_items": 175,
+    "open_items": 177,
     "resolved_items": 80,
-    "note": "Array counts verified on 2026-12-28: 175 open and 80 resolved. This run did not close items or perform page-by-page clinical audit. Historical source-audit metadata remains stale; full clinical freshness review and browser-rendered QA remain incomplete.",
+    "note": "Array counts after 2026-12-28 preflight: 177 open and 80 resolved. Two metadata reconciliation issues were added: roster audit counters and Trial-of-the-Day IDs/date. No canonical trial page was clinically audited or repaired in this run; full clinical freshness review and browser-rendered QA remain incomplete.",
     "release_holds_in_active_batch": 10,
     "last_reconciled_on": "2026-12-28",
     "candidate_release_holds": 33,
