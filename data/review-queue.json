@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-28T08:02:42+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -1609,6 +1609,525 @@
       "hold_reason": null,
       "release_batch": "atlas-batch/2026-12-02-pm",
       "release_status": "staged_unmerged"
+    },
+    {
+      "trial_id": "empower-cervical-1",
+      "trial": "EMPOWER-Cervical 1",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after platinum",
+      "primary_publication": {
+        "title": "Survival with Cemiplimab in Recurrent Cervical Cancer",
+        "doi": "10.1056/NEJMoa2112187",
+        "pmid": "35139273",
+        "publication_date": "2022"
+      },
+      "registry_id": "NCT03257267",
+      "status": "held",
+      "hold_reason": "The active 30-November backlog includes this candidate, but no corresponding canonical queue item was present in the main review queue retrieved for this run. Do not infer that the staged draft is complete; supplement-level safety/discontinuation and PRO reconciliation plus branch/page identity check remain outstanding.",
+      "next_action": "Reconcile staged page on atlas-batch/2026-11-27-am, inspect primary NEJM supplement and final follow-up/PRO sources, then complete page/browser QA.",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "source_page": null,
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2112187",
+        "https://pubmed.ncbi.nlm.nih.gov/35139273/",
+        "https://clinicaltrials.gov/study/NCT03257267"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "active backlog candidate; main queue entry missing; not certified as a new study pending complete historical sweep"
+      },
+      "last_reviewed_on": "2026-12-28"
+    },
+    {
+      "trial_id": "innovativ-301",
+      "trial": "innovaTV 301",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after prior systemic therapy",
+      "primary_publication": {
+        "title": "Tisotumab Vedotin as Second- or Third-Line Therapy for Recurrent Cervical Cancer",
+        "doi": "10.1056/NEJMoa2313811",
+        "pmid": "38959480",
+        "publication_date": "2024"
+      },
+      "registry_id": "NCT04697628",
+      "status": "held",
+      "hold_reason": "The active 30-November backlog includes this candidate, but no corresponding canonical queue item was present in the main review queue retrieved for this run. Supplement-level ocular safety, dose modification, discontinuation and PRO reconciliation plus branch/page identity check remain outstanding.",
+      "next_action": "Reconcile staged page on atlas-batch/2026-11-27-am, inspect primary NEJM supplement and eye-care/safety/PRO sources, then complete page/browser QA.",
+      "source_branch": "atlas-batch/2026-11-27-am",
+      "source_page": null,
+      "source_urls": [
+        "https://doi.org/10.1056/NEJMoa2313811",
+        "https://pubmed.ncbi.nlm.nih.gov/38959480/",
+        "https://clinicaltrials.gov/study/NCT04697628"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "active backlog candidate; main queue entry missing; not certified as a new study pending complete historical sweep"
+      },
+      "last_reviewed_on": "2026-12-28"
+    },
+    {
+      "trial_id": "mangrove",
+      "trial": "MANGROVE",
+      "site": "Mantle-cell lymphoma",
+      "setting": "First-line / transplant-ineligible",
+      "primary_publication": {
+        "title": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
+        "doi": "10.1056/NEJMoa2610754",
+        "pmid": "43183195",
+        "publication_date": "2026-12-12"
+      },
+      "registry_id": "NCT04002297",
+      "status": "held",
+      "hold_reason": "Primary article/DOI/registry identity verified; protocol and supplementary appendix are linked but full endpoint, treatment exposure, discontinuation, PRO and adverse-event table extraction plus page/visual QA are not complete.",
+      "next_action": "Extract NEJM protocol and supplementary appendix; reconcile randomization/stratification, treatment exposure, follow-up by endpoint, grade 3–5 events, serious events, discontinuation and PRO; then author and render-test canonical page.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43183195/",
+        "https://www.nejm.org/doi/10.1056/NEJMoa2610754",
+        "https://clinicaltrials.gov/study/NCT04002297"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43183195/",
+          "https://www.nejm.org/doi/10.1056/NEJMoa2610754",
+          "https://clinicaltrials.gov/study/NCT04002297"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "hovon150-amls29-18",
+      "trial": "HOVON150/AMLSG29-18",
+      "site": "Acute myeloid leukemia / MDS-EB2",
+      "setting": "Newly diagnosed IDH1-mutated; intensive chemotherapy eligible",
+      "primary_publication": {
+        "title": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
+        "doi": "10.1056/NEJMoa2612594",
+        "pmid": "43183190",
+        "publication_date": "2026-12-13"
+      },
+      "registry_id": "NCT03839771",
+      "status": "held",
+      "hold_reason": "Primary NEJM article/DOI/registry identity verified; complete supplement/protocol safety, dose modification, transplant, discontinuation and patient-reported outcome extraction plus page/visual QA remain incomplete.",
+      "next_action": "Retrieve and extract NEJM supplement/protocol; reconcile EFS definition and censoring, OS maturity, induction/consolidation/maintenance exposures, transplant, grade 3–5 events, serious events and withdrawals; verify current NCCN AML recommendation context.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43183190/",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
+        "https://clinicaltrials.gov/study/NCT03839771"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43183190/",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
+          "https://clinicaltrials.gov/study/NCT03839771"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "celestimo",
+      "trial": "CELESTIMO",
+      "site": "Follicular lymphoma",
+      "setting": "Relapsed/refractory after ≥1 prior line",
+      "primary_publication": {
+        "title": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial",
+        "doi": "10.1016/S0140-6736(26)02364-0",
+        "pmid": "43192597",
+        "publication_date": "2026-12-15"
+      },
+      "registry_id": "NCT04712097",
+      "status": "held",
+      "hold_reason": "Primary Lancet article/DOI/registry identity verified; full supplement/protocol and patient-level denominator reconciliation for toxicity, dose exposure, discontinuation and PRO/QoL remain incomplete.",
+      "next_action": "Extract Lancet supplement and protocol; reconcile primary endpoint assessment, fixed-time PFS CI, safety set, grade 3–5 events, CRS grading, treatment duration/withdrawal and QoL.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+        "https://doi.org/10.1016/S0140-6736(26)02364-0",
+        "https://clinicaltrials.gov/study/NCT04712097"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+          "https://doi.org/10.1016/S0140-6736(26)02364-0",
+          "https://clinicaltrials.gov/study/NCT04712097"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "cervino",
+      "trial": "CERVINO",
+      "site": "Multiple myeloma",
+      "setting": "Triple-class-exposed/refractory after ≥2 prior lines",
+      "primary_publication": {
+        "title": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial",
+        "doi": "10.1016/S0140-6736(26)02365-2",
+        "pmid": "43172233",
+        "publication_date": "2026-12-11"
+      },
+      "registry_id": "NCT06158841",
+      "status": "held",
+      "hold_reason": "Primary Lancet interim report/DOI/registry identity verified; full supplementary safety, dose exposure, discontinuation and QoL extraction required; study remains ongoing and analysis is interim.",
+      "next_action": "Extract supplement/protocol and registry history; reconcile dual primary endpoints, randomized versus safety denominators, standard-therapy arm composition, grade 3–5 events and PRO.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43172233/",
+        "https://doi.org/10.1016/S0140-6736(26)02365-2",
+        "https://clinicaltrials.gov/study/NCT06158841"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43172233/",
+          "https://doi.org/10.1016/S0140-6736(26)02365-2",
+          "https://clinicaltrials.gov/study/NCT06158841"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "excaliber-rrmm",
+      "trial": "EXCALIBER-RRMM",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory after prior therapy",
+      "primary_publication": {
+        "title": "EXCALIBER-RRMM primary progression-free survival analysis",
+        "doi": "10.1016/S0140-6736(26)02411-6",
+        "pmid": "43179928",
+        "publication_date": "2026-12"
+      },
+      "registry_id": "NCT04975997",
+      "status": "held",
+      "hold_reason": "Primary Lancet report/DOI/registry identity surfaced; exact publisher title metadata and supplement/protocol need final cross-check; MRD-negative CR and PFS are dual primary endpoints and must be represented together.",
+      "next_action": "Resolve exact Crossref/PubMed primary_title; extract full protocol/supplement, both primary endpoints, confirmatory analysis populations, grade 3–5 events, dose reductions, discontinuation and QoL.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+        "https://doi.org/10.1016/S0140-6736(26)02411-6",
+        "https://clinicaltrials.gov/study/NCT04975997"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+          "https://doi.org/10.1016/S0140-6736(26)02411-6",
+          "https://clinicaltrials.gov/study/NCT04975997"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "optitrop-breast03",
+      "trial": "OptiTROP-Breast03",
+      "site": "Triple-negative breast cancer",
+      "setting": "Unresectable recurrent/metastatic; PD-L1 CPS <10 or prior perioperative PD-(L)1",
+      "primary_publication": {
+        "title": "OptiTROP-Breast03 primary phase III report",
+        "doi": "10.1056/NEJMoa2611997",
+        "pmid": "43158512",
+        "publication_date": "2026-12-09"
+      },
+      "registry_id": "NCT06279364",
+      "status": "held",
+      "hold_reason": "Primary NEJM article/DOI/registry identity surfaced; exact primary_title and supplementary protocol/appendix, dose exposure, ocular safety, discontinuation and QoL need final reconciliation.",
+      "next_action": "Verify exact NEJM title through PubMed/Crossref; extract protocol and appendix; reconcile PFS/OS maturity, treatment exposure, grade 3–5 neutropenia/ocular events, discontinuation and PRO.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+        "https://doi.org/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364",
+        "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+          "https://doi.org/10.1056/NEJMoa2611997",
+          "https://clinicaltrials.gov/study/NCT06279364",
+          "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "epcore-dlbcl-4",
+      "trial": "EPCORE DLBCL-4",
+      "site": "Diffuse large B-cell lymphoma",
+      "setting": "Relapsed/refractory; transplant/CAR-T ineligible or unable after ≥1 prior line",
+      "primary_publication": null,
+      "registry_id": "NCT06508658",
+      "status": "held",
+      "hold_reason": "Conference abstract and sponsor/ASH reports identified; no peer-reviewed primary article DOI/PMID verified and full abstract/supplement/registry result history not fully reconciled.",
+      "next_action": "Obtain complete ASH abstract and any published Blood supplement record; verify exact abstract DOI/title, protocol, denominators, censoring rules, safety, discontinuation and QoL before page authoring.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://hematology.org/News-and-Media/Press-Releases/2026/Epcoritamab-Plus-Lenalidomide-Found-Superior-to-Standard-Chemoimmunotherapy-for-DLBCL",
+        "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+        "https://clinicaltrials.gov/study/NCT06508658"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://hematology.org/News-and-Media/Press-Releases/2026/Epcoritamab-Plus-Lenalidomide-Found-Superior-to-Standard-Chemoimmunotherapy-for-DLBCL",
+          "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+          "https://clinicaltrials.gov/study/NCT06508658"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "lotis-5",
+      "trial": "LOTIS-5",
+      "site": "Diffuse large B-cell lymphoma",
+      "setting": "Relapsed/refractory after ≥1 prior line; ASCT-ineligible",
+      "primary_publication": null,
+      "registry_id": "NCT04384484",
+      "status": "held",
+      "hold_reason": "ASH Blood abstract and sponsor topline are accessible, but no peer-reviewed primary article DOI/PMID verified; sponsor reports show important grade 5 toxicity and unequal adverse-event observation windows requiring careful primary-source review.",
+      "next_action": "Retrieve complete Blood abstract and any subsequent peer-reviewed article; verify registry history, full arm denominators, event observation windows, grade 5 event definitions, discontinuation and patient-reported outcomes.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://ashpublications.org/blood/article/148/Supplement%201/920/580168/Results-from-the-Phase-3-LOTIS-5-study-Efficacy",
+        "https://ir.adctherapeutics.com/2026-06-03-ADC-Therapeutics-Announces-Results-From-LOTIS-5-Phase-3-Confirmatory-Clinical-Trial-of-ZYNLONTA-R-in-Combination-with-Rituximab-in-Relapsed-or-Refractory-Diffuse-Large-B-Cell-Lymphoma",
+        "https://clinicaltrials.gov/study/NCT04384484"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://ashpublications.org/blood/article/148/Supplement%201/920/580168/Results-from-the-Phase-3-LOTIS-5-study-Efficacy",
+          "https://ir.adctherapeutics.com/2026-06-03-ADC-Therapeutics-Announces-Results-From-LOTIS-5-Phase-3-Confirmatory-Clinical-Trial-of-ZYNLONTA-R-in-Combination-with-Rituximab-in-Relapsed-or-Refractory-Diffuse-Large-B-Cell-Lymphoma",
+          "https://clinicaltrials.gov/study/NCT04384484"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "magnetismm-32",
+      "trial": "MagnetisMM-32",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory after anti-CD38 therapy and lenalidomide",
+      "primary_publication": null,
+      "registry_id": "NCT06152575",
+      "status": "held",
+      "hold_reason": "Sponsor topline release identified, but a peer-reviewed primary article or full authoritative conference report with complete denominators, efficacy and safety was not verified in this run; publication is not within the preceding-month ToD window.",
+      "next_action": "Locate full ASH/peer-reviewed report and protocol; verify exact primary endpoint, arm-level results, grade 3–5 infection/CRS, discontinuation, PRO and DOI-title before considering release.",
+      "source_branch": "atlas-batch/2026-12-28-am",
+      "source_page": null,
+      "source_urls": [
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-meets-primary-endpoint-in-phase-3-study-in-relapsed-or-refractory-multiple-myeloma",
+        "https://clinicaltrials.gov/study/NCT06152575"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "disposition": "provisionally new to current main roster/tree/archive and GitHub code-search sweep; full alias/ToD/manual reconciliation remains pending"
+      },
+      "last_reviewed_on": "2026-12-28",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-28",
+        "review_type": "current public primary-source/registry discovery and main-branch identity sweep; not complete supplement-level release verification",
+        "verified_sources": [
+          "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-meets-primary-endpoint-in-phase-3-study-in-relapsed-or-refractory-multiple-myeloma",
+          "https://clinicaltrials.gov/study/NCT06152575"
+        ],
+        "findings": "DOI/title and registry details recorded only where independently surfaced from publisher/PubMed/registry or authoritative conference sources. No page authored or published.",
+        "unresolved_gaps": [
+          "complete protocol/supplement extraction",
+          "full endpoint/denominator/follow-up reconciliation",
+          "complete grade 3–5 safety and discontinuation",
+          "QoL/PRO status",
+          "rendered page and visualization QA",
+          "full historical alias and Trial-of-the-Day reconciliation"
+        ],
+        "release_status": "held — not release-ready"
+      }
     }
   ],
   "backlog": [
@@ -1803,27 +2322,51 @@
       "staged_for_PR": 10,
       "published_to_main": 0,
       "branch": "atlas-batch/2026-12-02-pm"
+    },
+    {
+      "run_id": "2026-12-28-am",
+      "date": "2026-12-28",
+      "cycle": "morning",
+      "branch": "atlas-batch/2026-12-28-am",
+      "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "backlog_candidates_reviewed": 10,
+      "missing_backlog_queue_records_added": 2,
+      "new_candidates_screened": 9,
+      "new_unique_provisional": 9,
+      "duplicates": 0,
+      "held": 19,
+      "published": 0,
+      "report_path": "data/daily-reports/2026-12-28-morning.json",
+      "note": "No trial pages were created. Nine new-to-main candidate leads were screened; six have peer-reviewed primary DOI/PMID records, three remain conference/sponsor-only. All nine held pending full protocol/supplement and release QA."
     }
   ],
   "notes": [
     "ImmunoPRISM was screened on 2026-11-15 but has no canonical page; carry-forward, not duplicate.",
     "PARADIGM generic-word string hit was not a candidate-level match.",
     "Remaining 10 candidates are queued, not screened; PIVOT excluded.",
-    "2026-12-01 PM: final slot (candidates 21–30) screened. All 30 backlog candidates are now screened across three 10-candidate slots; 30 remain held and none published. No candidates were duplicates/rejected, so no replacement studies were added. Next run should remediate held candidates or resume new NCCN discovery rather than re-screen this backlog."
+    "2026-12-01 PM: final slot (candidates 21–30) screened. All 30 backlog candidates are now screened across three 10-candidate slots; 30 remain held and none published. No candidates were duplicates/rejected, so no replacement studies were added. Next run should remediate held candidates or resume new NCCN discovery rather than re-screen this backlog.",
+    "2026-12-28 AM: Live main preflight found 486 roster records, 480 canonical trial-page index files, 17 archive records, 35 daily-evidence JSON files and no current-day report/evidence record on main. Review queue had 8 of 10 active backlog items; EMPOWER-Cervical 1 and innovaTV 301 queue records added. Nine new-to-main literature leads were added as held; no partial release."
   ],
   "last_run": {
-    "date": "2026-12-02",
-    "cycle": "evening",
-    "branch": "atlas-batch/2026-12-02-pm",
-    "candidates_reaudited": 10,
-    "new_candidates_screened": 0,
-    "new_unique_candidates": 0,
+    "date": "2026-12-28",
+    "cycle": "morning",
+    "run_id": "2026-12-28-am",
+    "branch": "atlas-batch/2026-12-28-am",
+    "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "backlog_queue_candidates_reviewed": 10,
+    "backlog_items_existing": 8,
+    "backlog_items_added_missing": 2,
+    "new_candidates_screened": 9,
+    "provisionally_new_to_main": 9,
+    "primary_peer_reviewed_candidates": 6,
+    "conference_or_sponsor_only_candidates": 3,
     "duplicates": 0,
-    "held": 10,
+    "held": 19,
     "published": 0,
-    "source_identity_verified": 10,
-    "page_files_modified": 0,
-    "next_backlog_candidates": 21
+    "release_ready": 0,
+    "full_page_audit_complete": false,
+    "next_action": "Complete primary supplement/protocol and page QA for the six new peer-reviewed candidates; obtain full authoritative results for EPCORE DLBCL-4, LOTIS-5 and MagnetisMM-32; remediate the ten held backlog candidates without partial release.",
+    "note": "Main-branch roster, page tree, evidence index, archive, ToD records and daily-evidence path list were retrieved. Exact registry/DOI code searches across the repository returned no matches for the nine fresh candidates. Full clinical page audit and complete historical alias/ToD reconciliation remain incomplete."
   },
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-28T08:02:42+05:30"
 }
