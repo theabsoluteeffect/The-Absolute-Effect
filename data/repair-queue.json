@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-28T08:02:42+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -4235,6 +4235,25 @@
       "issues_closed": 0,
       "note": "No trial page, roster, index or archive entry changed; full 460-page clinical audit remains incomplete.",
       "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
+    },
+    {
+      "run_date": "2026-12-28",
+      "run_id": "2026-12-28-am",
+      "cycle": "morning",
+      "branch": "atlas-batch/2026-12-28-am",
+      "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "canonical_trial_pages_in_tree": 480,
+      "roster_entries": 486,
+      "archive_entries": 17,
+      "daily_evidence_files": 35,
+      "canonical_pages_manually_clinically_audited": 0,
+      "repairs_made": 0,
+      "open_items_array": 175,
+      "resolved_items_array": 80,
+      "summary_open_count_before": 167,
+      "summary_resolved_count_before": 80,
+      "full_clinical_audit_complete": false,
+      "note": "Structural preflight only. Repair queue array count is 175 open/80 resolved while summary metadata says 167 open/80 resolved; discrepancy recorded and not bulk-reconciled. Clinical page-by-page audit not performed."
     }
   ],
   "previous_partial_runs": [
@@ -4316,7 +4335,7 @@
     "pages_published": 0,
     "notes": "Second 10-candidate remediation slot. Primary identities and key efficacy/follow-up evidence were checked; exact cervical guideline references and several secondary publications were verified. All ten remain held pending supplement/protocol reconciliation, page updates and browser QA. Strict local release validator was not run because a network-enabled local checkout was unavailable."
   },
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-28T08:02:42+05:30",
   "last_run": {
     "date": "2026-12-02",
     "cycle": "morning",
@@ -4335,13 +4354,13 @@
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
-    "open_items": 167,
+    "open_items": 175,
     "resolved_items": 80,
-    "note": "Queue counts reconciled to arrays. The 30-study backlog remains fully screened but unpublished; first 20 candidates have now been re-audited across the 2 December morning/evening slots, with 20 still held. Full existing-page clinical audit and guideline-freshness review remain incomplete. Seven new individual-addition trial pages and the ADRIATIC update are staged; browser-rendered PR preview QA remains open. 11-Dec individual addition: automated page QA and Cloudflare preview passed; manual browser inspection unavailable; RATIONALE-307 NCCN exact page mapping remains pending.",
+    "note": "Array counts verified on 2026-12-28: 175 open and 80 resolved. This run did not close items or perform page-by-page clinical audit. Historical source-audit metadata remains stale; full clinical freshness review and browser-rendered QA remain incomplete.",
     "release_holds_in_active_batch": 10,
-    "last_reconciled_on": "2026-12-11",
+    "last_reconciled_on": "2026-12-28",
     "candidate_release_holds": 33,
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-28T08:02:42+05:30"
   },
   "run_history": [
     {
