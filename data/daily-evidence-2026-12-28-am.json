@@ -296,6 +296,40 @@
       "disposition": "held",
       "hold_reason": "Sponsor topline release identified, but a peer-reviewed primary article or full authoritative conference report with complete denominators, efficacy and safety was not verified in this run; publication is not within the preceding-month ToD window.",
       "next_action": "Locate full ASH/peer-reviewed report and protocol; verify exact primary endpoint, arm-level results, grade 3–5 infection/CRS, discontinuation, PRO and DOI-title before considering release."
+    },
+    {
+      "trial_id": "magnetismm-5",
+      "trial": "MagnetisMM-5",
+      "site": "Multiple myeloma",
+      "setting": "Relapsed/refractory after 1–4 prior lines including lenalidomide and a proteasome inhibitor; predominantly anti-CD38-naïve/non-refractory",
+      "phase_design": "Phase III open-label randomized 1:1:1; ASH 2026 oral abstract 424",
+      "registry_id": "NCT05020236",
+      "primary_publication": {
+        "title": "Elranatamab (ELRA) monotherapy versus daratumumab plus pomalidomide and dexamethasone (DPd) in patients with relapsed or refractory multiple myeloma (RRMM): Results from the phase 3 MagnetisMM-5 trial",
+        "doi": null,
+        "pmid": null,
+        "publication_date": "2026-12-12",
+        "publication_type": "ASH 2026 oral abstract 424"
+      },
+      "source_urls": [
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695073",
+        "https://www.hematology.org/News-and-Media/Press-Releases/2026/Elranatamab-Monotherapy-Prolongs-Progression-Free-Survival-in-Previously-Treated-Multiple-Myeloma",
+        "https://clinicaltrials.gov/study/NCT05020236"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "prior_daily_evidence_matches": [],
+        "exact_registry_code_search": "no match returned",
+        "disposition": "provisionally new underlying study; distinct from MagnetisMM-32 by registry ID and intervention comparator; full manual historical alias reconciliation pending"
+      },
+      "primary_source_findings": "Phase III, open-label randomized 1:1:1; 727 randomized overall; primary analysis compared ELRA (n=245) with DPd (n=252), median follow-up 31.6 months. Median PFS NR vs 27.1 months, HR 0.56 (95% CI 0.42–0.74), p<0.0001; 36-month PFS 63.5% vs 41.1%; CR or better 63.7% vs 32.9%; MRD-negative CR 47.3% vs 15.9%. Grade 3/4 TEAEs 81.6% vs 88.7%; grade ≥3 infections 43.9% vs 41.1%; CRS 72.0% (grade 3 1.3%); ICANS 2.1% (no grade 3/4). OS immature. Full protocol/supplement and QoL/PRO status remain open.",
+      "disposition": "held",
+      "hold_reason": "Official ASH primary abstract and registry identity verified; no primary DOI or PMID for the abstract was verified, so the strict release gate cannot accept this candidate until an exact primary DOI/title is resolved or the release validator's DOI requirement is satisfied. Full supplement/protocol and PRO/QoL status also require reconciliation.",
+      "next_action": "Retrieve the complete Blood supplement record and any DOI; inspect protocol/registry history, dose/exposure and infection prophylaxis amendment; reconcile all grade 3–5 events, discontinuations, PRO and OS maturity; do not confuse with MagnetisMM-32 (NCT06152575), a distinct trial."
     }
   ],
   "excluded_candidates": [],
@@ -304,7 +338,8 @@
     "Nine candidates only; no padding to ten.",
     "No new trial page or roster/index/archive entry was created.",
     "Six primary peer-reviewed publication records were verified; three remain conference/sponsor-only.",
-    "Follow-up source checks on 28 Dec verified DOI-identified Blood conference abstracts for EPCORE DLBCL-4 (10.1182/blood-2026-919), LOTIS-5 (10.1182/blood-2026-920), and MagnetisMM-32 (10.1182/blood-2026-lba-5). These are conference abstracts, not full peer-reviewed primary trial articles; all remain held for supplement/protocol and complete page QA."
+    "Follow-up source checks on 28 Dec verified DOI-identified Blood conference abstracts for EPCORE DLBCL-4 (10.1182/blood-2026-919), LOTIS-5 (10.1182/blood-2026-920), and MagnetisMM-32 (10.1182/blood-2026-lba-5). These are conference abstracts, not full peer-reviewed primary trial articles; all remain held for supplement/protocol and complete page QA.",
+    "MagnetisMM-5 (NCT05020236) was added as a tenth new-to-main candidate after a current ASH primary abstract and ClinicalTrials.gov record check. It is distinct from MagnetisMM-32 (NCT06152575); no primary DOI/PMID was verified, so it remains held."
   ],
   "backlog_slot": {
     "slot": 4,
