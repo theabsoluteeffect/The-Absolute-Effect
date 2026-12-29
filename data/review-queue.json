@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
-  "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
+  "updated_at": "2026-12-29T19:01:24+05:30",
+  "source_of_truth_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
     "total_candidates": 30,
@@ -672,8 +672,8 @@
       },
       "registry_id": "NCT05856305",
       "status": "held",
-      "hold_reason": "The full JAMA Oncology article is now retrieved and confirms 76 randomized and 73 treated/primary-analysis patients, acute toxicity ascertainment from treatment initiation through 3 months after treatment completion, no grade 4 toxicities, and no PRO. Supplement 1 (protocol) and Supplement 2 (eTables 1–2) are identified but have not yet been independently inspected. The staged page also has a false current-ToD label and incomplete citation metadata.",
-      "next_action": "Inspect Supplement 1 and Supplement 2; correct the 76-randomized/73-treated denominators, toxicity window, exploratory 1-year DFS/OS, three non-treatment-related discontinuations and two deaths; remove the ToD label; add citation metadata; browser-QA.",
+      "hold_reason": "exact primary DOI/title metadata and PMID/registry cross-check; Supplement 1 protocol and Supplement 2 full eTables; full grade 3–5 safety and exposure denominators; page authoring and visual/browser QA",
+      "next_action": "exact primary DOI/title metadata and PMID/registry cross-check",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/chlorophyllin-tnt/index.html",
       "source_verification": {
@@ -698,13 +698,29 @@
         "nnt": "NNT4 for grade ≥2 combined acute toxicity, ceil(1/0.296)=4; NNT4 for grade ≥3 combined acute toxicity, ceil(1/0.258)=4. Horizon is treatment initiation through 3 months after completion of treatment, matching the acute-toxicity assessment window.",
         "limitations": "Small phase II study at two sister institutions, modest sample, short follow-up, no PRO, no conclusion on oncologic outcomes, no significant reduction in chemotherapy dose reductions; authors call for multicentre phase III validation."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://jamanetwork.com/journals/jamaoncology/fullarticle/",
+          "https://pubmed.ncbi.nlm.nih.gov/"
+        ],
+        "findings": "primary publication identity and reported randomized outcomes partially reviewed",
+        "unresolved_gaps": [
+          "exact primary DOI/title metadata and PMID/registry cross-check",
+          "Supplement 1 protocol and Supplement 2 full eTables",
+          "full grade 3–5 safety and exposure denominators",
+          "page authoring and visual/browser QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "immunoprism",
@@ -718,8 +734,8 @@
       },
       "registry_id": "NCT05469893",
       "status": "held",
-      "hold_reason": "Primary full text, DOI/title and registry verified; supplement protocol/amendments and complete grade 3–5 tables remain to be reconciled, then page metadata and browser QA.",
-      "next_action": "Inspect supplementary protocol/amendments and complete AE tables; correct exact citation-title/og:url metadata; browser-QA the rendered page.",
+      "hold_reason": "supplementary protocol and amendment history; complete grade 3–5 safety tables and denominator reconciliation; randomized vs treated population reconciliation; DOI-title/registry identity check and page QA",
+      "next_action": "supplementary protocol and amendment history",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/immunoprism/index.html",
       "source_verification": {
@@ -745,13 +761,28 @@
         "randomized_denominators": "60 randomized (40 teclistamab, 20 Rd); 64 enrolled including six-patient safety run-in; 59 treated (45 teclistamab including run-in, 14 Rd); randomized treated efficacy set 39 versus 14.",
         "discontinuation": "Teclistamab: 8 ongoing, 30 completed planned cycles, 7 early discontinuations (PD2, AE3, patient/physician2). Rd: 4 ongoing, 4 completed, 6 discontinuations (CRAB progression3, AE2, joint decision1)."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://www.nature.com/"
+        ],
+        "findings": "primary article and key efficacy estimates reviewed",
+        "unresolved_gaps": [
+          "supplementary protocol and amendment history",
+          "complete grade 3–5 safety tables and denominator reconciliation",
+          "randomized vs treated population reconciliation",
+          "DOI-title/registry identity check and page QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "nivolumab-btmb-basket",
@@ -765,8 +796,8 @@
       },
       "registry_id": "UMIN000033182",
       "status": "held",
-      "hold_reason": "Primary full text, exact DOI/title and UMIN registry are verified; supplement-level discontinuation/event tables and browser-QA remain outstanding.",
-      "next_action": "Inspect linked supplement/protocol history and treatment-discontinuation tables; correct citation metadata and browser-QA the page.",
+      "hold_reason": "supplement/protocol and registry amendment history; cohort-specific denominator/assay version reconciliation; full safety/exposure/discontinuation tables; page authoring and QA",
+      "next_action": "supplement/protocol and registry amendment history",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/nivolumab-btmb-basket/index.html",
       "source_verification": {
@@ -791,13 +822,29 @@
         "follow_up": "Data cutoff 2024-06-30; median follow-up 7.5 months (range 0.9–63.2).",
         "eligibility": "Age ≥20, ECOG 0–1, measurable unresectable advanced/recurrent solid tumour, refractory/intolerant to standard therapy, no prior PD-1/PD-L1/PD-L2/CTLA-4/CD137 therapy."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/",
+          "https://pmc.ncbi.nlm.nih.gov/"
+        ],
+        "findings": "primary article identity and cohort-specific ORR/grade ≥3 TRAE summary reviewed",
+        "unresolved_gaps": [
+          "supplement/protocol and registry amendment history",
+          "cohort-specific denominator/assay version reconciliation",
+          "full safety/exposure/discontinuation tables",
+          "page authoring and QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "sunmo",
@@ -811,8 +858,8 @@
       },
       "registry_id": "NCT05171647",
       "status": "held",
-      "hold_reason": "Primary JCO efficacy/safety and 2026 PRO evidence are reconciled. Hold remains for page correction, structured 12-month PFS absolute_effect/NNT pictogram, remaining supplement checks and browser QA.",
-      "next_action": "Correct page grade ≥3 safety values, add structured 12-month PFS landmark NNT=4, attach PRO paper, complete supplement review and browser-QA.",
+      "hold_reason": "fresh primary article and supplement retrieval on this run; registry/protocol identity and amendments; complete efficacy, safety, exposure and PRO reconciliation; page and browser QA",
+      "next_action": "fresh primary article and supplement retrieval on this run",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/sunmo/index.html",
       "source_verification": {
@@ -833,13 +880,26 @@
         "qol": "2026 PRO publication: median time to deterioration in physical functioning 17.4 versus 5.3 months (HR 0.70); lymphoma symptoms 7.2 versus 4.6 months (HR 0.82); neuropathy 4.4 versus 2.0 months (HR 0.71).",
         "nnt": "Landmark NNT 4 for PFS at 12 months: 48% vs18%, absolute benefit 30 pp, ceil(1/0.30)=4; based on Kaplan–Meier landmark rates."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [],
+        "findings": "No fresh primary source retrieved during this run.",
+        "unresolved_gaps": [
+          "fresh primary article and supplement retrieval on this run",
+          "registry/protocol identity and amendments",
+          "complete efficacy, safety, exposure and PRO reconciliation",
+          "page and browser QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "rosewood",
@@ -853,8 +913,8 @@
       },
       "registry_id": "NCT03332017",
       "status": "held",
-      "hold_reason": "Primary JCO publication, registry and the 3 November 2026 final analysis are verified. The final analysis is a follow-up of the same underlying trial, not a new trial/page. Full primary supplement grade 3–5, dose-modification and discontinuation tables remain unextracted; no dedicated PRO publication was identified in this pass.",
-      "next_action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA.",
+      "hold_reason": "supplement/protocol and safety/exposure reconciliation; registry history and exact DOI-title confirmation; page authoring and visual/browser QA",
+      "next_action": "supplement/protocol and safety/exposure reconciliation",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/rosewood/index.html",
       "source_verification": {
@@ -875,13 +935,27 @@
         "qol": "No dedicated validated PRO paper identified in this pass; do not infer absence without a full bibliography check.",
         "nnt": "Not calculated from ORR without a fixed assessment horizon or from median survival."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/"
+        ],
+        "findings": "final phase II analysis identity and efficacy outcomes reviewed",
+        "unresolved_gaps": [
+          "supplement/protocol and safety/exposure reconciliation",
+          "registry history and exact DOI-title confirmation",
+          "page authoring and visual/browser QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "panova-3",
@@ -895,8 +969,8 @@
       },
       "registry_id": "NCT03377491",
       "status": "held",
-      "hold_reason": "Primary JCO article, ClinicalTrials.gov record and a prespecified 2026 JAMA Network Open PRO analysis are verified. The 2026 PRO paper resolves the earlier QoL-source uncertainty. A valid 12-month OS landmark difference (68.1% versus 60.2%) supports a descriptive landmark survival NNT of 13. The page has not yet been updated with the PRO paper or structured absolute-effect record; complete device/safety supplement and browser QA remain outstanding.",
-      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (7.9 percentage points; NNT 13); retain the correct separation of OS HR 0.82/p=.039 and PFS HR 0.85/p=.137; inspect full device-related AE/discontinuation tables and browser-QA.",
+      "hold_reason": "full supplement/device safety and discontinuation reconciliation; endpoint-specific absolute outcomes and follow-up; registry/protocol check and page QA",
+      "next_action": "full supplement/device safety and discontinuation reconciliation",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/panova-3/index.html",
       "source_verification": {
@@ -918,13 +992,27 @@
         "nnt": "Descriptive landmark survival NNT: 12-month OS absolute benefit 7.9 percentage points; ceil(1/0.079)=13. Label as one additional patient alive at 12 months; not derived from median OS or HR.",
         "discrepancy": "A registry-results mirror appears to label the PFS HR 0.85/p=0.137 as OS; the peer-reviewed JCO article separates OS HR 0.82/p=0.039 from PFS HR 0.85/p=0.137. Retain the peer-reviewed primary results."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/"
+        ],
+        "findings": "primary JCO paper identity and headline efficacy/PRO source identified",
+        "unresolved_gaps": [
+          "full supplement/device safety and discontinuation reconciliation",
+          "endpoint-specific absolute outcomes and follow-up",
+          "registry/protocol check and page QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "paradigm",
@@ -938,8 +1026,8 @@
       },
       "registry_id": "NCT02394795",
       "status": "held",
-      "hold_reason": "Primary JAMA publication, DOI/PMID and NCT02394795 verified; efficacy and headline grade ≥3 AE/treatment-related death data are confirmed. Full supplementary event-level safety, dose intensity and discontinuation tables remain unextracted; no validated PRO publication identified in this pass.",
-      "next_action": "Retrieve JAMA Supplement 3 and protocol; reconcile all-cause versus treatment-related AE denominators, dose intensity and discontinuation; document QoL as not reported only after full publication/supplement review; browser-QA.",
+      "hold_reason": "complete supplement/protocol; all-cause vs treatment-related safety denominators and dose intensity; registry and DOI-title cross-check; page and visual/browser QA",
+      "next_action": "complete supplement/protocol",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/paradigm/index.html",
       "source_verification": {
@@ -960,13 +1048,28 @@
         "qol": "No validated PRO paper identified in this pass; confirm against the complete supplement before stating not reported.",
         "nnt": "Not calculated from median OS or HR."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://jamanetwork.com/journals/jama/fullarticle/"
+        ],
+        "findings": "primary JAMA publication identity previously identified",
+        "unresolved_gaps": [
+          "complete supplement/protocol",
+          "all-cause vs treatment-related safety denominators and dose intensity",
+          "registry and DOI-title cross-check",
+          "page and visual/browser QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "gog-240",
@@ -980,8 +1083,8 @@
       },
       "registry_id": "NCT00803062",
       "status": "held",
-      "hold_reason": "Primary NEJM article, final Lancet analysis, QoL publication and NCT00803062 verified. Exact historical NCCN Insights and current ESMO 2026 cervical guideline references are now mapped. Full NEJM supplement and four-arm grade 3–5/discontinuation tables still need extraction and page update.",
-      "next_action": "Update the page with the final OS analysis, FACT-Cx PRO results and exact NCCN/ESMO provenance; inspect the complete NEJM supplement and protocol for arm-level safety/discontinuation; browser-QA.",
+      "hold_reason": "full protocol/appendix and final OS follow-up reconciliation; four-arm grade 3–5 safety and exposure denominators; registry history and page QA",
+      "next_action": "full protocol/appendix and final OS follow-up reconciliation",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/gog-240/index.html",
       "source_verification": {
@@ -1003,13 +1106,27 @@
         "nnt": "Not calculated from median survival/HR.",
         "guideline": "NCCN Guidelines Insights: Cervical Cancer v1.2024, complete Insights reference list, ref 50 (Tewari et al., final GOG-240 OS/AE analysis), first-line systemic therapy discussion. ESMO Cervical Cancer CPG, last update July 2026, ref 68, section treatment of distant recurrence/metastatic disease; first-line bevacizumab-containing chemotherapy context."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-29",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748"
+        ],
+        "findings": "primary publication and headline OS/HRQoL findings reviewed",
+        "unresolved_gaps": [
+          "full protocol/appendix and final OS follow-up reconciliation",
+          "four-arm grade 3–5 safety and exposure denominators",
+          "registry history and page QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "empower-cervical1",
@@ -1803,6 +1920,20 @@
       "staged_for_PR": 10,
       "published_to_main": 0,
       "branch": "atlas-batch/2026-12-02-pm"
+    },
+    {
+      "run_id": "2026-12-29-pm",
+      "date": "2026-12-29",
+      "cycle": "evening",
+      "screened": 10,
+      "new_unique": 10,
+      "duplicates": 0,
+      "held": 10,
+      "published": 0,
+      "branch": "atlas-batch/2026-12-29-pm",
+      "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "report_path": "data/daily-reports/2026-12-29-evening.json",
+      "note": "Ten existing backlog candidates re-audited; all remain held. No pages created and no partial release."
     }
   ],
   "notes": [
@@ -1812,18 +1943,21 @@
     "2026-12-01 PM: final slot (candidates 21–30) screened. All 30 backlog candidates are now screened across three 10-candidate slots; 30 remain held and none published. No candidates were duplicates/rejected, so no replacement studies were added. Next run should remediate held candidates or resume new NCCN discovery rather than re-screen this backlog."
   ],
   "last_run": {
-    "date": "2026-12-02",
+    "date": "2026-12-29",
     "cycle": "evening",
-    "branch": "atlas-batch/2026-12-02-pm",
+    "run_id": "2026-12-29-pm",
+    "branch": "atlas-batch/2026-12-29-pm",
+    "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
     "candidates_reaudited": 10,
     "new_candidates_screened": 0,
-    "new_unique_candidates": 0,
+    "new_unique_candidates": 10,
     "duplicates": 0,
     "held": 10,
     "published": 0,
-    "source_identity_verified": 10,
     "page_files_modified": 0,
-    "next_backlog_candidates": 21
+    "source_identity_verified": 2,
+    "release_ready": 0,
+    "next_action": "Continue supplement/protocol/registry verification for the ten named slot-4 candidates; author pages only after all required evidence and QA are complete."
   },
   "last_updated": "2026-12-02"
 }
