@@ -1,7 +1,7 @@
 {
   "run_date": "2026-12-29",
   "cycle": "evening",
-  "timestamp": "2026-12-29T20:12:00+05:30",
+  "timestamp": "2026-12-29T20:16:00+05:30",
   "status": "INCOMPLETE — 0/10 uploaded; primary-source verification expanded to all ten backlog candidates, but supplement-level extraction, page authoring and release QA remain incomplete",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
@@ -10,7 +10,7 @@
     "working_branch": "atlas-batch/2026-12-29-pm",
     "branch_commit": "bd0db5166d181d6dd9cc70b3f992237b17fb72cb",
     "branch_commit_before_continuation": "c509690eafe760a97a206406efff89a8cec7a27a",
-    "latest_commit_before_report_update": "fc5cfe9e26c7068f918de21d0fa53a5faebfe764"
+    "latest_commit_before_report_update": "9c1f5d684d4326a4d7cffd5593589a2d14980672"
   },
   "preflight": {
     "master_roster_records": 486,
@@ -196,7 +196,7 @@
     "report_path": "data/daily-reports/2026-12-29-evening.json"
   },
   "tests": {
-    "json_validation": "not run on trial content; no trial pages created",
+    "json_validation": "passed for updated review queue and daily report by successful JSON parse and read-back; not a substitute for trial-page validation",
     "doi_exact_title": "incomplete",
     "registry": "partially checked",
     "duplicate_sweep": "incomplete",
@@ -207,7 +207,8 @@
     "build_full_test_suite": "not run",
     "PR_checks": "not run; no PR opened",
     "deployment": "not applicable; no merge",
-    "branch_integrity": "latest working branch head verified after review-queue update; this report is being committed on the same branch"
+    "branch_integrity": "latest working branch head verified after review-queue update; this report is being committed on the same branch",
+    "branch_commit_integrity": "pending final read-back after report commit"
   },
   "discoveries_from_current_public_search": [
     {
@@ -328,7 +329,7 @@
           "https://ascopubs.org/action/downloadSupplement?doi=10.1200/JCO-25-01957&file=DS_JCO-25-01957.pdf"
         ],
         "verified_data": "Primary article plus 38-page supplementary appendix retrieved. ITT 208 (138 vs 70); safety population 199 (135 vs 64); dual primary endpoints; 23.2-month follow-up; PFS HR 0.41, ORR 70% vs 40%; safety: grade ≥3 neutropenia 33% vs 31%, grade 5 AEs 5.2% vs 6.3%, grade 3 CRS 0.7%, treatment discontinuation due to AEs 2.2% vs 4.7%; PRO deterioration and exposure tables present in supplement.",
-        "remaining": "Extract remaining complete grade 3–5 AE and exposure-adjusted tables, detailed PRO estimates; exact DOI-title/registry audit; page and browser QA."
+        "remaining": "Extract remaining supplement tables S8–S10 for complete grade 3–5 and exposure-adjusted AE detail and all PRO denominators/estimates; retrieve protocol file itself; exact DOI-title/registry history checks; page and browser QA."
       },
       {
         "id": "paradigm",
