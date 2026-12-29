@@ -36,13 +36,32 @@
   },
   "backlog_slot4": {
     "target_candidates": 10,
-    "records_with_metadata": 8,
-    "missing_candidate_records": [
-      "empower-cervical-1",
-      "innovativ-301"
+    "records_with_metadata": 10,
+    "missing_candidate_records": [],
+    "recovered_this_run": [
+      {
+        "trial_id": "empower-cervical-1",
+        "trial": "EMPOWER-Cervical 1 / GOG-3016 / ENGOT-cx9",
+        "doi": "10.1056/NEJMoa2112187",
+        "pmid": "35139273",
+        "registry_id": "NCT03257267",
+        "identity": "verified",
+        "release_status": "held",
+        "reason": "Retrieve NEJM supplement/protocol and reconcile full grade 3–5 AE/discontinuation denominators, exposure and all QoL tables; integrate final OS and PRO follow-ups; complete DOI/registry identity and browser QA."
+      },
+      {
+        "trial_id": "innovativ-301",
+        "trial": "innovaTV 301 / ENGOT-cx12 / GOG-3057",
+        "doi": "10.1056/NEJMoa2313811",
+        "pmid": "38959480",
+        "registry_id": "NCT04697628",
+        "identity": "verified",
+        "release_status": "held",
+        "reason": "Retrieve NEJM supplement and protocol; reconcile grade 3–5 ocular, neuropathy, bleeding and other AEs, discontinuation/exposure, QoL and follow-up maturity; complete browser QA."
+      }
     ],
-    "status": "INCOMPLETE",
-    "reason": "Two IDs are listed in next_slot_candidates but have no matching candidate records in items or backlog."
+    "status": "INCOMPLETE — 0/10 release-ready",
+    "reason": "All ten candidate identities are now represented, but full supplement/protocol safety, exposure, QoL and browser QA remain outstanding."
   },
   "candidate_screen": {
     "screened": 10,
@@ -213,7 +232,8 @@
       "evidence_index_unique_trial_links": 479,
       "missing_roster_index_links": 0,
       "extra_index_links": 0
-    }
+    },
+    "backlog_metadata_recovered": 2
   },
   "guidelines": {
     "reviewed": [
@@ -268,10 +288,9 @@
     "uploads": 0
   },
   "next_actions": [
-    "Recover the exact identities and source extraction for empower-cervical-1 and innovativ-301.",
-    "Complete supplement/protocol verification for ten screened candidates; do not release abstract-only studies without primary evidence.",
-    "Reconcile 480 canonical page files against 486 roster records and 17 archive entries; complete manual clinical and visual QA.",
-    "Obtain authorised current NCCN full guideline/reference list before claiming exact recommendation provenance."
+    "Complete full supplement/protocol verification for all ten slot-4 backlog candidates; no candidate is release-ready yet.",
+    "Complete carry-forward audit of ten recent haematology/myeloma/TNBC candidates and source supplements.",
+    "Complete page-by-page manual audit of 480 canonical pages and guideline freshness review."
   ],
   "candidate_screen_note": "The ten candidates in this screen were already present as held records in the persistent review queue. This run re-audited them; it did not add ten new unique candidates.",
   "commit_sha_before_final_report_update": "05e611b278ddceda80ce510d73e36cf06136bf47",
