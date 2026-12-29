@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:05:00+05:30",
+  "updated_at": "2026-12-29T20:15:00+05:30",
   "source_of_truth_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -859,8 +859,8 @@
       },
       "registry_id": "NCT05171647",
       "status": "held",
-      "hold_reason": "Reconcile full supplement/protocol and complete grade 3–5 safety, exposure, discontinuation and PRO tables; Verify exact DOI-title metadata and registry history; extract exact PRO instrument estimates and denominators; Complete canonical page and visual/browser QA",
-      "next_action": "Reconcile full supplement/protocol and complete grade 3–5 safety, exposure, discontinuation and PRO tables; Verify exact DOI-title metadata and registry history; extract exact PRO instrument estimates and denominators; Complete canonical page and visual/browser QA",
+      "hold_reason": "Extract all supplement tables S8–S10 for complete grade 3–5 and exposure-adjusted AE detail and all PRO instrument denominators/estimates; Retrieve and inspect protocol file; verify exact DOI-to-title and registry record history; Complete canonical page, endpoint visualization/arithmetic and browser QA",
+      "next_action": "Extract all supplement tables S8–S10 for complete grade 3–5 and exposure-adjusted AE detail and all PRO instrument denominators/estimates; Retrieve and inspect protocol file; verify exact DOI-to-title and registry record history; Complete canonical page, endpoint visualization/arithmetic and browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/sunmo/index.html",
       "source_verification": {
@@ -890,17 +890,18 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
+        "review_type": "primary JCO full text plus 38-page supplementary appendix retrieved and reviewed; protocol link located but protocol file itself not yet retrieved; final page QA incomplete",
         "verified_sources": [
           "https://ascopubs.org/doi/10.1200/JCO-25-01957",
           "https://pubmed.ncbi.nlm.nih.gov/41037766/",
+          "https://ascopubs.org/action/downloadSupplement?doi=10.1200/JCO-25-01957&file=DS_JCO-25-01957.pdf",
           "https://clinicaltrials.gov/study/NCT05171647"
         ],
-        "findings": "Full JCO primary article and PubMed record verified: DOI 10.1200/JCO-25-01957, PMID 41037766, NCT05171647. Phase III randomized 2:1, transplant-ineligible relapsed/refractory LBCL after ≥1 prior therapy; 208 randomized (Mosun-Pola 138, R-GemOx 70), median follow-up 23.2 months. Dual primary endpoints centrally assessed ORR and PFS. Mosun-Pola: subcutaneous mosunetuzumab 5 mg day 1, 45 mg days 8/15 cycle 1, then 45 mg day 1 cycles 2–8; polatuzumab vedotin 1.8 mg/kg IV day 1 cycles 1–6; control rituximab 375 mg/m², gemcitabine 1000 mg/m² and oxaliplatin 100 mg/m² day 1 for up to 8 cycles q14 days (extend to 21 days if needed). PFS 11.5 vs 3.8 mo, HR 0.41 (95% CI 0.3–0.6), p<.0001; ORR 70% vs 40%, CR 51% vs 24%; 12-mo PFS 48% vs18%; interim OS HR 0.80 (95% CI 0.5–1.2), p=.28. Grade ≥2 CRS and tocilizumab use <5%; PROs improved. Median cycles 8/6 vs 5; treatment completion 60% vs31%. Complete grade 3–5 toxicity, PRO estimates and supplement details still need full extraction.",
+        "findings": "208 randomized (138 Mosun-Pola, 70 R-GemOx); ITT 208, safety population 199 (135 vs 64); median follow-up 23.2 months. Dual primary endpoints centrally assessed ORR and PFS. PFS 11.5 vs 3.8 months, HR 0.41 (95% CI 0.3–0.6), p<.0001; ORR 70% vs 40%; CR 51% vs 24%. Safety: grade ≥3 neutropenia 33% vs 31%; grade 5 AEs 5.2% vs 6.3%; grade 3 CRS 0.7%, no grade 4–5 CRS; AE-related treatment discontinuation 2.2% vs 4.7%. Supplement includes exposure-adjusted safety and PRO analyses: median time to clinically meaningful deterioration in physical functioning 17.4 vs 5.3 months (HR 0.70, 95% CI 0.4–1.1); lymphoma symptoms 7.2 vs 4.6 months (HR 0.82, 95% CI 0.5–1.3).",
         "unresolved_gaps": [
-          "Reconcile full supplement/protocol and complete grade 3–5 safety, exposure, discontinuation and PRO tables",
-          "Verify exact DOI-title metadata and registry history; extract exact PRO instrument estimates and denominators",
-          "Complete canonical page and visual/browser QA"
+          "Extract all supplement tables S8–S10 for complete grade 3–5 and exposure-adjusted AE detail and all PRO instrument denominators/estimates",
+          "Retrieve and inspect protocol file; verify exact DOI-to-title and registry record history",
+          "Complete canonical page, endpoint visualization/arithmetic and browser QA"
         ],
         "release_status": "held — not release-ready"
       }
