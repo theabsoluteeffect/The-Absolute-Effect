@@ -1,14 +1,16 @@
 {
   "run_date": "2026-12-29",
   "cycle": "evening",
-  "timestamp": "2026-12-29T19:01:24+05:30",
-  "status": "INCOMPLETE — 0/10 uploaded; 10/10 candidates held",
+  "timestamp": "2026-12-29T19:49:00+05:30",
+  "status": "INCOMPLETE — 0/10 uploaded; four backlog candidates received materially deeper primary full-text verification; all ten remain held pending remaining mandatory evidence and release QA",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "base_branch": "main",
     "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
     "working_branch": "atlas-batch/2026-12-29-pm",
-    "branch_commit": "bd0db5166d181d6dd9cc70b3f992237b17fb72cb"
+    "branch_commit": "bd0db5166d181d6dd9cc70b3f992237b17fb72cb",
+    "branch_commit_before_continuation": "c509690eafe760a97a206406efff89a8cec7a27a",
+    "latest_commit_before_report_update": "275a43ddebec0976848217bb12651abfc781d23b"
   },
   "preflight": {
     "master_roster_records": 486,
@@ -204,7 +206,8 @@
     "release_validator": "not run",
     "build_full_test_suite": "not run",
     "PR_checks": "not run; no PR opened",
-    "deployment": "not applicable; no merge"
+    "deployment": "not applicable; no merge",
+    "branch_integrity": "latest working branch head verified after review-queue update; this report is being committed on the same branch"
   },
   "discoveries_from_current_public_search": [
     {
@@ -243,5 +246,91 @@
     "target": 1000,
     "remaining_to_target": 531,
     "source": "master roster audit field; roster has 486 records and 469 reported unique studies. Counts require future reconciliation before using as final canonical count."
+  },
+  "verification_continuation": {
+    "reviewed_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "rosewood",
+      "panova-3"
+    ],
+    "newly_verified_primary_sources": [
+      {
+        "id": "chlorophyllin-tnt",
+        "doi": "10.1001/jamaoncol.2026.4843",
+        "pmid": "43084277",
+        "registry": [
+          "NCT05856305",
+          "CTRI/2023/04/051458"
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+          "https://cdn.jamanetwork.com/article-minimal/2857374"
+        ],
+        "verified_data": "73 treated/analyzed; grade ≥2 combined acute toxicity 65% vs 94%, absolute reduction 29.6 pp, RR 0.69, p=.003; grade ≥3 27% vs 53%, absolute reduction 25.8 pp, RR 0.51, p=.03; all completed RT; chemotherapy dose reductions 11% vs 28%, p=.07.",
+        "remaining": "Supplement 1 protocol, Supplement 2 eTables, complete grade 3–5 AE and exposure tables; page/browser QA."
+      },
+      {
+        "id": "immunoprism",
+        "doi": "10.1038/s41591-026-04642-w",
+        "pmid": "42728379",
+        "registry": "NCT05469893",
+        "source_urls": [
+          "https://www.nature.com/articles/s41591-026-04642-w",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/"
+        ],
+        "verified_data": "64 enrolled, 59 treated (45 teclistamab, 14 Rd); protocol amended to cap teclistamab at 12 cycles/15 months vs original 24; CR 77.8% vs 0%; 2-y PFS 92% vs 49%, HR 0.15 (95% CI 0.04–0.59), p=.007; no deaths; grade 3 infections 20% vs 21%.",
+        "remaining": "Supplementary protocol/amendment history and complete grade 3–5 safety/exposure/discontinuation/QoL tables; randomized-vs-treated denominator reconciliation; page QA."
+      },
+      {
+        "id": "rosewood",
+        "doi": "10.1007/s11523-026-01268-3",
+        "pmid": "42975620",
+        "registry": "NCT03332017",
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+          "https://link.springer.com/article/10.1007/s11523-026-01268-3"
+        ],
+        "verified_data": "Final phase 2 analysis at 34.6-mo median follow-up; ORR 70.3% vs 44.4%, RD 25.5 pp (95% CI 11.8–39.3), p=.0003; CR 42.1% vs 19.4%; median PFS 22.1 vs 10.3 mo; OS HR 0.66 (95% CI 0.43–1.04), not significant; crossover complicates OS.",
+        "remaining": "Full safety/exposure supplement and protocol; exact DOI-title/registry history check; page/browser QA. Final analysis remains same underlying ROSEWOOD study."
+      },
+      {
+        "id": "panova-3",
+        "doi": "10.1200/JCO-25-00746",
+        "pmid": "40448572",
+        "registry": "NCT03377491",
+        "source_urls": [
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/"
+        ],
+        "verified_data": "571 randomized; OS 16.2 vs 14.2 mo, HR 0.82 (95% CI 0.68–0.99), p=.039; 1-y OS 68.1% vs 60.2%; PFS not significant; pain-free survival 15.2 vs 9.1 mo, HR 0.74 (95% CI 0.56–0.97), p=.027. Safety n=274 vs 273; grade ≥3 AEs 88.7% vs 84.3%; device-related grade ≥3 AEs 7.7%; device discontinuation due to AEs 8.4%.",
+        "remaining": "Full supplement/protocol; detailed PRO tables and exposure reconciliation; registry amendment and DOI-title check; page/browser QA."
+      }
+    ],
+    "other_new_primary_discoveries": [
+      {
+        "study": "HERTHENA-Lung02",
+        "doi": "10.1016/j.annonc.2026.12.005",
+        "pmid": "43211985",
+        "registry": "NCT05338970",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+        "status": "new discovery lead only; not duplicate-screened against complete live roster/page/archive/ToD/alias corpus; not added to backlog slot"
+      },
+      {
+        "study": "LAGOON",
+        "doi": "10.1016/j.jtho.2026.106248",
+        "pmid": "43143305",
+        "registry": "NCT05153239",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+        "status": "new discovery lead only; phase III primary publication reviewed; negative primary OS result; not duplicate-screened against complete live roster/page/archive/ToD/alias corpus; not added to backlog slot"
+      }
+    ],
+    "batch_gate": {
+      "expected": 10,
+      "pages_authored": 0,
+      "candidates_still_held": 10,
+      "reason": "Only four of ten candidates received deeper full-text review in this continuation. Supplements/protocols, complete safety/exposure/QoL extraction, exact DOI-title and registry checks, full duplicate sweep, canonical page authoring, visual/browser QA and strict release validator are not complete.",
+      "decision": "Do not open PR or merge partial batch."
+    }
   }
 }
