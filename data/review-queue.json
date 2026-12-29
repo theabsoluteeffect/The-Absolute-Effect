@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T19:49:00+05:30",
+  "updated_at": "2026-12-29T20:05:00+05:30",
   "source_of_truth_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -797,8 +797,8 @@
       },
       "registry_id": "UMIN000033182",
       "status": "held",
-      "hold_reason": "supplement/protocol and registry amendment history; cohort-specific denominator/assay version reconciliation; full safety/exposure/discontinuation tables; page authoring and QA",
-      "next_action": "supplement/protocol and registry amendment history",
+      "hold_reason": "Extract cohort-specific response denominators, efficacy confidence intervals and full grade 3–5 AE/exposure/discontinuation tables from supplement; Reconcile protocol amendment chronology, assay changes and UMIN registry history; verify nivolumab schedule from primary methods; Complete DOI-title metadata check, duplicate sweep, canonical page and visual/browser QA",
+      "next_action": "Extract cohort-specific response denominators, efficacy confidence intervals and full grade 3–5 AE/exposure/discontinuation tables from supplement; Reconcile protocol amendment chronology, assay changes and UMIN registry history; verify nivolumab schedule from primary methods; Complete DOI-title metadata check, duplicate sweep, canonical page and visual/browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/nivolumab-btmb-basket/index.html",
       "source_verification": {
@@ -824,7 +824,7 @@
         "eligibility": "Age ≥20, ECOG 0–1, measurable unresectable advanced/recurrent solid tumour, refractory/intolerant to standard therapy, no prior PD-1/PD-L1/PD-L2/CTLA-4/CD137 therapy."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening-follow-up",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -832,17 +832,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
         "verified_sources": [
-          "https://pubmed.ncbi.nlm.nih.gov/",
-          "https://pmc.ncbi.nlm.nih.gov/"
+          "https://www.sciencedirect.com/science/article/pii/S2059702926025238",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/",
+          "https://clinicaltrials.gov/"
         ],
-        "findings": "primary article identity and cohort-specific ORR/grade ≥3 TRAE summary reviewed",
+        "findings": "Full primary ESMO Open article and PMC text located: DOI 10.1016/j.esmoop.2026.108578, PMID 42854587, UMIN000033182. Multicenter open-label nonrandomized multibasket phase II in Japan. Study evolved through protocol amendments: initial Guardant360-defined GI bTMB cohorts 1/2 (28 and 4 patients), ultrahigh GI bTMB cohort (19), then a distinct all-solid-tumour bTMB-high cohort using FoundationOne Liquid CDx (19); only final bTMB-high cohort was prespecified inferential analysis, earlier cohorts descriptive. Four cohort ORRs 14.3%, 0%, 21.1%, 21.1%; overall grade ≥3 treatment-related AEs 8.6%; early week-3 ctDNA decline associated with longer PFS (HR 0.51, 95% CI 0.29–0.87). One evolving underlying trial with cohort/assay versions, not four studies. Full supplementary protocol/registry amendment chronology, cohort-specific safety/exposure, exact treatment schedule and denominators remain to be extracted.",
         "unresolved_gaps": [
-          "supplement/protocol and registry amendment history",
-          "cohort-specific denominator/assay version reconciliation",
-          "full safety/exposure/discontinuation tables",
-          "page authoring and QA"
+          "Extract cohort-specific response denominators, efficacy confidence intervals and full grade 3–5 AE/exposure/discontinuation tables from supplement",
+          "Reconcile protocol amendment chronology, assay changes and UMIN registry history; verify nivolumab schedule from primary methods",
+          "Complete DOI-title metadata check, duplicate sweep, canonical page and visual/browser QA"
         ],
         "release_status": "held — not release-ready"
       }
@@ -859,8 +859,8 @@
       },
       "registry_id": "NCT05171647",
       "status": "held",
-      "hold_reason": "fresh primary article and supplement retrieval on this run; registry/protocol identity and amendments; complete efficacy, safety, exposure and PRO reconciliation; page and browser QA",
-      "next_action": "fresh primary article and supplement retrieval on this run",
+      "hold_reason": "Reconcile full supplement/protocol and complete grade 3–5 safety, exposure, discontinuation and PRO tables; Verify exact DOI-title metadata and registry history; extract exact PRO instrument estimates and denominators; Complete canonical page and visual/browser QA",
+      "next_action": "Reconcile full supplement/protocol and complete grade 3–5 safety, exposure, discontinuation and PRO tables; Verify exact DOI-title metadata and registry history; extract exact PRO instrument estimates and denominators; Complete canonical page and visual/browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/sunmo/index.html",
       "source_verification": {
@@ -882,7 +882,7 @@
         "nnt": "Landmark NNT 4 for PFS at 12 months: 48% vs18%, absolute benefit 30 pp, ceil(1/0.30)=4; based on Kaplan–Meier landmark rates."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening-follow-up",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -890,14 +890,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
-        "verified_sources": [],
-        "findings": "No fresh primary source retrieved during this run.",
+        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
+        "verified_sources": [
+          "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+          "https://pubmed.ncbi.nlm.nih.gov/41037766/",
+          "https://clinicaltrials.gov/study/NCT05171647"
+        ],
+        "findings": "Full JCO primary article and PubMed record verified: DOI 10.1200/JCO-25-01957, PMID 41037766, NCT05171647. Phase III randomized 2:1, transplant-ineligible relapsed/refractory LBCL after ≥1 prior therapy; 208 randomized (Mosun-Pola 138, R-GemOx 70), median follow-up 23.2 months. Dual primary endpoints centrally assessed ORR and PFS. Mosun-Pola: subcutaneous mosunetuzumab 5 mg day 1, 45 mg days 8/15 cycle 1, then 45 mg day 1 cycles 2–8; polatuzumab vedotin 1.8 mg/kg IV day 1 cycles 1–6; control rituximab 375 mg/m², gemcitabine 1000 mg/m² and oxaliplatin 100 mg/m² day 1 for up to 8 cycles q14 days (extend to 21 days if needed). PFS 11.5 vs 3.8 mo, HR 0.41 (95% CI 0.3–0.6), p<.0001; ORR 70% vs 40%, CR 51% vs 24%; 12-mo PFS 48% vs18%; interim OS HR 0.80 (95% CI 0.5–1.2), p=.28. Grade ≥2 CRS and tocilizumab use <5%; PROs improved. Median cycles 8/6 vs 5; treatment completion 60% vs31%. Complete grade 3–5 toxicity, PRO estimates and supplement details still need full extraction.",
         "unresolved_gaps": [
-          "fresh primary article and supplement retrieval on this run",
-          "registry/protocol identity and amendments",
-          "complete efficacy, safety, exposure and PRO reconciliation",
-          "page and browser QA"
+          "Reconcile full supplement/protocol and complete grade 3–5 safety, exposure, discontinuation and PRO tables",
+          "Verify exact DOI-title metadata and registry history; extract exact PRO instrument estimates and denominators",
+          "Complete canonical page and visual/browser QA"
         ],
         "release_status": "held — not release-ready"
       }
@@ -1031,8 +1034,8 @@
       },
       "registry_id": "NCT02394795",
       "status": "held",
-      "hold_reason": "complete supplement/protocol; all-cause vs treatment-related safety denominators and dose intensity; registry and DOI-title cross-check; page and visual/browser QA",
-      "next_action": "complete supplement/protocol",
+      "hold_reason": "Retrieve corrected Supplement 3 and protocol; reconcile exact dose schedules, grade 3–5 AEs, dose intensity, discontinuation and QoL; Verify registry JRCTs031180204 and NCT02394795 relationship/history plus exact DOI-title metadata; Complete page authoring and browser QA",
+      "next_action": "Retrieve corrected Supplement 3 and protocol; reconcile exact dose schedules, grade 3–5 AEs, dose intensity, discontinuation and QoL; Verify registry JRCTs031180204 and NCT02394795 relationship/history plus exact DOI-title metadata; Complete page authoring and browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/paradigm/index.html",
       "source_verification": {
@@ -1054,7 +1057,7 @@
         "nnt": "Not calculated from median OS or HR."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -1062,16 +1065,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
         "verified_sources": [
-          "https://jamanetwork.com/journals/jama/fullarticle/"
+          "https://pubmed.ncbi.nlm.nih.gov/37071094/",
+          "https://cdn.jamanetwork.com/article-minimal/2803803",
+          "https://clinicaltrials.gov/study/NCT02394795"
         ],
-        "findings": "primary JAMA publication identity previously identified",
+        "findings": "Primary JAMA paper and PubMed metadata verified: Watanabe et al., DOI 10.1001/jama.2023.4428, PMID 37071094; PARADIGM, JRCTs031180204 / NCT02394795. Randomized trial comparing panitumumab versus bevacizumab added to first-line fluorouracil/oxaliplatin chemotherapy in RAS wild-type metastatic colorectal cancer, with prespecified left-sided focus. 802 total participants; 604 left-sided. In left-sided disease median OS 37.9 vs 34.3 months, HR 0.82; overall population median OS 36.2 vs 31.3 months, HR 0.84. JAMA correction DOI 10.1001/jama.2023.10533 corrected a discussion wording error, reference 27 and Supplement 3; use corrected online article/supplement. Exact treatment doses, complete safety/dose intensity/discontinuation and PRO not yet extracted.",
         "unresolved_gaps": [
-          "complete supplement/protocol",
-          "all-cause vs treatment-related safety denominators and dose intensity",
-          "registry and DOI-title cross-check",
-          "page and visual/browser QA"
+          "Retrieve corrected Supplement 3 and protocol; reconcile exact dose schedules, grade 3–5 AEs, dose intensity, discontinuation and QoL",
+          "Verify registry JRCTs031180204 and NCT02394795 relationship/history plus exact DOI-title metadata",
+          "Complete page authoring and browser QA"
         ],
         "release_status": "held — not release-ready"
       }
@@ -1088,8 +1092,8 @@
       },
       "registry_id": "NCT00803062",
       "status": "held",
-      "hold_reason": "full protocol/appendix and final OS follow-up reconciliation; four-arm grade 3–5 safety and exposure denominators; registry history and page QA",
-      "next_action": "full protocol/appendix and final OS follow-up reconciliation",
+      "hold_reason": "Extract all four factorial-arm grade 3–5 safety, fistula, thromboembolic, hypertension, dose exposure and discontinuation data from final paper/supplement; Reconcile protocol and registry history; extract HRQoL instrument/compliance and final OS context; Verify DOI-title/PMID metadata, page QA and visualisation",
+      "next_action": "Extract all four factorial-arm grade 3–5 safety, fistula, thromboembolic, hypertension, dose exposure and discontinuation data from final paper/supplement; Reconcile protocol and registry history; extract HRQoL instrument/compliance and final OS context; Verify DOI-title/PMID metadata, page QA and visualisation",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/gog-240/index.html",
       "source_verification": {
@@ -1112,7 +1116,7 @@
         "guideline": "NCCN Guidelines Insights: Cervical Cancer v1.2024, complete Insights reference list, ref 50 (Tewari et al., final GOG-240 OS/AE analysis), first-line systemic therapy discussion. ESMO Cervical Cancer CPG, last update July 2026, ref 68, section treatment of distant recurrence/metastatic disease; first-line bevacizumab-containing chemotherapy context."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -1120,15 +1124,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
         "verified_sources": [
-          "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748"
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
+          "https://pubmed.ncbi.nlm.nih.gov/28756902/",
+          "https://clinicaltrials.gov/study/NCT00803062"
         ],
-        "findings": "primary publication and headline OS/HRQoL findings reviewed",
+        "findings": "Primary NEJM article and final extended analysis identified: DOI 10.1056/NEJMoa1309748, PMID 24552320, NCT00803062; final OS/AE report PMID 28756902. Phase III 2×2 factorial trial, 452 patients with metastatic, persistent or recurrent cervical carcinoma; chemotherapy regimens cisplatin/paclitaxel or topotecan/paclitaxel, with or without bevacizumab 15 mg/kg IV q21d. Final OS 16.8 vs 13.3 months, HR 0.77 (95% CI 0.62–0.95), p=.007. Final analysis fistula (all grades) 15% vs 1% in previously irradiated patients; grade 3 fistula 6% vs <1%. Primary NEJM page includes protocol/statistical analysis plan and Supplementary Appendix; full four-arm AE and exposure table extraction still required.",
         "unresolved_gaps": [
-          "full protocol/appendix and final OS follow-up reconciliation",
-          "four-arm grade 3–5 safety and exposure denominators",
-          "registry history and page QA"
+          "Extract all four factorial-arm grade 3–5 safety, fistula, thromboembolic, hypertension, dose exposure and discontinuation data from final paper/supplement",
+          "Reconcile protocol and registry history; extract HRQoL instrument/compliance and final OS context",
+          "Verify DOI-title/PMID metadata, page QA and visualisation"
         ],
         "release_status": "held — not release-ready"
       }
@@ -1145,8 +1151,8 @@
       },
       "registry_id": "NCT03257267",
       "status": "held",
-      "hold_reason": "Primary NEJM article, final 2025 OS analysis, PRO publication, NCT03257267 and exact NCCN/ESMO cervical guideline mappings verified. Full NEJM supplement and PRO domain/denominator tables remain to be reconciled; page requires updated final OS and guideline context.",
-      "next_action": "Attach the final OS analysis and PRO paper; add NCCN Insights refs 64–66 and ESMO 2026 ref 72 with the ICI-naive restriction; inspect the full supplement for safety/discontinuation denominators and browser-QA.",
+      "hold_reason": "Extract Supplementary Appendix and protocol grade 3–5 AE, exposure, dose reduction and discontinuation denominators; Integrate PRO publication and later follow-up; verify any post-primary updates and registry history; Complete exact DOI-title validation, canonical page and browser QA",
+      "next_action": "Extract Supplementary Appendix and protocol grade 3–5 AE, exposure, dose reduction and discontinuation denominators; Integrate PRO publication and later follow-up; verify any post-primary updates and registry history; Complete exact DOI-title validation, canonical page and browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/empower-cervical1/index.html",
       "source_verification": {
@@ -1168,13 +1174,29 @@
         "nnt": "Not calculated from median survival/HR.",
         "guideline": "NCCN Insights v1.2024: ref 65 primary NEJM survival publication, ref 64 PRO publication, ref 66 long-term survival abstract; preferred second-line/subsequent therapy context. ESMO Cervical Cancer CPG, last update July 2026, ref 72; second-line after platinum in ICI-naive patients, cemiplimab [I,A], ESMO-MCBS 5; EMA approved, not FDA approved."
       },
-      "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_on": "2026-12-29",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187",
+          "https://pubmed.ncbi.nlm.nih.gov/35139273/",
+          "https://clinicaltrials.gov/study/NCT03257267"
+        ],
+        "findings": "Primary NEJM article, protocol and Supplementary Appendix are available and identity verified: DOI 10.1056/NEJMoa2112187, PMID 35139273, NCT03257267. Phase III open-label trial in recurrent/metastatic cervical carcinoma progressing after platinum-containing therapy for recurrence/metastases; prior bevacizumab and paclitaxel required unless unsuitable/unavailable. Cemiplimab 350 mg IV q3w up to 96 weeks versus investigator-choice chemotherapy (pemetrexed 500 mg/m² q3w, topotecan 1 mg/m² days 1–5, irinotecan 100 mg/m² weekly ×4, gemcitabine 1000 mg/m² days 1/8 q21d or vinorelbine 30 mg/m² days 1/8 q21d). 608 randomized (304/arm); median OS 12.0 vs 8.5 mo, HR 0.69 (95% CI 0.56–0.84), p<.001; PFS HR 0.75 (95% CI 0.63–0.89), p<.001; ORR 16.4% vs 6.3%; grade ≥3 AEs 45.0% vs 53.4%. PRO publication exists; detailed supplement safety/PRO tables and later follow-up still require extraction.",
+        "unresolved_gaps": [
+          "Extract Supplementary Appendix and protocol grade 3–5 AE, exposure, dose reduction and discontinuation denominators",
+          "Integrate PRO publication and later follow-up; verify any post-primary updates and registry history",
+          "Complete exact DOI-title validation, canonical page and browser QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "innovatv-301",
@@ -1188,8 +1210,8 @@
       },
       "registry_id": "NCT04697628",
       "status": "held",
-      "hold_reason": "Primary NEJM article, 2026 PRO publication, NCT04697628 and exact NCCN/ESMO cervical guideline mappings verified. A 12-month OS landmark difference of 13.4 percentage points supports a descriptive survival NNT of 8. The staged page has not yet been updated with the PRO paper, NNT record or current ESMO recommendation; full NEJM supplement remains unextracted.",
-      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (48.7% vs 35.3%; 13.4 percentage points; landmark NNT 8); add NCCN Insights ref63 and ESMO 2026 ref73; inspect full safety/eye-care/discontinuation supplement and browser-QA.",
+      "hold_reason": "Extract complete Supplementary Appendix/protocol: ocular toxicity mitigation, neuropathy, bleeding, grade 3–5 AE and discontinuation/exposure denominators; Extract PRO results and verify subsequent OS/follow-up publications and registry history; Verify exact DOI-title metadata and complete page/visual/browser QA",
+      "next_action": "Extract complete Supplementary Appendix/protocol: ocular toxicity mitigation, neuropathy, bleeding, grade 3–5 AE and discontinuation/exposure denominators; Extract PRO results and verify subsequent OS/follow-up publications and registry history; Verify exact DOI-title metadata and complete page/visual/browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/innovatv-301/index.html",
       "source_verification": {
@@ -1211,13 +1233,29 @@
         "nnt": "Descriptive landmark survival NNT: 12-month OS benefit 13.4 percentage points; ceil(1/0.134)=8, i.e. one additional patient alive at 12 months. Source: ESMO 2026 guideline ref 73 citing the primary NEJM trial; point estimate only.",
         "guideline": "NCCN Insights v1.2024 ref 63 (2023 Ann Oncol conference abstract LBA9); preferred second-line/subsequent option after chemotherapy. ESMO Cervical Cancer CPG, last update July 2026, ref 73; second-line after platinum, tisotumab vedotin [I,B], ESMO-MCBS 3, including patients with prior ICI."
       },
-      "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_on": "2026-12-29",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "primary publication full-text and authoritative registry-source verification; supplement-level extraction and page QA incomplete",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
+          "https://pubmed.ncbi.nlm.nih.gov/38959480/",
+          "https://clinicaltrials.gov/study/NCT04697628"
+        ],
+        "findings": "Primary NEJM article, protocol and Supplementary Appendix are available; identity verified: DOI 10.1056/NEJMoa2313811, PMID 38959480, NCT04697628. Phase III multinational open-label randomized study in recurrent/metastatic cervical cancer after one or two prior systemic therapies; 502 randomized (253 tisotumab vedotin, 249 investigator-choice chemotherapy); treated 250 and 239 respectively. Tisotumab vedotin 2.0 mg/kg IV q3w versus topotecan, vinorelbine, gemcitabine, irinotecan or pemetrexed. Primary OS: at interim median follow-up 10.8 months, median OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54–0.89), p=.004; 12-month OS 48.7% vs 35.3%; ORR 17.8% vs 5.2%. Treatment discontinuation for progressive disease 70.0% vs 77.5%. Full supplement and protocol links explicitly available on NEJM page. Complete ocular, neuropathy, bleeding, grade 3–5 AE, exposure/discontinuation and PRO extraction remain outstanding.",
+        "unresolved_gaps": [
+          "Extract complete Supplementary Appendix/protocol: ocular toxicity mitigation, neuropathy, bleeding, grade 3–5 AE and discontinuation/exposure denominators",
+          "Extract PRO results and verify subsequent OS/follow-up publications and registry history",
+          "Verify exact DOI-title metadata and complete page/visual/browser QA"
+        ],
+        "release_status": "held — not release-ready"
+      }
     },
     {
       "trial_id": "nrg-gy018",
