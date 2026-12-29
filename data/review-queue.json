@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T19:01:24+05:30",
+  "updated_at": "2026-12-29T19:49:00+05:30",
   "source_of_truth_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -672,8 +672,8 @@
       },
       "registry_id": "NCT05856305",
       "status": "held",
-      "hold_reason": "exact primary DOI/title metadata and PMID/registry cross-check; Supplement 1 protocol and Supplement 2 full eTables; full grade 3–5 safety and exposure denominators; page authoring and visual/browser QA",
-      "next_action": "exact primary DOI/title metadata and PMID/registry cross-check",
+      "hold_reason": "Retrieve and reconcile Supplement 1 protocol and Supplement 2 eTables, including all individual grade 3–5 AEs and denominators; Verify exact DOI-to-title metadata independently against Crossref/PubMed and reconcile CT.gov plus CTRI registry histories; Complete canonical page, endpoint-specific visualization/arithmetic and browser QA",
+      "next_action": "Retrieve and reconcile Supplement 1 protocol and Supplement 2 eTables, including all individual grade 3–5 AEs and denominators; Verify exact DOI-to-title metadata independently against Crossref/PubMed and reconcile CT.gov plus CTRI registry histories; Complete canonical page, endpoint-specific visualization/arithmetic and browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/chlorophyllin-tnt/index.html",
       "source_verification": {
@@ -699,7 +699,7 @@
         "limitations": "Small phase II study at two sister institutions, modest sample, short follow-up, no PRO, no conclusion on oncologic outcomes, no significant reduction in chemotherapy dose reductions; authors call for multicentre phase III validation."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -707,17 +707,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary full-text and authoritative registry source re-review; supplement/protocol and page-level release verification incomplete",
         "verified_sources": [
-          "https://jamanetwork.com/journals/jamaoncology/fullarticle/",
-          "https://pubmed.ncbi.nlm.nih.gov/"
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+          "https://cdn.jamanetwork.com/article-minimal/2857374",
+          "https://clinicaltrials.gov/study/NCT05856305"
         ],
-        "findings": "primary publication identity and reported randomized outcomes partially reviewed",
+        "findings": "Primary JAMA Oncology article verified: Krishnatry et al., published 2026-11-25, DOI 10.1001/jamaoncol.2026.4843, PMID 43084277; registry NCT05856305 and CTRI/2023/04/051458. Double-blind phase 2 RCT; 73 treated/analyzed (chlorophyllin 37, placebo 36), locally advanced nonmetastatic mid/low rectal adenocarcinoma; chlorophyllin 750 mg/day vs placebo from 10–14 days before TNT to 3 months after; TNT included short-course RT, 18 weeks chemotherapy and brachytherapy boost. Grade ≥2 combined acute toxicity 24/37 (65%) vs 34/36 (94%), absolute reduction 29.6 percentage points (90% CI 15.2–43.9), RR 0.69 (90% CI 0.56–0.86), p=.003. Grade ≥3 10/37 (27%) vs 19/36 (53%), absolute reduction 25.8 points (90% CI 7.5–44.0), RR 0.51 (90% CI 0.30–0.86), p=.03. Grade ≥3 GI toxicity 1/37 (3%) vs 8/36 (22%), p=.01. All completed RT; chemotherapy dose reductions 4/37 (11%) vs 10/36 (28%), p=.07. The article and primary identity are verified; supplement 1 protocol and supplement 2 complete eTables have not yet been reconciled, so detailed safety/exposure and page QA remain open.",
         "unresolved_gaps": [
-          "exact primary DOI/title metadata and PMID/registry cross-check",
-          "Supplement 1 protocol and Supplement 2 full eTables",
-          "full grade 3–5 safety and exposure denominators",
-          "page authoring and visual/browser QA"
+          "Retrieve and reconcile Supplement 1 protocol and Supplement 2 eTables, including all individual grade 3–5 AEs and denominators",
+          "Verify exact DOI-to-title metadata independently against Crossref/PubMed and reconcile CT.gov plus CTRI registry histories",
+          "Complete canonical page, endpoint-specific visualization/arithmetic and browser QA"
         ],
         "release_status": "held — not release-ready"
       }
@@ -734,8 +734,8 @@
       },
       "registry_id": "NCT05469893",
       "status": "held",
-      "hold_reason": "supplementary protocol and amendment history; complete grade 3–5 safety tables and denominator reconciliation; randomized vs treated population reconciliation; DOI-title/registry identity check and page QA",
-      "next_action": "supplementary protocol and amendment history",
+      "hold_reason": "Retrieve and reconcile complete supplementary protocol and amendment history; establish randomized cohort versus safety run-in denominators; Extract all grade 3–5 adverse events, infections, exposure, discontinuation, immune toxicity and patient-reported outcomes from full tables; Independently verify DOI-title and registry metadata, then complete canonical page and visual/browser QA",
+      "next_action": "Retrieve and reconcile complete supplementary protocol and amendment history; establish randomized cohort versus safety run-in denominators; Extract all grade 3–5 adverse events, infections, exposure, discontinuation, immune toxicity and patient-reported outcomes from full tables; Independently verify DOI-title and registry metadata, then complete canonical page and visual/browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/immunoprism/index.html",
       "source_verification": {
@@ -762,7 +762,7 @@
         "discontinuation": "Teclistamab: 8 ongoing, 30 completed planned cycles, 7 early discontinuations (PD2, AE3, patient/physician2). Rd: 4 ongoing, 4 completed, 6 discontinuations (CRAB progression3, AE2, joint decision1)."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening-follow-up",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -770,16 +770,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary full-text and authoritative registry source re-review; supplement/protocol and page-level release verification incomplete",
         "verified_sources": [
-          "https://www.nature.com/"
+          "https://www.nature.com/articles/s41591-026-04642-w",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/",
+          "https://clinicaltrials.gov/study/NCT05469893"
         ],
-        "findings": "primary article and key efficacy estimates reviewed",
+        "findings": "Nature Medicine primary article and PMC full text reviewed: DOI 10.1038/s41591-026-04642-w, PMID 42728379, NCT05469893. Randomized phase 2 HR-SMM study with six-patient teclistamab safety run-in; 64 enrolled and 59 treated (45 teclistamab, 14 Rd). Teclistamab dosing was amended from up to 24 cycles to maximum 12 cycles/15 months; Rd was administered for up to 2 years. Eligible HR-SMM used 20-2-20 or equivalent risk criteria and/or additional high-risk features. Primary endpoint CR or better; CR 77.8% vs 0%; MRD negativity at 10^-5 82.2% with teclistamab; median follow-up 24.5 months; 2-year PFS 92% (95% CI 84–100) vs 49% (95% CI 26–91), HR 0.15 (95% CI 0.04–0.59), p=.007. No deaths; grade 3 infection 20% vs 21%; reported CRS grades 1–2 and no neurotoxicity. Primary article explicitly references Supplementary Information—ImmunoPRISM Study Protocol; protocol amendment history and full adverse-event tables/denominator-level extraction still require reconciliation. Do not conflate 64 enrolled with 59 treated or the safety run-in with randomized cohort.",
         "unresolved_gaps": [
-          "supplementary protocol and amendment history",
-          "complete grade 3–5 safety tables and denominator reconciliation",
-          "randomized vs treated population reconciliation",
-          "DOI-title/registry identity check and page QA"
+          "Retrieve and reconcile complete supplementary protocol and amendment history; establish randomized cohort versus safety run-in denominators",
+          "Extract all grade 3–5 adverse events, infections, exposure, discontinuation, immune toxicity and patient-reported outcomes from full tables",
+          "Independently verify DOI-title and registry metadata, then complete canonical page and visual/browser QA"
         ],
         "release_status": "held — not release-ready"
       }
@@ -913,8 +914,8 @@
       },
       "registry_id": "NCT03332017",
       "status": "held",
-      "hold_reason": "supplement/protocol and safety/exposure reconciliation; registry history and exact DOI-title confirmation; page authoring and visual/browser QA",
-      "next_action": "supplement/protocol and safety/exposure reconciliation",
+      "hold_reason": "Reconcile supplementary safety tables, exposure, dose modifications and discontinuation; retrieve protocol and amendment history; Verify primary DOI-title metadata and registry history; distinguish final analysis from original primary study publication in the canonical record; Complete page authoring, source-linked visualisation and browser QA",
+      "next_action": "Reconcile supplementary safety tables, exposure, dose modifications and discontinuation; retrieve protocol and amendment history; Verify primary DOI-title metadata and registry history; distinguish final analysis from original primary study publication in the canonical record; Complete page authoring, source-linked visualisation and browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/rosewood/index.html",
       "source_verification": {
@@ -936,7 +937,7 @@
         "nnt": "Not calculated from ORR without a fixed assessment horizon or from median survival."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -944,15 +945,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary full-text and authoritative registry source re-review; supplement/protocol and page-level release verification incomplete",
         "verified_sources": [
-          "https://pubmed.ncbi.nlm.nih.gov/42975620/"
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+          "https://link.springer.com/article/10.1007/s11523-026-01268-3",
+          "https://clinicaltrials.gov/study/NCT03332017"
         ],
-        "findings": "final phase II analysis identity and efficacy outcomes reviewed",
+        "findings": "Final phase 2 ROSEWOOD analysis verified (PMID 42975620; DOI 10.1007/s11523-026-01268-3; NCT03332017), median follow-up 34.6 months; randomized 2:1 in R/R follicular lymphoma after ≥2 prior lines. Zanubrutinib plus obinutuzumab versus obinutuzumab: ORR 70.3% vs 44.4%, risk difference 25.5 percentage points (95% CI 11.8–39.3), p=.0003; CR 42.1% vs 19.4%; median DoR 32.9 vs 14.0 months; median PFS 22.1 vs 10.3 months; median TTNT 51.7 vs 12.1 months. OS HR 0.66 (95% CI 0.43–1.04), not statistically significant; interpretation complicated by protocol-permitted crossover. Final article confirms no new safety signals but full supplement/protocol and grade 3–5 AE/exposure/discontinuation details remain to be reconciled. This final analysis is a follow-up publication for the existing ROSEWOOD study, not a separate underlying trial.",
         "unresolved_gaps": [
-          "supplement/protocol and safety/exposure reconciliation",
-          "registry history and exact DOI-title confirmation",
-          "page authoring and visual/browser QA"
+          "Reconcile supplementary safety tables, exposure, dose modifications and discontinuation; retrieve protocol and amendment history",
+          "Verify primary DOI-title metadata and registry history; distinguish final analysis from original primary study publication in the canonical record",
+          "Complete page authoring, source-linked visualisation and browser QA"
         ],
         "release_status": "held — not release-ready"
       }
@@ -969,8 +972,8 @@
       },
       "registry_id": "NCT03377491",
       "status": "held",
-      "hold_reason": "full supplement/device safety and discontinuation reconciliation; endpoint-specific absolute outcomes and follow-up; registry/protocol check and page QA",
-      "next_action": "full supplement/device safety and discontinuation reconciliation",
+      "hold_reason": "Retrieve full data supplement/protocol and reconcile all device-related/systemic grade 3–5 AE tables, exposure and discontinuation; Extract detailed QLQ-C30/PAN26 PRO definitions, estimates and denominators; verify registry amendment history and DOI-title metadata; Complete canonical page, outcome visualisation/arithmetic and browser QA",
+      "next_action": "Retrieve full data supplement/protocol and reconcile all device-related/systemic grade 3–5 AE tables, exposure and discontinuation; Extract detailed QLQ-C30/PAN26 PRO definitions, estimates and denominators; verify registry amendment history and DOI-title metadata; Complete canonical page, outcome visualisation/arithmetic and browser QA",
       "source_branch": "atlas-batch/2026-11-27-am",
       "source_page": "trial-pages/panova-3/index.html",
       "source_verification": {
@@ -993,7 +996,7 @@
         "discrepancy": "A registry-results mirror appears to label the PFS HR 0.85/p=0.137 as OS; the peer-reviewed JCO article separates OS HR 0.82/p=0.039 from PFS HR 0.85/p=0.137. Retain the peer-reviewed primary results."
       },
       "last_reviewed_on": "2026-12-29",
-      "last_reviewed_cycle": "evening",
+      "last_reviewed_cycle": "evening verification continuation",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
@@ -1001,15 +1004,17 @@
       "disposition": "new unique underlying study in existing backlog; held; not uploaded",
       "source_review_progress": {
         "reviewed_on": "2026-12-29",
-        "review_type": "evening preflight source recheck; partial primary-source review, not full supplement-level release verification",
+        "review_type": "primary full-text and authoritative registry source re-review; supplement/protocol and page-level release verification incomplete",
         "verified_sources": [
-          "https://pubmed.ncbi.nlm.nih.gov/"
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/",
+          "https://clinicaltrials.gov/study/NCT03377491"
         ],
-        "findings": "primary JCO paper identity and headline efficacy/PRO source identified",
+        "findings": "Full JCO primary article and PMC full text reviewed: DOI 10.1200/JCO-25-00746, PMID 40448572, NCT03377491. Global open-label phase III trial; 571 patients with newly diagnosed unresectable locally advanced pancreatic adenocarcinoma randomized to TTFields 150 kHz plus gemcitabine 1000 mg/m² and nab-paclitaxel 125 mg/m² on days 1, 8, 15 every 28 days, versus GnP alone. Primary endpoint OS: median 16.2 vs 14.2 months, HR 0.82 (95% CI 0.68–0.99), p=.039; 1-year OS 68.1% vs 60.2% (p=.029). PFS not significant (10.6 vs 9.3 months; HR 0.85, 95% CI 0.68–1.05; p=.137); ORR 36.1% vs 30.0%, p=.094. Pain-free survival 15.2 vs 9.1 months, HR 0.74 (95% CI 0.56–0.97), p=.027. Safety population n=274 vs 273; grade ≥3 AEs 88.7% vs 84.3%; device-related grade ≥3 AEs 7.7%; device-related AE discontinuation 23/274 (8.4%); chemotherapy discontinuation due to AEs 17.2% vs 15.8%. Device skin AEs 76.3%. QoL deterioration-free survival domains improved; detailed PRO analysis needs separate extraction. Article and safety tables are now substantially reviewed, but supplement/protocol, complete exposure/discontinuation, detailed PRO and registry amendments plus page/browser QA remain outstanding.",
         "unresolved_gaps": [
-          "full supplement/device safety and discontinuation reconciliation",
-          "endpoint-specific absolute outcomes and follow-up",
-          "registry/protocol check and page QA"
+          "Retrieve full data supplement/protocol and reconcile all device-related/systemic grade 3–5 AE tables, exposure and discontinuation",
+          "Extract detailed QLQ-C30/PAN26 PRO definitions, estimates and denominators; verify registry amendment history and DOI-title metadata",
+          "Complete canonical page, outcome visualisation/arithmetic and browser QA"
         ],
         "release_status": "held — not release-ready"
       }
