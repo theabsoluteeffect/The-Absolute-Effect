@@ -2765,8 +2765,8 @@
       "path": "data/master-trial-roster.json",
       "category": "stale_audit_metadata",
       "severity": "medium",
-      "evidence": "Main head f79e2e53ac26af03c722a9a7366c9fb19d38366b; roster last_quality_check remains 2026-11-14 and repair queue audit references older commits. Recursive tree has 480 trial-page index files and 728 blobs; roster has 486 records. Full reconciliation required.",
-      "action": "Reconcile IDs/paths/aliases against tree, archive, index, daily evidence and ToD; update counts only after exact comparison.",
+      "evidence": "Main head f79e2e53ac26af03c722a9a7366c9fb19d38366b; roster last_quality_check remains 2026-11-14. Structural reconciliation now verified: 486 roster entries map to 479 unique canonical paths; 480 page index files include one unrostered ROSEL redirect/stub; evidence index has exactly 479 unique links, with zero missing or extra links. Full manual clinical audit and freshness review remain incomplete.",
+      "action": "Keep exact structural counts; perform page-by-page primary-source and dated guideline freshness audit; update last_quality_check only after completing that audit.",
       "status": "open",
       "created_on": "2026-12-29",
       "last_reviewed_on": "2026-12-29"
