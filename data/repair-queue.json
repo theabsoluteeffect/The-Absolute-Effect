@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-29T07:57:22+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -2744,6 +2744,32 @@
       "evidence": "GitHub Actions strict validator and outcome visualization audit passed; shared renderer present, 0 manual-review pages, 0 missing primary sources, 0 missing renderers and 0 short pages; Cloudflare PR preview deployment successful. Manual visual inspection was not independently available.",
       "created_on": "2026-12-11",
       "completed_on": "2026-12-11"
+    },
+    {
+      "issue_id": "review-queue-slot4-missing-records-20261229",
+      "trial_id": null,
+      "trial": "Slot 4 backlog metadata reconciliation",
+      "path": "data/review-queue.json",
+      "category": "backlog_integrity",
+      "severity": "high",
+      "evidence": "active_backlog.next_slot_candidates lists ten IDs, but only eight matching candidate objects exist in items and none in backlog for empower-cervical-1 or innovativ-301. No source title, registry, DOI, canonical page path or primary evidence is available for those IDs in the live main queue.",
+      "action": "Recover exact candidate identity and source extraction from historical daily-evidence/branch history; do not infer identities from slugs.",
+      "status": "open",
+      "created_on": "2026-12-29",
+      "last_reviewed_on": "2026-12-29"
+    },
+    {
+      "issue_id": "audit-metadata-stale-20261229",
+      "trial_id": null,
+      "trial": "Repository audit metadata reconciliation",
+      "path": "data/master-trial-roster.json",
+      "category": "stale_audit_metadata",
+      "severity": "medium",
+      "evidence": "Main head f79e2e53ac26af03c722a9a7366c9fb19d38366b; roster last_quality_check remains 2026-11-14 and repair queue audit references older commits. Recursive tree has 480 trial-page index files and 728 blobs; roster has 486 records. Full reconciliation required.",
+      "action": "Reconcile IDs/paths/aliases against tree, archive, index, daily evidence and ToD; update counts only after exact comparison.",
+      "status": "open",
+      "created_on": "2026-12-29",
+      "last_reviewed_on": "2026-12-29"
     }
   ],
   "resolved_items": [
@@ -4318,20 +4344,16 @@
   },
   "last_updated": "2026-12-02",
   "last_run": {
-    "date": "2026-12-02",
+    "date": "2026-12-29",
     "cycle": "morning",
-    "branch": "atlas-batch/2026-12-02-am",
-    "screened_new": 0,
-    "reaudited": 10,
-    "new_unique": 0,
-    "held": 10,
-    "published": 0,
-    "repairs_closed": 0,
-    "validator_patch_staged": true,
-    "local_validator": "blocked — no network-enabled local checkout",
-    "main_unchanged": true,
-    "local_helper_tests": "6/6 passed locally with Node 22.16.0",
-    "branch_commit_sha": "9ec982c97bbecb306aef5acc2709c70c07ebde48"
+    "branch": "atlas-batch/2026-12-29-am",
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "existing_pages_audited": 0,
+    "repairs_made": 0,
+    "open_items_added": 2,
+    "closed_items": 0,
+    "clinical_audit_complete": false,
+    "note": "Structural retrieval completed; no manual primary-source audit of all 480 canonical pages was completed."
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
