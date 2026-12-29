@@ -33,7 +33,16 @@
     "status": "30-candidate backlog screened; 8 original-backlog candidates published in PR #7; 22 remain held for remediation",
     "candidates_cleared_for_release": 8,
     "candidates_staged_for_release": 0,
-    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies."
+    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies.",
+    "metadata_recovery": {
+      "date": "2026-12-29",
+      "recovered_candidates": [
+        "empower-cervical-1",
+        "innovativ-301"
+      ],
+      "status": "all ten next-slot IDs now have candidate records; none release-ready",
+      "source": "PubMed/NEJM/ClinicalTrials.gov primary metadata"
+    }
   },
   "items": [
     {
@@ -2057,6 +2066,91 @@
         "supplement_protocol_complete": false,
         "next_action": "Locate exact ASH abstract and ClinicalTrials.gov record; hold until identity and primary evidence verified."
       }
+    },
+    {
+      "trial_id": "empower-cervical-1",
+      "trial": "EMPOWER-Cervical 1 / GOG-3016 / ENGOT-cx9",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after first-line platinum-containing chemotherapy",
+      "doi": "10.1056/NEJMoa2112187",
+      "pmid": "35139273",
+      "registry_id": "NCT03257267",
+      "primary_title": "Survival with Cemiplimab in Recurrent Cervical Cancer",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35139273/",
+        "https://doi.org/10.1056/NEJMoa2112187",
+        "https://clinicaltrials.gov/study/NCT03257267",
+        "https://pubmed.ncbi.nlm.nih.gov/35922251/",
+        "https://pubmed.ncbi.nlm.nih.gov/39798514/"
+      ],
+      "finding": "Phase 3, 608 randomized (304/arm); cemiplimab 350 mg IV q3w versus investigator-choice single-agent chemotherapy. Primary OS: 12.0 vs 8.5 months, HR 0.69 (95% CI 0.56–0.84; p<0.001); PFS HR 0.75 (0.63–0.89; p<0.001); ORR 16.4% vs 6.3%; grade ≥3 AEs 45.0% vs 53.4%. Peer-reviewed PRO report (PMID 35922251) and final OS analysis (PMID 39798514) identified.",
+      "gap": "Retrieve NEJM supplement/protocol and reconcile full grade 3–5 AE/discontinuation denominators, exposure and all QoL tables; integrate final OS and PRO follow-ups; complete DOI/registry identity and browser QA.",
+      "next": "Inspect NEJM supplement and protocol; reconcile all safety/exposure and QoL data; integrate 2025 final OS and 2022 PRO analyses; build page only after release QA.",
+      "status": "held",
+      "hold_reason": "Retrieve NEJM supplement/protocol and reconcile full grade 3–5 AE/discontinuation denominators, exposure and all QoL tables; integrate final OS and PRO follow-ups; complete DOI/registry identity and browser QA.",
+      "next_action": "Inspect NEJM supplement and protocol; reconcile all safety/exposure and QoL data; integrate 2025 final OS and 2022 PRO analyses; build page only after release QA.",
+      "source_branch": "atlas-batch/2026-12-29-am",
+      "source_page": null,
+      "last_reviewed_on": "2026-12-29",
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "registry_id_match": false,
+        "doi_match": false,
+        "same_underlying_study_as_existing": false,
+        "disposition": "Recovered from active backlog slug; DOI/title/PMID and registry verified; no match in main roster, page paths, archive or ToD history. Held for supplement-level QA."
+      },
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "identity recovery and primary publication/registry verification; supplement-level release QA incomplete",
+        "findings": "Phase 3, 608 randomized (304/arm); cemiplimab 350 mg IV q3w versus investigator-choice single-agent chemotherapy. Primary OS: 12.0 vs 8.5 months, HR 0.69 (95% CI 0.56–0.84; p<0.001); PFS HR 0.75 (0.63–0.89; p<0.001); ORR 16.4% vs 6.3%; grade ≥3 AEs 45.0% vs 53.4%. Peer-reviewed PRO report (PMID 35922251) and final OS analysis (PMID 39798514) identified.",
+        "unresolved_gaps": "Retrieve NEJM supplement/protocol and reconcile full grade 3–5 AE/discontinuation denominators, exposure and all QoL tables; integrate final OS and PRO follow-ups; complete DOI/registry identity and browser QA.",
+        "release_status": "held — not release-ready"
+      }
+    },
+    {
+      "trial_id": "innovativ-301",
+      "trial": "innovaTV 301 / ENGOT-cx12 / GOG-3057",
+      "site": "Cervical cancer",
+      "setting": "Second/third-line recurrent/metastatic after standard chemotherapy",
+      "doi": "10.1056/NEJMoa2313811",
+      "pmid": "38959480",
+      "registry_id": "NCT04697628",
+      "primary_title": "Tisotumab Vedotin as Second- or Third-Line Therapy for Recurrent Cervical Cancer",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38959480/",
+        "https://doi.org/10.1056/NEJMoa2313811",
+        "https://clinicaltrials.gov/study/NCT04697628",
+        "https://www.annalsofoncology.org/article/S0923-7534%2823%2904173X/fulltext"
+      ],
+      "finding": "Phase 3 randomized open-label; 502 randomized (253 tisotumab vedotin, 249 investigator-choice chemotherapy). At primary report, median OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54–0.89; p=0.0038); PFS HR 0.67 (0.54–0.82; p<0.0001); ORR 17.8% vs 5.2%; grade ≥3 treatment-related AEs 29.2% vs 45.2%.",
+      "gap": "Retrieve NEJM supplement and protocol; reconcile grade 3–5 ocular, neuropathy, bleeding and other AEs, discontinuation/exposure, QoL and follow-up maturity; complete browser QA.",
+      "next": "Inspect NEJM supplement and ClinicalTrials.gov results/protocol history; reconcile full safety, dose modifications, discontinuation and QoL before page authoring.",
+      "status": "held",
+      "hold_reason": "Retrieve NEJM supplement and protocol; reconcile grade 3–5 ocular, neuropathy, bleeding and other AEs, discontinuation/exposure, QoL and follow-up maturity; complete browser QA.",
+      "next_action": "Inspect NEJM supplement and ClinicalTrials.gov results/protocol history; reconcile full safety, dose modifications, discontinuation and QoL before page authoring.",
+      "source_branch": "atlas-batch/2026-12-29-am",
+      "source_page": null,
+      "last_reviewed_on": "2026-12-29",
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": [],
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "registry_id_match": false,
+        "doi_match": false,
+        "same_underlying_study_as_existing": false,
+        "disposition": "Recovered from active backlog slug; DOI/title/PMID and registry verified; no match in main roster, page paths, archive or ToD history. Held for supplement-level QA."
+      },
+      "source_review_progress": {
+        "reviewed_on": "2026-12-29",
+        "review_type": "identity recovery and primary publication/registry verification; supplement-level release QA incomplete",
+        "findings": "Phase 3 randomized open-label; 502 randomized (253 tisotumab vedotin, 249 investigator-choice chemotherapy). At primary report, median OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54–0.89; p=0.0038); PFS HR 0.67 (0.54–0.82; p<0.0001); ORR 17.8% vs 5.2%; grade ≥3 treatment-related AEs 29.2% vs 45.2%.",
+        "unresolved_gaps": "Retrieve NEJM supplement and protocol; reconcile grade 3–5 ocular, neuropathy, bleeding and other AEs, discontinuation/exposure, QoL and follow-up maturity; complete browser QA.",
+        "release_status": "held — not release-ready"
+      }
     }
   ],
   "backlog": [
@@ -2284,13 +2378,12 @@
     "held": 10,
     "published": 0,
     "backlog_slot": 4,
-    "backlog_candidates_with_complete_metadata": 8,
-    "missing_backlog_candidate_records": [
-      "empower-cervical-1",
-      "innovativ-301"
-    ],
+    "backlog_candidates_with_complete_metadata": 10,
+    "missing_backlog_candidate_records": [],
     "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
-    "note": "Ten previously held unique studies were re-audited against current primary-source/publication and registry information. They remain held; none are newly discovered or published."
+    "note": "Ten previously held unique studies were re-audited against current primary-source/publication and registry information. They remain held; none are newly discovered or published.",
+    "backlog_slot4_release_ready": 0,
+    "backlog_slot4_status": "10/10 identities represented in queue; supplement/protocol/page QA outstanding"
   },
   "last_updated": "2026-12-02"
 }
