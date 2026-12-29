@@ -1,0 +1,247 @@
+{
+  "run_date": "2026-12-29",
+  "cycle": "evening",
+  "timestamp": "2026-12-29T19:01:24+05:30",
+  "status": "INCOMPLETE — 0/10 uploaded; 10/10 candidates held",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-29-pm",
+    "branch_commit": "bd0db5166d181d6dd9cc70b3f992237b17fb72cb"
+  },
+  "preflight": {
+    "master_roster_records": 486,
+    "roster_audit_unique_studies": 469,
+    "repair_queue_open_items": 164,
+    "repair_queue_resolved_items": 80,
+    "repair_queue_last_updated": "2026-12-02",
+    "nccn_coverage_ledger_last_updated": "2026-12-02",
+    "repair_queue_items_closed_this_run": 0,
+    "existing_pages_audited": 0,
+    "reason": "This run did not complete individual source-level audits of canonical pages; no broad repair items were closed."
+  },
+  "nccn_review": {
+    "guidelines_reviewed": 0,
+    "subsets_reviewed": 0,
+    "status": "No exact official NCCN guideline/version/section/reference provenance verified in this run. Existing ledger is stale (last updated 2026-12-02); keep guideline freshness and mapping work open."
+  },
+  "candidates": {
+    "screened": 10,
+    "new_unique_candidates": 10,
+    "duplicates": 0,
+    "held": 10,
+    "rejected": 0,
+    "published": 0,
+    "records": [
+      {
+        "id": "chlorophyllin-tnt",
+        "name": "Chlorophyllin during total neoadjuvant therapy",
+        "doi": "pending exact metadata verification",
+        "registry": "NCT05856305",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique. Full page/archive/ToD alias reconciliation not independently re-run.",
+        "disposition": "held",
+        "missing": [
+          "Supplement 1 protocol and Supplement 2 eTables",
+          "complete grade 3–5 safety/exposure denominators",
+          "exact DOI-title and registry check",
+          "page authoring and browser QA"
+        ]
+      },
+      {
+        "id": "immunoprism",
+        "name": "ImmunoPRISM",
+        "doi": "pending exact metadata verification",
+        "registry": "pending registry cross-check",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "supplementary protocol and amendments",
+          "complete grade 3–5 safety tables",
+          "randomized versus treated population reconciliation",
+          "exact DOI-title/registry check and page QA"
+        ]
+      },
+      {
+        "id": "nivolumab-btmb-basket",
+        "name": "Nivolumab ctDNA/bTMB basket study",
+        "doi": "10.1016/j.esmoop.2026.108578",
+        "registry": "UMIN000033182",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "supplement/protocol and registry amendment history",
+          "cohort and assay-version denominators",
+          "complete safety/exposure/discontinuation tables",
+          "page QA"
+        ]
+      },
+      {
+        "id": "sunmo",
+        "name": "SUNMO",
+        "doi": "10.1200/JCO-25-01957",
+        "registry": "NCT05171647",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "fresh primary source and supplement retrieval",
+          "registry/protocol and amendment verification",
+          "complete efficacy/safety/PRO reconciliation",
+          "page QA"
+        ]
+      },
+      {
+        "id": "rosewood",
+        "name": "ROSEWOOD",
+        "doi": "10.1007/s11523-026-01268-3",
+        "registry": "NCT03332017",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "supplement/protocol and safety/exposure reconciliation",
+          "exact DOI-title and registry history check",
+          "page authoring and browser QA"
+        ]
+      },
+      {
+        "id": "panova-3",
+        "name": "PANOVA-3",
+        "doi": "10.1200/JCO-25-00746",
+        "registry": "NCT03377491",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "full supplement/device safety and discontinuation",
+          "endpoint-specific absolute outcomes and follow-up",
+          "registry/protocol and page QA"
+        ]
+      },
+      {
+        "id": "paradigm",
+        "name": "PARADIGM",
+        "doi": "10.1001/jama.2023.4428",
+        "registry": "NCT02394795",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "full supplement/protocol",
+          "all-cause versus treatment-related safety, dose intensity and discontinuation",
+          "exact DOI-title/registry check and page QA"
+        ]
+      },
+      {
+        "id": "gog-240",
+        "name": "GOG-240",
+        "doi": "10.1056/NEJMoa1309748",
+        "registry": "NCT00803062",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "protocol/appendix and final OS follow-up",
+          "four-arm grade 3–5 safety and exposure denominators",
+          "registry history and page QA"
+        ]
+      },
+      {
+        "id": "empower-cervical-1",
+        "name": "EMPOWER-Cervical 1 / GOG-3016 / ENGOT-cx9",
+        "doi": "10.1056/NEJMoa2112187",
+        "pmid": "35139273",
+        "registry": "NCT03257267",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "supplement/protocol; complete grade 3–5 AE/discontinuation denominators",
+          "final OS and PRO follow-up integration",
+          "page authoring and browser QA"
+        ]
+      },
+      {
+        "id": "innovativ-301",
+        "name": "innovaTV 301 / ENGOT-cx12 / GOG-3057",
+        "doi": "10.1056/NEJMoa2313811",
+        "pmid": "38959480",
+        "registry": "NCT04697628",
+        "duplicate_check": "No matching canonical candidate record in roster; review queue previously marked new unique.",
+        "disposition": "held",
+        "missing": [
+          "supplement/protocol; grade 3–5 ocular, neuropathy, bleeding and other AE tables",
+          "exposure/discontinuation and QoL reconciliation",
+          "page authoring and browser QA"
+        ]
+      }
+    ]
+  },
+  "duplicate_summary": {
+    "candidate_level_results": "All ten are recorded as new unique in the persistent review queue and none matched the roster by canonical trial id in the current check. Full duplicate sweep across all daily evidence, alias publications, archive and ToD history was not re-executed for each item; treat uniqueness as provisional until final page gate.",
+    "duplicate_exclusions": 0,
+    "alias_reconciliation": "pending full candidate-by-candidate audit"
+  },
+  "nnt_visualization_qa": {
+    "nnt_nnh_claims_created": 0,
+    "arithmetic_qa": "not applicable; no trial pages authored",
+    "visualization_qa": "not run; no pages authored"
+  },
+  "repository_changes": {
+    "review_queue_updated": true,
+    "repair_queue_changed": false,
+    "nccn_ledger_changed": false,
+    "roster_changed": false,
+    "evidence_index_changed": false,
+    "archive_changed": false,
+    "tod_changed": false,
+    "trial_pages_created": 0,
+    "report_path": "data/daily-reports/2026-12-29-evening.json"
+  },
+  "tests": {
+    "json_validation": "not run on trial content; no trial pages created",
+    "doi_exact_title": "incomplete",
+    "registry": "partially checked",
+    "duplicate_sweep": "incomplete",
+    "clinical_completeness": "failed release gate — supplements and safety/exposure data outstanding",
+    "visualization_audit": "not run",
+    "browser_qa": "not run",
+    "release_validator": "not run",
+    "build_full_test_suite": "not run",
+    "PR_checks": "not run; no PR opened",
+    "deployment": "not applicable; no merge"
+  },
+  "discoveries_from_current_public_search": [
+    {
+      "study": "OptiTROP-Breast03",
+      "doi": "10.1056/NEJMoa2611997",
+      "pmid": "43158512",
+      "registry": "NCT06279364",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+      "note": "New Dec 9 2026 phase III primary publication found; already present as a held backlog/review candidate in existing repository workflow, so not added as a second study."
+    },
+    {
+      "study": "HERTHENA-Lung02",
+      "doi": "10.1016/j.annonc.2026.12.005",
+      "pmid": "43211985",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+      "note": "New Dec 18 2026 peer-reviewed phase III publication discovered; not yet duplicate-screened against all aliases/registry/page paths; queue for next discovery pass, not counted as screened or uploaded."
+    },
+    {
+      "study": "LAGOON",
+      "doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+      "note": "New Dec 5 2026 peer-reviewed phase III publication discovered; not yet duplicate-screened; queue for next discovery pass."
+    }
+  ],
+  "next_actions": [
+    "Retrieve all ten candidate supplements/protocols and registry histories.",
+    "Complete exact DOI-to-primary-title and registry verification for all ten.",
+    "Complete candidate-level duplicate sweep across roster, recursive tree, index, archive, ToD and daily evidence.",
+    "Author ten canonical pages only when evidence-complete; then run local validator and browser QA.",
+    "Do not open PR or merge until all ten pass strict release gates.",
+    "Reconcile stale NCCN ledger and continue repair-queue clinical freshness review."
+  ],
+  "cumulative_progress": {
+    "verified_unique_studies_in_roster_audit": 469,
+    "target": 1000,
+    "remaining_to_target": 531,
+    "source": "master roster audit field; roster has 486 records and 469 reported unique studies. Counts require future reconciliation before using as final canonical count."
+  }
+}
