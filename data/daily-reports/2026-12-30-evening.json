@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-30",
   "cycle": "evening",
-  "timestamp": "2026-12-30T17:32:00+05:30",
-  "status": "INCOMPLETE — 0/10 release-ready; two candidate evidence reviews advanced, but supplement/protocol verification, complete clinical extraction, full duplicate reconciliation, page authoring and release QA remain incomplete.",
+  "timestamp": "2026-12-30T19:00:00+05:30",
+  "status": "INCOMPLETE — 0/10 release-ready; all ten backlog candidates remain held. Evening duplicate reconciliation and queue-pointer correction were persisted; no trial pages were authored or published.",
   "repository": {
     "name": "theabsoluteeffect/The-Absolute-Effect",
     "base_branch": "main",
@@ -199,7 +199,8 @@
     "archive_changed": false,
     "tod_history_changed": false,
     "branch_only": true,
-    "main_unchanged": true
+    "main_unchanged": true,
+    "daily_evidence_created": true
   },
   "tests": {
     "main_sha_verification": "PASS — main head f79e2e53ac26af03c722a9a7366c9fb19d38366b",
@@ -220,11 +221,14 @@
     "chart_visualization_qa": "NOT RUN",
     "reference_internal_external_link_checks": "NOT RUN",
     "required_fields_and_json_schema": "NOT RUN for trial pages",
-    "strict_release_validator": "NOT RUN — no local checkout",
+    "strict_release_validator": "BLOCKED — no local checkout; no PR because 0/10 candidates are release-ready.",
     "build_and_local_automated_tests": "BLOCKED — attempted git clone failed because github.com DNS resolution was unavailable in the execution environment",
     "browser_preview_and_visual_outcome_audit": "NOT RUN — no trial page changed and no preview deployment",
     "PR_checks_and_production_deployment": "NOT APPLICABLE — no PR opened, no merge, no production claim",
-    "branch_integrity": "PASS — all writes on atlas-batch/2026-12-30-pm; main unchanged"
+    "branch_integrity": "PASS — all writes on atlas-batch/2026-12-30-pm; main unchanged",
+    "candidate_duplicate_sweep": "PASS — exact identifiers checked against roster, page tree, index, archive, current/previous ToD and all 34 daily-evidence files; no exact published-study duplicate found. PARADIGM generic-word hit was a false positive.",
+    "review_queue_pointer_reconciliation": "PASS — active backlog pointer corrected to exact queue item IDs.",
+    "chat_research_harvest": "PASS — accessible 30 December context searched; zero identifiable clinical trials; 29 December KEYNOTE-564/PROSPER discussion excluded."
   },
   "blockers": [
     "0/10 candidates meet full release criteria.",
@@ -240,5 +244,112 @@
     "Only then author pages and defensible fixed-time absolute effects; no NNT from medians/HRs or mixed-population comparisons.",
     "Run strict validator, build/local tests, browser preview, mobile/desktop visual audit and outcome chart QA on every changed page.",
     "Reconcile roster/index/archive/ledger/queues and only mark READY when exactly ten unique studies independently pass every gate."
-  ]
+  ],
+  "final_run": {
+    "timestamp": "2026-12-30T19:00:00+05:30",
+    "repository_verification": {
+      "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+      "working_branch": "atlas-batch/2026-12-30-pm",
+      "branch_head_before_report_commit": "4d3d047f46edf4e5154cc39e14911f4ff4a489fc",
+      "branch_vs_main": "ahead 5, behind 0",
+      "main_modified": false,
+      "pr_opened": false,
+      "pr_checks": [],
+      "deployment_claimed": false
+    },
+    "structural_reconciliation": {
+      "roster_records": 486,
+      "roster_unique_trial_audit": 469,
+      "archive_records": 17,
+      "canonical_trial_page_index_files": 480,
+      "trial_html_files": 615,
+      "daily_evidence_files_checked": 34,
+      "trial_of_day_history_files_checked": 14,
+      "evidence_index_checked": true,
+      "repair_queue_open_items": 175,
+      "repair_queue_resolved_items": 80,
+      "pages_individually_clinically_audited_this_run": 0,
+      "repairs_made": 0
+    },
+    "candidate_reconciliation": {
+      "backlog_slot": 4,
+      "backlog_candidates": 10,
+      "candidate_ids": [
+        "chlorophyllin-tnt",
+        "immunoprism",
+        "nivolumab-btmb-basket",
+        "sunmo",
+        "rosewood",
+        "panova-3",
+        "paradigm",
+        "gog-240",
+        "empower-cervical1",
+        "innovatv-301"
+      ],
+      "exact_roster_or_page_matches": 0,
+      "exact_archive_or_tod_matches": 0,
+      "daily_evidence_matches": "All ten candidates are recorded in data/daily-evidence-2026-12-02-pm.json; ImmunoPRISM also appears in data/daily-evidence-2026-11-15-evening.json. These are prior candidate records, not published canonical pages.",
+      "confirmed_duplicates": 0,
+      "confirmed_new_unique_backlog_studies": 10,
+      "release_verified": 0,
+      "held": 10,
+      "rejected": 0,
+      "published": 0,
+      "alias_pointer_correction": {
+        "from": [
+          "empower-cervical-1",
+          "innovativ-301"
+        ],
+        "to": [
+          "empower-cervical1",
+          "innovatv-301"
+        ],
+        "reason": "Corrected active_backlog.next_slot_candidates to match the exact canonical IDs of the held review-queue items and preflight handoff."
+      },
+      "false_positive": "PARADIGM text hits in the archive and 9 September Trial-of-the-Day record were generic prose use of the word 'paradigm' in the SWOG/NRG S1914 discussion; DOI/PMID/NCT checks did not match the colorectal PARADIGM study."
+    },
+    "chat_research_harvest": {
+      "date": "2026-12-30",
+      "accessible_context_window": "2026-12-30 00:00–19:00 Asia/Kolkata",
+      "identifiable_clinical_trials_discussed": 0,
+      "already_listed": 0,
+      "held": 0,
+      "eligible_new_additions": 0,
+      "uploaded": 0,
+      "explanation": "The accessible 30 December conversation context contained a PSA-density calculation and no identifiable clinical trial. The KEYNOTE-564 versus PROSPER patient-selection discussion is dated 29 December and was excluded from this date-specific harvest."
+    },
+    "nccn_and_guideline_review": {
+      "nccn_subsets_reviewed": [
+        "Kidney Cancer — a third-party-hosted copy labelled NCCN Version 1.2026, dated 24 July 2025; this is not confirmation of the latest official NCCN version or complete reference list."
+      ],
+      "alternative_guideline": "EAU Renal Cell Carcinoma Guidelines, Limited Update March 2026, which discuss PROSPER as a negative perioperative nivolumab study.",
+      "exact_nccn_reference_mappings_completed": 0,
+      "guideline_freshness_status": "OPEN — latest official NCCN Kidney Cancer version and full reference list not independently verified; no citation number/category claimed."
+    },
+    "persistent_changes": {
+      "review_queue": "Updated on branch; corrected two active backlog pointer IDs; all ten candidate statuses remain held.",
+      "daily_evidence": "Created data/daily-evidence-2026-12-30-evening.json with candidate-level DOI/PMID/registry and duplicate decisions plus zero-trial chat harvest.",
+      "repair_queue": "No items closed; 175 open and 80 resolved retained.",
+      "nccn_coverage_ledger": "No coverage item closed; exact current NCCN mapping remains pending.",
+      "pages_roster_index_archive": "No changes."
+    },
+    "tests": {
+      "main_tree_and_core_sources": "PASS — main tree complete (not truncated); roster, archive, queues and index retrieved.",
+      "json_parse": "PASS — updated review queue parsed; new daily-evidence JSON generated.",
+      "candidate_duplicate_check": "PASS for exact DOI/PMID/registry and canonical-name checks across roster, page tree, index, archive, ToD and all 34 daily-evidence files; broad fuzzy alias review remains partial.",
+      "source_and_supplement_reconciliation": "NOT COMPLETE — ten candidate-specific supplement/protocol tasks remain open.",
+      "page_required_fields_and_calculations": "NOT RUN — no page authored or changed.",
+      "visual_and_browser_qa": "NOT RUN.",
+      "local_release_validator_and_full_test_suite": "BLOCKED — no local checkout; prior clone attempt failed due DNS.",
+      "pr_ci": "NOT APPLICABLE — no PR opened.",
+      "post_merge_and_production_smoke_tests": "NOT APPLICABLE — no merge; live Pages root could not be opened in web viewer."
+    },
+    "next_actions": [
+      "Inspect outstanding supplements/protocols and registry amendment histories for all ten candidates.",
+      "Complete the remaining event-level safety, treatment exposure, discontinuation and QoL extraction.",
+      "Finish synonym-level duplicate review and inspect all staged candidate pages.",
+      "Author/correct all ten pages, then run strict validator, full tests and visual/browser QA.",
+      "Open a PR only if all ten studies pass; do not merge while any check is pending, failed, skipped, cancelled or unavailable."
+    ]
+  }
 }
