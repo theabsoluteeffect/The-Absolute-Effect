@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-30-evening-final",
+  "run_timestamp": "2026-12-30T19:00:00+05:30",
+  "cycle": "evening",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "base_branch": "main",
+  "base_main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "working_branch": "atlas-batch/2026-12-30-pm",
+  "status": "INCOMPLETE — 0/10 release-ready; no trial page authored, merged or production-published.",
+  "scope": "Resume slot 4 of the existing 30-candidate backlog; preserve all held cases and perform evening duplicate reconciliation. Separate daily chat-research harvest for 30 December.",
+  "counts": {
+    "backlog_candidates_reaudited": 10,
+    "new_discovery_candidates": 0,
+    "confirmed_unique_backlog_studies": 10,
+    "fully_release_verified": 0,
+    "held": 10,
+    "confirmed_duplicates": 0,
+    "rejected": 0,
+    "uploaded": 0
+  },
+  "duplicate_check": {
+    "main_roster_records": 486,
+    "main_roster_unique_trial_audit": 469,
+    "canonical_trial_page_index_files": 480,
+    "trial_html_files": 615,
+    "evidence_index_checked": true,
+    "archive_records": 17,
+    "trial_of_day_history_files": 14,
+    "daily_evidence_files_checked": 34,
+    "exact_identity_matches_in_main_roster_or_page_tree": 0,
+    "exact_identifier_matches_in_archive_or_trial_of_day": 0,
+    "prior_daily_evidence_matches": [
+      "data/daily-evidence-2026-12-02-pm.json"
+    ],
+    "additional_prior_match_for_immunoprism": [
+      "data/daily-evidence-2026-11-15-evening.json"
+    ],
+    "false_positive_text_match": {
+      "candidate": "PARADIGM",
+      "location": "data/trial-archive.json and data/trial-of-the-day-2026-09-09.json",
+      "reason": "the word 'paradigm' occurs in narrative prose for SWOG/NRG S1914; no matching PARADIGM DOI, PMID or NCT identifier was present."
+    },
+    "limitations": "Exact DOI/PMID/registry/canonical-name checks completed across the roster, page tree, index, archive, ToD files and 34 daily-evidence files. The 10 candidates are all prior backlog candidates; no exact published-study duplicate was found. No broad fuzzy alias review of every synonym was performed."
+  },
+  "candidates": [
+    {
+      "trial_id": "chlorophyllin-tnt",
+      "trial": "Chlorophyllin TNT toxicity prevention",
+      "site": "Rectal adenocarcinoma",
+      "setting": "Supportive care during TNT",
+      "primary_doi": "10.1001/jamaoncol.2026.4843",
+      "primary_pmid": "43084277",
+      "registry_id": "NCT05856305",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "The full JAMA Oncology article is now retrieved and confirms 76 randomized and 73 treated/primary-analysis patients, acute toxicity ascertainment from treatment initiation through 3 months after treatment completion, no grade 4 toxicities, and no PRO. Supplement 1 (protocol) and Supplement 2 (eTables 1–2) are identified but have not yet been independently inspected. The staged page also has a false current-ToD label and incomplete citation metadata.",
+      "next_action": "Inspect Supplement 1 and Supplement 2; correct the 76-randomized/73-treated denominators, toxicity window, exploratory 1-year DFS/OS, three non-treatment-related discontinuations and two deaths; remove the ToD label; add citation metadata; browser-QA."
+    },
+    {
+      "trial_id": "immunoprism",
+      "trial": "ImmunoPRISM",
+      "site": "High-risk smouldering multiple myeloma",
+      "setting": "Early treatment of high-risk SMM",
+      "primary_doi": "10.1038/s41591-026-04642-w",
+      "primary_pmid": "42728379",
+      "registry_id": "NCT05469893",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json",
+          "data/daily-evidence-2026-11-15-evening.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary full text, DOI/title and registry verified; supplement protocol/amendments and complete grade 3–5 tables remain to be reconciled, then page metadata and browser QA.",
+      "next_action": "Inspect supplementary protocol/amendments and complete AE tables; correct exact citation-title/og:url metadata; browser-QA the rendered page."
+    },
+    {
+      "trial_id": "nivolumab-btmb-basket",
+      "trial": "Nivolumab ctDNA/bTMB basket study",
+      "site": "Advanced solid tumours; GI and tumour-agnostic biomarker cohorts",
+      "setting": "Biomarker-selected phase II after standard therapy",
+      "primary_doi": "10.1016/j.esmoop.2026.108578",
+      "primary_pmid": "42854587",
+      "registry_id": "UMIN000033182",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary full text, exact DOI/title and UMIN registry are verified; supplement-level discontinuation/event tables and browser-QA remain outstanding.",
+      "next_action": "Inspect linked supplement/protocol history and treatment-discontinuation tables; correct citation metadata and browser-QA the page."
+    },
+    {
+      "trial_id": "sunmo",
+      "trial": "SUNMO",
+      "site": "Large B-cell lymphoma",
+      "setting": "Transplant-ineligible R/R disease after ≥1 prior line",
+      "primary_doi": "10.1200/JCO-25-01957",
+      "primary_pmid": "41037766",
+      "registry_id": "NCT05171647",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary JCO efficacy/safety and 2026 PRO evidence are reconciled. Hold remains for page correction, structured 12-month PFS absolute_effect/NNT pictogram, remaining supplement checks and browser QA.",
+      "next_action": "Correct page grade ≥3 safety values, add structured 12-month PFS landmark NNT=4, attach PRO paper, complete supplement review and browser-QA."
+    },
+    {
+      "trial_id": "rosewood",
+      "trial": "ROSEWOOD",
+      "site": "Follicular lymphoma",
+      "setting": "R/R grade1–3a after ≥2 prior lines including anti-CD20 and alkylator",
+      "primary_doi": "10.1200/JCO.23.00775",
+      "primary_pmid": "37506346",
+      "registry_id": "NCT03332017",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary JCO publication, registry and the 3 November 2026 final analysis are verified. The final analysis is a follow-up of the same underlying trial, not a new trial/page. Full primary supplement grade 3–5, dose-modification and discontinuation tables remain unextracted; no dedicated PRO publication was identified in this pass.",
+      "next_action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA."
+    },
+    {
+      "trial_id": "panova-3",
+      "trial": "PANOVA-3",
+      "site": "Locally advanced pancreatic adenocarcinoma",
+      "setting": "Newly diagnosed unresectable locally advanced, first-line",
+      "primary_doi": "10.1200/JCO-25-00746",
+      "primary_pmid": "40448572",
+      "registry_id": "NCT03377491",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary JCO article, ClinicalTrials.gov record and a prespecified 2026 JAMA Network Open PRO analysis are verified. The 2026 PRO paper resolves the earlier QoL-source uncertainty. A valid 12-month OS landmark difference (68.1% versus 60.2%) supports a descriptive landmark survival NNT of 13. The page has not yet been updated with the PRO paper or structured absolute-effect record; complete device/safety supplement and browser QA remain outstanding.",
+      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (7.9 percentage points; NNT 13); retain the correct separation of OS HR 0.82/p=.039 and PFS HR 0.85/p=.137; inspect full device-related AE/discontinuation tables and browser-QA."
+    },
+    {
+      "trial_id": "paradigm",
+      "trial": "PARADIGM",
+      "site": "Metastatic colorectal cancer",
+      "setting": "First-line RAS WT; left-sided primary",
+      "primary_doi": "10.1001/jama.2023.4428",
+      "primary_pmid": "37071094",
+      "registry_id": "NCT02394795",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary JAMA publication, DOI/PMID and NCT02394795 verified; efficacy and headline grade ≥3 AE/treatment-related death data are confirmed. Full supplementary event-level safety, dose intensity and discontinuation tables remain unextracted; no validated PRO publication identified in this pass.",
+      "next_action": "Retrieve JAMA Supplement 3 and protocol; reconcile all-cause versus treatment-related AE denominators, dose intensity and discontinuation; document QoL as not reported only after full publication/supplement review; browser-QA."
+    },
+    {
+      "trial_id": "gog-240",
+      "trial": "GOG-240",
+      "site": "Cervical cancer",
+      "setting": "Persistent/recurrent/metastatic disease",
+      "primary_doi": "10.1056/NEJMoa1309748",
+      "primary_pmid": "24552320",
+      "registry_id": "NCT00803062",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary NEJM article, final Lancet analysis, QoL publication and NCT00803062 verified. Exact historical NCCN Insights and current ESMO 2026 cervical guideline references are now mapped. Full NEJM supplement and four-arm grade 3–5/discontinuation tables still need extraction and page update.",
+      "next_action": "Update the page with the final OS analysis, FACT-Cx PRO results and exact NCCN/ESMO provenance; inspect the complete NEJM supplement and protocol for arm-level safety/discontinuation; browser-QA."
+    },
+    {
+      "trial_id": "empower-cervical1",
+      "trial": "EMPOWER-Cervical 1",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after ≥1 prior systemic regimen for recurrence",
+      "primary_doi": "10.1056/NEJMoa2112187",
+      "primary_pmid": "35139273",
+      "registry_id": "NCT03257267",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary NEJM article, final 2025 OS analysis, PRO publication, NCT03257267 and exact NCCN/ESMO cervical guideline mappings verified. Full NEJM supplement and PRO domain/denominator tables remain to be reconciled; page requires updated final OS and guideline context.",
+      "next_action": "Attach the final OS analysis and PRO paper; add NCCN Insights refs 64–66 and ESMO 2026 ref 72 with the ICI-naive restriction; inspect the full supplement for safety/discontinuation denominators and browser-QA."
+    },
+    {
+      "trial_id": "innovatv-301",
+      "trial": "innovaTV 301",
+      "site": "Cervical cancer",
+      "setting": "Recurrent/metastatic after 1–2 prior systemic regimens",
+      "primary_doi": "10.1056/NEJMoa2313811",
+      "primary_pmid": "38959480",
+      "registry_id": "NCT04697628",
+      "additional_registry_id": null,
+      "duplicate_check": {
+        "main_roster_exact_id": false,
+        "main_canonical_page_exact_path": false,
+        "evidence_index_exact_name_or_identifier": false,
+        "archive_exact_identifier": false,
+        "current_or_previous_trial_of_day_exact_identifier": false,
+        "prior_daily_evidence_matches": [
+          "data/daily-evidence-2026-12-02-pm.json"
+        ],
+        "same_underlying_study_as_existing_published_record": false,
+        "disposition": "unique relative to published main roster/page/archive/Trial-of-the-Day; existing backlog candidate; held, not uploaded"
+      },
+      "source_status": "held",
+      "hold_reason": "Primary NEJM article, 2026 PRO publication, NCT04697628 and exact NCCN/ESMO cervical guideline mappings verified. A 12-month OS landmark difference of 13.4 percentage points supports a descriptive survival NNT of 8. The staged page has not yet been updated with the PRO paper, NNT record or current ESMO recommendation; full NEJM supplement remains unextracted.",
+      "next_action": "Attach the 2026 PRO analysis; add structured 12-month OS absolute-effect record (48.7% vs 35.3%; 13.4 percentage points; landmark NNT 8); add NCCN Insights ref63 and ESMO 2026 ref73; inspect full safety/eye-care/discontinuation supplement and browser-QA."
+    }
+  ],
+  "chat_research_harvest": {
+    "date": "2026-12-30",
+    "timezone": "Asia/Kolkata",
+    "accessible_context_window": "2026-12-30 00:00 through 19:00 IST",
+    "accessible_conversation_context_reviewed": true,
+    "identifiable_clinical_trials_discussed_today": [],
+    "already_listed": [],
+    "held": [],
+    "eligible_new_additions": 0,
+    "uploads": 0,
+    "note": "The accessible 30 December conversation context contains a PSA-density calculation and no identifiable clinical trial discussion. The KEYNOTE-564 versus PROSPER patient-selection discussion is dated 29 December and was excluded from the 30 December harvest."
+  },
+  "guideline_review": {
+    "nccn_guideline_subsets_reviewed": [
+      "Kidney Cancer — accessible third-party-hosted reproduction labelled NCCN Version 1.2026 (dated 24 July 2025); full official current guideline and reference list not independently verified."
+    ],
+    "alternative_authoritative_source": "EAU Renal Cell Carcinoma Guidelines, Limited Update March 2026; PROSPER discussed as a negative perioperative nivolumab trial.",
+    "exact_nccn_citation_mappings_completed": 0,
+    "status": "NCCN freshness and exact reference mapping remain open; no NCCN citation/category claimed."
+  },
+  "qa": {
+    "main_commit_and_recursive_tree_retrieval": "PASS",
+    "roster_archive_review_queue_repair_queue_json_parse": "PASS",
+    "candidate_exact_identifier_and_page_path_scan": "PASS",
+    "daily_evidence_duplicate_scan": "PASS — all 34 files checked",
+    "archive_and_tod_exact_identifier_scan": "PASS — all archive and ToD history files checked",
+    "candidate_alias_fuzzy_scan": "PARTIAL — common-word PARADIGM false positive identified; full synonym expansion not completed",
+    "clinical_source_supplement_protocol_reconciliation": "NOT COMPLETE",
+    "page_authoring": "NOT RUN",
+    "nnt_nnh_visualization_qa": "NOT RUN for this slot",
+    "browser_visual_qa": "NOT RUN",
+    "local_release_validator_build_full_test_suite": "BLOCKED — no local checkout; previous clone attempt failed due DNS",
+    "pr_ci": "NOT APPLICABLE — no PR opened",
+    "production_deployment": "NOT VERIFIED — no PR/merge; live pages.dev root was inaccessible to web viewer"
+  },
+  "next_actions": [
+    "Complete supplement/protocol and registry-history review for all ten held backlog candidates.",
+    "Finish full synonym-level duplicate reconciliation and inspect every staged candidate page.",
+    "Author/correct all ten pages and reconcile roster/index/archive/coverage/repair queue.",
+    "Run local strict release validator, full test suite, rendered visual/browser QA, then open PR only if all ten pass.",
+    "Keep the branch unmerged until all PR checks pass; verify main and production after merge."
+  ]
+}
