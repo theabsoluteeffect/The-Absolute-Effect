@@ -337,5 +337,18 @@
     "Author/correct all ten pages and reconcile roster/index/archive/coverage/repair queue.",
     "Run local strict release validator, full test suite, rendered visual/browser QA, then open PR only if all ten pass.",
     "Keep the branch unmerged until all PR checks pass; verify main and production after merge."
-  ]
+  ],
+  "repository_audit_discrepancy": {
+    "issue_id": "roster-audit-count-mismatch-2026-12-30",
+    "live_roster_records": 486,
+    "distinct_roster_ids": 486,
+    "distinct_roster_page_paths": 486,
+    "audit_reported_total_unique_trials": 469,
+    "audit_reported_permanent_trial_pages": 462,
+    "audit_last_quality_check": "2026-11-14",
+    "audit_last_full_reconciliation": "2026-12-02",
+    "recursive_tree_trial_index_files": 480,
+    "recursive_tree_trial_html_files": 615,
+    "status": "open — unique underlying-study count cannot be certified until alias/registry/DOI deduplication is recomputed."
+  }
 }
