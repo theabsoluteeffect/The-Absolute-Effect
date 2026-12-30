@@ -228,7 +228,8 @@
     "branch_integrity": "PASS — all writes on atlas-batch/2026-12-30-pm; main unchanged",
     "candidate_duplicate_sweep": "PASS — exact identifiers checked against roster, page tree, index, archive, current/previous ToD and all 34 daily-evidence files; no exact published-study duplicate found. PARADIGM generic-word hit was a false positive.",
     "review_queue_pointer_reconciliation": "PASS — active backlog pointer corrected to exact queue item IDs.",
-    "chat_research_harvest": "PASS — accessible 30 December context searched; zero identifiable clinical trials; 29 December KEYNOTE-564/PROSPER discussion excluded."
+    "chat_research_harvest": "PASS — accessible 30 December context searched; zero identifiable clinical trials; 29 December KEYNOTE-564/PROSPER discussion excluded.",
+    "roster_audit_metadata": "FAIL / OPEN — 486 roster records and 486 distinct IDs/page paths conflict with audit.total_unique_trials=469 and permanent_trial_pages=462; repair item roster-audit-count-mismatch-2026-12-30 created."
   },
   "blockers": [
     "0/10 candidates meet full release criteria.",
@@ -250,7 +251,7 @@
     "repository_verification": {
       "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
       "working_branch": "atlas-batch/2026-12-30-pm",
-      "branch_head_before_report_commit": "4d3d047f46edf4e5154cc39e14911f4ff4a489fc",
+      "branch_head_before_report_commit": "69ca8508092d95f820d0e2147be3d5fa33e4d006",
       "branch_vs_main": "ahead 5, behind 0",
       "main_modified": false,
       "pr_opened": false,
@@ -266,7 +267,7 @@
       "daily_evidence_files_checked": 34,
       "trial_of_day_history_files_checked": 14,
       "evidence_index_checked": true,
-      "repair_queue_open_items": 175,
+      "repair_queue_open_items": 176,
       "repair_queue_resolved_items": 80,
       "pages_individually_clinically_audited_this_run": 0,
       "repairs_made": 0
@@ -329,7 +330,7 @@
     "persistent_changes": {
       "review_queue": "Updated on branch; corrected two active backlog pointer IDs; all ten candidate statuses remain held.",
       "daily_evidence": "Created data/daily-evidence-2026-12-30-evening.json with candidate-level DOI/PMID/registry and duplicate decisions plus zero-trial chat harvest.",
-      "repair_queue": "No items closed; 175 open and 80 resolved retained.",
+      "repair_queue": "Added open high-severity issue roster-audit-count-mismatch-2026-12-30; 176 open, 80 resolved; no clinical page issues closed.",
       "nccn_coverage_ledger": "No coverage item closed; exact current NCCN mapping remains pending.",
       "pages_roster_index_archive": "No changes."
     },
@@ -345,11 +346,21 @@
       "post_merge_and_production_smoke_tests": "NOT APPLICABLE — no merge; live Pages root could not be opened in web viewer."
     },
     "next_actions": [
+      "Resolve the newly queued master-roster audit-count mismatch before reporting a verified cumulative unique-study count.",
       "Inspect outstanding supplements/protocols and registry amendment histories for all ten candidates.",
       "Complete the remaining event-level safety, treatment exposure, discontinuation and QoL extraction.",
       "Finish synonym-level duplicate review and inspect all staged candidate pages.",
       "Author/correct all ten pages, then run strict validator, full tests and visual/browser QA.",
       "Open a PR only if all ten studies pass; do not merge while any check is pending, failed, skipped, cancelled or unavailable."
-    ]
+    ],
+    "cumulative_unique_study_count": {
+      "status": "UNVERIFIED — stale audit metadata discrepancy",
+      "roster_records": 486,
+      "distinct_roster_ids": 486,
+      "audit_reported_unique_trials": 469,
+      "note": "Raw roster rows/IDs are not a valid count of underlying studies without alias-level reconciliation; 469 is the stale audit field and cannot be treated as a verified cumulative count.",
+      "target": 1000,
+      "remaining_gap": null
+    }
   }
 }
