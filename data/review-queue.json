@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T17:32:00+05:30",
+  "updated_at": "2026-12-30T19:00:00+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -19,8 +19,8 @@
       "panova-3",
       "paradigm",
       "gog-240",
-      "empower-cervical-1",
-      "innovativ-301"
+      "empower-cervical1",
+      "innovatv-301"
     ],
     "remediation": {
       "date": "2026-12-02",
@@ -33,7 +33,24 @@
     "status": "30-candidate backlog screened; 8 original-backlog candidates published in PR #7; 22 remain held for remediation",
     "candidates_cleared_for_release": 8,
     "candidates_staged_for_release": 0,
-    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies."
+    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies.",
+    "pointer_reconciliation": {
+      "checked_on": "2026-12-30",
+      "exact_item_ids_verified": true,
+      "corrected_alias_pointer_mismatches": [
+        {
+          "from": "empower-cervical-1",
+          "to": "empower-cervical1",
+          "reason": "matches the canonical trial_id in the held queue item and handoff"
+        },
+        {
+          "from": "innovativ-301",
+          "to": "innovatv-301",
+          "reason": "matches the canonical trial_id in the held queue item and handoff; display name remains innovaTV 301"
+        }
+      ],
+      "candidate_status": "all ten remain held; no evidence gate cleared and no page authoring started"
+    }
   },
   "items": [
     {
