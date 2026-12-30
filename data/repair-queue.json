@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T17:32:00+05:30",
+  "updated_at": "2026-12-30T19:00:00+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -2746,6 +2746,20 @@
       "evidence": "GitHub Actions strict validator and outcome visualization audit passed; shared renderer present, 0 manual-review pages, 0 missing primary sources, 0 missing renderers and 0 short pages; Cloudflare PR preview deployment successful. Manual visual inspection was not independently available.",
       "created_on": "2026-12-11",
       "completed_on": "2026-12-11"
+    },
+    {
+      "issue_id": "roster-audit-count-mismatch-2026-12-30",
+      "trial_id": null,
+      "canonical_trial_id": null,
+      "path": "data/master-trial-roster.json",
+      "category": "stale_audit_metadata",
+      "severity": "high",
+      "evidence": "Live main roster JSON contains 486 trial records with 486 distinct canonical IDs and 486 distinct page_path values, while audit.total_unique_trials reports 469 and audit.permanent_trial_pages reports 462. The audit last_quality_check is 2026-11-14 and last_full_reconciliation is 2026-12-02. The live recursive tree contains 480 trial-pages/*/index.html files and 615 HTML files; these counts are not interchangeable with unique underlying studies.",
+      "action": "Perform a complete underlying-study deduplication across roster IDs, aliases, registry IDs, DOI/PMID, canonical page paths, archive and Trial-of-the-Day history; reconcile the audit counters and update them only after the identity audit is complete.",
+      "status": "open",
+      "created_on": "2026-12-30",
+      "verification": "Verified current main JSON and recursive Git tree on 2026-12-30; discrepancy is real and remains unresolved.",
+      "next_action": "Recompute unique underlying-study count and canonical page/archive totals from live main without treating raw roster row count as unique-study count."
     }
   ],
   "resolved_items": [
