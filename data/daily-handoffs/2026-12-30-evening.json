@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-30-evening-preflight",
+  "status": "NOT_READY",
+  "ready_for_upload": false,
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-30-pm",
+    "merge_allowed": false,
+    "production_published": false
+  },
+  "batch": {
+    "slot": 4,
+    "required_unique_verified_studies": 10,
+    "release_ready": 0,
+    "held": 10,
+    "deficit": 10,
+    "backlog_pointer_unchanged": true
+  },
+  "candidate_ids": [
+    "chlorophyllin-tnt",
+    "immunoprism",
+    "nivolumab-btmb-basket",
+    "sunmo",
+    "rosewood",
+    "panova-3",
+    "paradigm",
+    "gog-240",
+    "empower-cervical1",
+    "innovatv-301"
+  ],
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT05856305/CTRI/2023/04/051458 recorded as verified in morning source review; not rechecked directly in this evening pass",
+      "blockers": [
+        "Inspect Supplement 1 protocol and Supplement 2 eTables 1–2",
+        "Reconcile randomized vs treated/primary denominators, toxicity window, deaths/discontinuations and late toxicity",
+        "Correct ToD label/citation metadata; page authoring and browser QA"
+      ]
+    },
+    {
+      "id": "immunoprism",
+      "disposition": "HELD — registry identity and full-text denominator review advanced",
+      "identity": "Nature Medicine DOI/title verified; primary full text explicitly identifies NCT05469893",
+      "blockers": [
+        "Download/inspect Supplementary Information: protocol, amendment summary, Supplementary Tables 1–2 and CONSORT",
+        "Reconcile complete event-level AE, exposure, dose modification and PRO/QoL fields",
+        "Complete duplicate sweep, page authoring, visualization and browser QA"
+      ]
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "disposition": "HELD",
+      "identity": "Exact ESMO Open DOI/title/PMID verified in morning review; UMIN000033182 listed but direct registry history check pending",
+      "blockers": [
+        "Inspect supplement and UMIN protocol/amendment history",
+        "Reconcile cohort/assay-version denominators, exposure and discontinuation",
+        "No NNT; page authoring, duplicate reconciliation and browser QA"
+      ]
+    },
+    {
+      "id": "sunmo",
+      "disposition": "HELD",
+      "identity": "Publisher DOI/title checked; NCT05171647 carried forward but direct registry-history check pending",
+      "blockers": [
+        "Retrieve/inspect full supplement, protocol and registry history",
+        "Reconcile grade 3–5 safety, exposure, dose modification, discontinuation and PRO",
+        "Correct existing staged page; validate any fixed-time NNT only from source-reported landmark; browser QA"
+      ]
+    },
+    {
+      "id": "rosewood",
+      "disposition": "HELD — final-analysis extraction advanced; same underlying study, not a new trial",
+      "identity": "2026 final-analysis DOI/title/PMID and NCT03332017 verified",
+      "blockers": [
+        "Inspect original JCO supplement for full event-level safety/dose modification and primary/final denominator reconciliation",
+        "Confirm PRO status and exact denominators",
+        "Resolve canonical page identity; complete duplicate sweep and browser QA"
+      ]
+    },
+    {
+      "id": "panova-3",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT03377491 verified in morning review",
+      "blockers": [
+        "Inspect device AE, exposure, discontinuation and protocol tables",
+        "Integrate 2026 PRO paper and verify timepoint/domain denominators",
+        "Do not promote NNT until fixed-time source attribution and structured absolute_effect are revalidated; page/browser QA"
+      ]
+    },
+    {
+      "id": "paradigm",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT02394795 verified against JAMA primary full text in morning review",
+      "blockers": [
+        "Inspect JAMA protocol/SAP supplements and reconcile safety, exposure, dose modifications and discontinuation",
+        "Confirm PRO/QoL status from full article/supplements",
+        "Complete duplicate reconciliation, page and browser QA"
+      ]
+    },
+    {
+      "id": "gog-240",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT00803062 verified in morning review",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and extract four-arm grade 3–5 toxicity, exposure and discontinuation",
+        "Integrate final Lancet OS and FACT-Cx QoL with endpoint/timepoint definitions",
+        "Update page, current guideline provenance and browser QA"
+      ]
+    },
+    {
+      "id": "empower-cervical1",
+      "disposition": "HELD",
+      "identity": "DOI/title/PMID and NCT03257267 verified in morning review; final OS publication identified",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and reconcile grade 3–5 AEs, exposure and discontinuation",
+        "Integrate final OS and PRO papers with domain/timepoint denominators",
+        "Correct page and browser QA"
+      ]
+    },
+    {
+      "id": "innovatv-301",
+      "disposition": "HELD",
+      "identity": "DOI/title/PMID and NCT04697628 verified in morning review",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and reconcile ocular, neuropathy, bleeding, AE, exposure and discontinuation tables",
+        "Integrate PRO domain/timepoint denominators and current-practice context",
+        "Correct page, visualization audit and browser QA"
+      ]
+    }
+  ],
+  "work_completed": [
+    "Live main/tree/roster/archive/review/repair/coverage/negative-evidence/previous-report reads",
+    "Created PM branch from latest verified main",
+    "Rechecked ImmunoPRISM full text, registry identity, CONSORT populations, primary CR, PFS and AE denominators",
+    "Rechecked ROSEWOOD 2026 final-analysis efficacy, safety, exposure and registry identity",
+    "Updated review and repair queue progress for ImmunoPRISM and ROSEWOOD",
+    "Committed machine-readable report and handoff"
+  ],
+  "test_summary": {
+    "main_sha_verification": "PASS — main head f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "branch_creation": "PASS — created atlas-batch/2026-12-30-pm from exact main SHA",
+    "roster_json_parse": "PASS — parsed 486 records; audit reports 469 unique trials",
+    "archive_json_parse": "PASS — parsed 17 records",
+    "exact_roster_candidate_id_scan": "PASS — 0/10 exact candidate IDs present",
+    "exact_candidate_page_path_scan": "PASS — 0/10 candidate page paths present in main tree",
+    "alias_duplicate_sweep": "INCOMPLETE — broad substring matches are nonspecific; no unique-trial disposition inferred from those hits",
+    "evidence_index_archive_tod_history_daily_evidence_reconciliation": "NOT COMPLETE — 34 daily-evidence files inventoried but not all records parsed/reconciled; ToD history not separately enumerated",
+    "review_queue_json_parse_and_write": "PASS — 32 records retained; branch write committed",
+    "repair_queue_json_parse_and_write": "PASS — 175 open and 80 resolved retained; branch write committed",
+    "immunoprism_source_extraction": "PARTIAL PASS — primary full text/registry identity/endpoint and safety tables extracted; supplement PDF not inspected",
+    "rosewood_source_extraction": "PARTIAL PASS — final-analysis full text and key efficacy/safety/exposure denominators extracted; original JCO supplement not inspected",
+    "remaining_candidate_supplement_protocol_checks": "NOT COMPLETE",
+    "absolute_risk_nnt_nnh_validation": "NOT COMPLETE for all ten; no new NNT/NNH claims authored; mixed-population ImmunoPRISM 2-year PFS deliberately excluded from randomized NNT calculation",
+    "page_authoring_and_schema": "NOT RUN — no candidate passed the evidence gate",
+    "chart_visualization_qa": "NOT RUN",
+    "reference_internal_external_link_checks": "NOT RUN",
+    "required_fields_and_json_schema": "NOT RUN for trial pages",
+    "strict_release_validator": "NOT RUN — no local checkout",
+    "build_and_local_automated_tests": "BLOCKED — attempted git clone failed because github.com DNS resolution was unavailable in the execution environment",
+    "browser_preview_and_visual_outcome_audit": "NOT RUN — no trial page changed and no preview deployment",
+    "PR_checks_and_production_deployment": "NOT APPLICABLE — no PR opened, no merge, no production claim",
+    "branch_integrity": "PASS — all writes on atlas-batch/2026-12-30-pm; main unchanged"
+  },
+  "blockers": [
+    "0/10 candidates meet full release criteria.",
+    "All ten still need some combination of supplement/protocol, complete safety/exposure/discontinuation/PRO extraction and page/browser QA.",
+    "Full candidate alias/duplicate reconciliation across roster, canonical page tree, evidence index, archive, current/previous Trial-of-the-Day history and all daily-evidence files remains incomplete.",
+    "No trial pages authored or updated; page schema, chart, link, validator, build and browser tests are unrun.",
+    "Repair queue and NCCN coverage ledger still contain broader open audit work; no candidate-to-current-guideline mapping was completed in this PM pass."
+  ],
+  "next_actions": [
+    "Inspect remaining primary supplements/protocols and registry amendment histories candidate-by-candidate.",
+    "Complete alias reconciliation across every required roster/index/archive/ToD/history/daily-evidence source.",
+    "Complete full clinical data extraction including denominators, timepoints, all grade 3–5 AEs, dose exposure, dose modification, discontinuation and PRO/QoL.",
+    "Only then author pages and defensible fixed-time absolute effects; no NNT from medians/HRs or mixed-population comparisons.",
+    "Run strict validator, build/local tests, browser preview, mobile/desktop visual audit and outcome chart QA on every changed page.",
+    "Reconcile roster/index/archive/ledger/queues and only mark READY when exactly ten unique studies independently pass every gate."
+  ],
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/",
+    "https://www.nature.com/articles/s41591-026-04642-w",
+    "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+    "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+    "https://link.springer.com/article/10.1007/s11523-026-01268-3",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844747/"
+  ],
+  "report_path": "data/daily-reports/2026-12-30-evening.json",
+  "handoff_path": "data/daily-handoffs/2026-12-30-evening.json"
+}
