@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:31:04+05:30",
+  "updated_at": "2026-12-30T17:32:00+05:30",
   "source_audit": {
     "workflow_run": "https://github.com/theabsoluteeffect/The-Absolute-Effect/actions/runs/43566920330",
     "generated_at": "2026-11-16T07:59:04+05:30",
@@ -2061,9 +2061,10 @@
       "source_run": "2026-12-01-am",
       "evidence": "Nature Medicine full text rechecked: 60 randomized (40:20), 64 enrolled including six-patient run-in, 59 treated (45:14), randomized treated primary CR set 39:14; CR-or-better 29/39 vs0/14; protocol amended from 24 cycles to maximum 12 cycles/15 months; 7/45 early teclistamab discontinuations (2 PD,3 AE,2 patient/physician); grade 3–4 neutropenia 35.6% vs28.6%, grade 3 infections20% vs21%, CRS only grade1–2. Supplement still not fully reviewed.",
       "action": "Inspect supplementary protocol/amendments and complete grade 3–5 event table; repair citation-title/og:url; browser-QA before release.",
-      "verification": "Primary full text re-reviewed 2026-12-02. Candidate remains held; no trial page was changed or uploaded.",
-      "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening-follow-up"
+      "verification": "Primary full text now explicitly verifies NCT05469893 and exposes the protocol/amendment summary and safety supplement; randomized CR denominator corrected to 29/39 versus 0/14, distinct from 35/45 expanded all-treated response. Full supplement PDF and page QA remain pending.",
+      "last_reviewed_on": "2026-12-30",
+      "last_reviewed_cycle": "evening-follow-up",
+      "next_action": "Inspect linked supplementary protocol, amendment summary and AE tables; extract full exposure/PRO denominators; then perform duplicate, page and browser QA."
     },
     {
       "issue_id": "candidate-release-hold-nivolumab-btmb-basket-2026-12-01-am",
@@ -2112,9 +2113,10 @@
       "source_run": "2026-12-01-am",
       "evidence": "2026 final analysis published 2026-11-03, DOI 10.1007/s11523-026-01268-3, PMID 42975620; attach to existing ROSEWOOD study, not a new page. Full primary supplement safety/discontinuation remains open; no dedicated PRO paper identified in this pass.",
       "action": "Attach the 2026 final analysis to the canonical ROSEWOOD page; inspect the original JCO supplement for complete safety/discontinuation denominators; document that no PRO publication was identified; browser-QA.",
-      "verification": "Primary publication/registry identity rechecked; exact evidence and unresolved release actions recorded in data/daily-evidence-2026-12-02-pm.json. Candidate remains held; no publication or page correction merged.",
-      "last_reviewed_on": "2026-12-02",
-      "last_reviewed_cycle": "evening"
+      "verification": "2026 final analysis rechecked: ORR/PFS/OS and grade ≥3/serious/discontinuation/death TEAE rates reconciled; same underlying ROSEWOOD trial, not a new study. Original JCO supplement and canonical page/browser QA remain pending.",
+      "last_reviewed_on": "2026-12-30",
+      "last_reviewed_cycle": "evening",
+      "next_action": "Inspect original JCO supplement and reconcile primary/final-analysis safety and exposure; update canonical page only once page identity is confirmed; complete duplicate and browser QA."
     },
     {
       "issue_id": "candidate-release-hold-panova-3-2026-12-01-am",
@@ -4335,13 +4337,13 @@
   },
   "generated_at": "2026-11-30T19:24:09+05:30",
   "summary": {
-    "open_items": 167,
+    "open_items": 175,
     "resolved_items": 80,
-    "note": "Queue counts reconciled to arrays. The 30-study backlog remains fully screened but unpublished; first 20 candidates have now been re-audited across the 2 December morning/evening slots, with 20 still held. Full existing-page clinical audit and guideline-freshness review remain incomplete. Seven new individual-addition trial pages and the ADRIATIC update are staged; browser-rendered PR preview QA remains open. 11-Dec individual addition: automated page QA and Cloudflare preview passed; manual browser inspection unavailable; RATIONALE-307 NCCN exact page mapping remains pending.",
+    "note": "30 Dec evening: two candidate evidence records advanced (ImmunoPRISM registry/denominator/safety; ROSEWOOD final-analysis efficacy/safety). No repair item closed; remaining release and full repository audit work remains open.",
     "release_holds_in_active_batch": 10,
-    "last_reconciled_on": "2026-12-11",
+    "last_reconciled_on": "2026-12-30",
     "candidate_release_holds": 33,
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-30"
   },
   "run_history": [
     {
