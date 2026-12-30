@@ -1,0 +1,244 @@
+{
+  "run_date": "2026-12-30",
+  "cycle": "evening",
+  "timestamp": "2026-12-30T17:32:00+05:30",
+  "status": "INCOMPLETE — 0/10 release-ready; two candidate evidence reviews advanced, but supplement/protocol verification, complete clinical extraction, full duplicate reconciliation, page authoring and release QA remain incomplete.",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-30-pm",
+    "production_publication_claimed": false,
+    "pull_request_opened": false,
+    "merge_attempted": false
+  },
+  "preflight": {
+    "main_commit_verified": true,
+    "recursive_tree_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "roster_records": 486,
+    "roster_audit_unique_trials": 469,
+    "archive_records": 17,
+    "daily_evidence_files": 34,
+    "trial_page_files": 462,
+    "review_queue_updated_at": "2026-12-30T06:30:00+05:30",
+    "repair_queue_open_items": 175,
+    "repair_queue_resolved_items": 80,
+    "source": "live GitHub main plus current branch source rechecks"
+  },
+  "backlog": {
+    "slot": 4,
+    "candidates": 10,
+    "reaudited": 10,
+    "release_ready": 0,
+    "held": 10,
+    "published": 0,
+    "new_unique_candidates": 0,
+    "duplicates_confirmed": 0,
+    "pointer_changed": false,
+    "candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "uniqueness": "PARTIAL — exact candidate IDs absent from the 486-record roster; exact candidate page paths absent from the 462-page main tree; broad alias checks produced nonspecific hits and do not establish uniqueness. Archive/ToD/history/all 34 daily-evidence records were not fully reconciled."
+  },
+  "candidates": [
+    {
+      "id": "chlorophyllin-tnt",
+      "trial": "Chlorophyllin TNT toxicity prevention",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT05856305/CTRI/2023/04/051458 recorded as verified in morning source review; not rechecked directly in this evening pass",
+      "verified": "73 primary-analysis/treated patients (36 placebo, 37 chlorophyllin), 76 randomized in registry; grade ≥2 acute toxicity 94% vs 65% (29.6 pp reduction); grade ≥3 53% vs 27% (25.8 pp reduction); all 73 completed RT.",
+      "blockers": [
+        "Inspect Supplement 1 protocol and Supplement 2 eTables 1–2",
+        "Reconcile randomized vs treated/primary denominators, toxicity window, deaths/discontinuations and late toxicity",
+        "Correct ToD label/citation metadata; page authoring and browser QA"
+      ]
+    },
+    {
+      "id": "immunoprism",
+      "trial": "ImmunoPRISM",
+      "disposition": "HELD — registry identity and full-text denominator review advanced",
+      "identity": "Nature Medicine DOI/title verified; primary full text explicitly identifies NCT05469893",
+      "verified": "64 enrolled; 59 treated/primary analysis: 6 safety run-in, 39 randomized teclistamab, 14 randomized Rd. Randomized primary CR: 29/39 (74%) vs 0/14. Expanded all-teclistamab treated CR 35/45 (77.8%) includes run-in and must not be labelled randomized. Two-year KM PFS 92% (95% CI 84–100) vs 49% (26–91), HR 0.15 (0.04–0.59), P=.007; experimental PFS includes safety-run-in patients, so no randomized NNT. Teclistamab early discontinuation 7/45 (2 progression, 3 AEs, 2 patient/physician); Rd 6/14 (3 progression, 2 AEs, 1 joint decision). Grade 3 infections 9/45 (20%) vs 3/14 (21%); no grade ≥3 CRS, ICANS, grade 4 infections or deaths.",
+      "blockers": [
+        "Download/inspect Supplementary Information: protocol, amendment summary, Supplementary Tables 1–2 and CONSORT",
+        "Reconcile complete event-level AE, exposure, dose modification and PRO/QoL fields",
+        "Complete duplicate sweep, page authoring, visualization and browser QA"
+      ]
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "trial": "Nivolumab ctDNA/bTMB basket study",
+      "disposition": "HELD",
+      "identity": "Exact ESMO Open DOI/title/PMID verified in morning review; UMIN000033182 listed but direct registry history check pending",
+      "verified": "70 treated across four cohorts (28, 4, 19, 19); ORR 14.3%, 0%, 21.1%, 21.1%; treatment-related grade ≥3 AEs 8.6%; non-comparative phase II.",
+      "blockers": [
+        "Inspect supplement and UMIN protocol/amendment history",
+        "Reconcile cohort/assay-version denominators, exposure and discontinuation",
+        "No NNT; page authoring, duplicate reconciliation and browser QA"
+      ]
+    },
+    {
+      "id": "sunmo",
+      "trial": "SUNMO",
+      "disposition": "HELD",
+      "identity": "Publisher DOI/title checked; NCT05171647 carried forward but direct registry-history check pending",
+      "verified": "208 randomized (138 vs 70); median PFS 11.5 vs 3.8 months, HR 0.41 (95% CI 0.30–0.60), P<.0001.",
+      "blockers": [
+        "Retrieve/inspect full supplement, protocol and registry history",
+        "Reconcile grade 3–5 safety, exposure, dose modification, discontinuation and PRO",
+        "Correct existing staged page; validate any fixed-time NNT only from source-reported landmark; browser QA"
+      ]
+    },
+    {
+      "id": "rosewood",
+      "trial": "ROSEWOOD",
+      "disposition": "HELD — final-analysis extraction advanced; same underlying study, not a new trial",
+      "identity": "2026 final-analysis DOI/title/PMID and NCT03332017 verified",
+      "verified": "Final analysis at median follow-up 34.6 months: ICR ORR 70.3% vs 44.4%, risk difference 25.5 pp (95% CI 11.8–39.3), P=.0003; ICR PFS 22.1 vs 10.3 months, HR 0.54 (0.37–0.79), P=.0012; OS HR 0.66 (0.43–1.04), P=.0698; estimated 36-month OS 66.7% vs 56.3%. Exposure 12.4 vs 6.5 months; grade ≥3 TEAEs 72.0% vs 47.9%; serious TEAEs 52.4% vs 31.0%; discontinuation 21.7% vs 12.7%; TEAEs leading to death 10.5% vs 9.9%.",
+      "blockers": [
+        "Inspect original JCO supplement for full event-level safety/dose modification and primary/final denominator reconciliation",
+        "Confirm PRO status and exact denominators",
+        "Resolve canonical page identity; complete duplicate sweep and browser QA"
+      ]
+    },
+    {
+      "id": "panova-3",
+      "trial": "PANOVA-3",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT03377491 verified in morning review",
+      "verified": "571 randomized; median OS 16.2 vs 14.2 months, HR 0.82 (0.68–0.99), P=.039; pain-free survival 15.2 vs 9.1 months, HR 0.74; device-related skin AEs 76.3%, grade 3 7.7%. A 12-month OS estimate 68.1% vs 60.2% (7.9 pp; descriptive NNT 13) is noted in queue but not independently revalidated in this evening pass.",
+      "blockers": [
+        "Inspect device AE, exposure, discontinuation and protocol tables",
+        "Integrate 2026 PRO paper and verify timepoint/domain denominators",
+        "Do not promote NNT until fixed-time source attribution and structured absolute_effect are revalidated; page/browser QA"
+      ]
+    },
+    {
+      "id": "paradigm",
+      "trial": "PARADIGM",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT02394795 verified against JAMA primary full text in morning review",
+      "verified": "823 randomized; 802 as-treated; left-sided OS 37.9 vs 34.3 months, HR 0.82 (95.798% CI 0.68–0.99), P=.03; overall OS 36.2 vs 31.3 months, HR 0.84 (95% CI 0.72–0.98), P=.03.",
+      "blockers": [
+        "Inspect JAMA protocol/SAP supplements and reconcile safety, exposure, dose modifications and discontinuation",
+        "Confirm PRO/QoL status from full article/supplements",
+        "Complete duplicate reconciliation, page and browser QA"
+      ]
+    },
+    {
+      "id": "gog-240",
+      "trial": "GOG-240",
+      "disposition": "HELD",
+      "identity": "DOI/title and NCT00803062 verified in morning review",
+      "verified": "Pooled bevacizumab-containing chemotherapy OS 17.0 vs 13.3 months, HR 0.71 (98% CI 0.54–0.95), P=.004; four regimen arms.",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and extract four-arm grade 3–5 toxicity, exposure and discontinuation",
+        "Integrate final Lancet OS and FACT-Cx QoL with endpoint/timepoint definitions",
+        "Update page, current guideline provenance and browser QA"
+      ]
+    },
+    {
+      "id": "empower-cervical1",
+      "trial": "EMPOWER-Cervical 1",
+      "disposition": "HELD",
+      "identity": "DOI/title/PMID and NCT03257267 verified in morning review; final OS publication identified",
+      "verified": "304 vs 304 randomized; final OS at median follow-up 47.3 months: 11.7 vs 8.5 months, HR 0.67 (95% CI 0.56–0.80), P<.00001.",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and reconcile grade 3–5 AEs, exposure and discontinuation",
+        "Integrate final OS and PRO papers with domain/timepoint denominators",
+        "Correct page and browser QA"
+      ]
+    },
+    {
+      "id": "innovatv-301",
+      "trial": "innovaTV 301",
+      "disposition": "HELD",
+      "identity": "DOI/title/PMID and NCT04697628 verified in morning review",
+      "verified": "502 randomized (253 vs 249); OS 11.5 vs 9.5 months, HR 0.70 (0.54–0.89), P=.004; PFS HR 0.67; ORR 17.8% vs 5.2%; grade ≥3 AEs 52.0% vs 62.3%; ocular events 52.8% vs 6.3%, neuropathy 38.4% vs 4.2%, bleeding 42.0% vs 14.2%.",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and reconcile ocular, neuropathy, bleeding, AE, exposure and discontinuation tables",
+        "Integrate PRO domain/timepoint denominators and current-practice context",
+        "Correct page, visualization audit and browser QA"
+      ]
+    }
+  ],
+  "source_review": {
+    "current_public_sources_checked": true,
+    "evening_primary_full_text_reviews": 2,
+    "identity_updates": {
+      "immunoprism": "NCT05469893 confirmed in primary Nature Medicine full text",
+      "rosewood": "2026 final analysis full text/source data rechecked"
+    },
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/",
+      "https://www.nature.com/articles/s41591-026-04642-w",
+      "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+      "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+      "https://link.springer.com/article/10.1007/s11523-026-01268-3",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844747/"
+    ]
+  },
+  "repository_changes": {
+    "review_queue_updated": true,
+    "repair_queue_updated": true,
+    "report_created": true,
+    "handoff_created": true,
+    "trial_pages_created": 0,
+    "trial_pages_modified": 0,
+    "roster_changed": false,
+    "evidence_index_changed": false,
+    "archive_changed": false,
+    "tod_history_changed": false,
+    "branch_only": true,
+    "main_unchanged": true
+  },
+  "tests": {
+    "main_sha_verification": "PASS — main head f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "branch_creation": "PASS — created atlas-batch/2026-12-30-pm from exact main SHA",
+    "roster_json_parse": "PASS — parsed 486 records; audit reports 469 unique trials",
+    "archive_json_parse": "PASS — parsed 17 records",
+    "exact_roster_candidate_id_scan": "PASS — 0/10 exact candidate IDs present",
+    "exact_candidate_page_path_scan": "PASS — 0/10 candidate page paths present in main tree",
+    "alias_duplicate_sweep": "INCOMPLETE — broad substring matches are nonspecific; no unique-trial disposition inferred from those hits",
+    "evidence_index_archive_tod_history_daily_evidence_reconciliation": "NOT COMPLETE — 34 daily-evidence files inventoried but not all records parsed/reconciled; ToD history not separately enumerated",
+    "review_queue_json_parse_and_write": "PASS — 32 records retained; branch write committed",
+    "repair_queue_json_parse_and_write": "PASS — 175 open and 80 resolved retained; branch write committed",
+    "immunoprism_source_extraction": "PARTIAL PASS — primary full text/registry identity/endpoint and safety tables extracted; supplement PDF not inspected",
+    "rosewood_source_extraction": "PARTIAL PASS — final-analysis full text and key efficacy/safety/exposure denominators extracted; original JCO supplement not inspected",
+    "remaining_candidate_supplement_protocol_checks": "NOT COMPLETE",
+    "absolute_risk_nnt_nnh_validation": "NOT COMPLETE for all ten; no new NNT/NNH claims authored; mixed-population ImmunoPRISM 2-year PFS deliberately excluded from randomized NNT calculation",
+    "page_authoring_and_schema": "NOT RUN — no candidate passed the evidence gate",
+    "chart_visualization_qa": "NOT RUN",
+    "reference_internal_external_link_checks": "NOT RUN",
+    "required_fields_and_json_schema": "NOT RUN for trial pages",
+    "strict_release_validator": "NOT RUN — no local checkout",
+    "build_and_local_automated_tests": "BLOCKED — attempted git clone failed because github.com DNS resolution was unavailable in the execution environment",
+    "browser_preview_and_visual_outcome_audit": "NOT RUN — no trial page changed and no preview deployment",
+    "PR_checks_and_production_deployment": "NOT APPLICABLE — no PR opened, no merge, no production claim",
+    "branch_integrity": "PASS — all writes on atlas-batch/2026-12-30-pm; main unchanged"
+  },
+  "blockers": [
+    "0/10 candidates meet full release criteria.",
+    "All ten still need some combination of supplement/protocol, complete safety/exposure/discontinuation/PRO extraction and page/browser QA.",
+    "Full candidate alias/duplicate reconciliation across roster, canonical page tree, evidence index, archive, current/previous Trial-of-the-Day history and all daily-evidence files remains incomplete.",
+    "No trial pages authored or updated; page schema, chart, link, validator, build and browser tests are unrun.",
+    "Repair queue and NCCN coverage ledger still contain broader open audit work; no candidate-to-current-guideline mapping was completed in this PM pass."
+  ],
+  "next_actions": [
+    "Inspect remaining primary supplements/protocols and registry amendment histories candidate-by-candidate.",
+    "Complete alias reconciliation across every required roster/index/archive/ToD/history/daily-evidence source.",
+    "Complete full clinical data extraction including denominators, timepoints, all grade 3–5 AEs, dose exposure, dose modification, discontinuation and PRO/QoL.",
+    "Only then author pages and defensible fixed-time absolute effects; no NNT from medians/HRs or mixed-population comparisons.",
+    "Run strict validator, build/local tests, browser preview, mobile/desktop visual audit and outcome chart QA on every changed page.",
+    "Reconcile roster/index/archive/ledger/queues and only mark READY when exactly ten unique studies independently pass every gate."
+  ]
+}
