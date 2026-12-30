@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-30T06:30:00+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -23,17 +23,17 @@
       "innovativ-301"
     ],
     "remediation": {
-      "date": "2026-12-02",
-      "candidates_reaudited": 30,
+      "date": "2026-12-30",
+      "candidates_reaudited": 10,
       "candidates_cleared_for_release": 0,
-      "candidates_still_held": 30,
+      "candidates_still_held": 10,
       "new_unique_candidates_screened": 0,
-      "note": "All 30 original backlog candidates have been screened/re-audited across three ten-candidate slots. Eight original-backlog candidates are now published through PR #7; 22 remain held. The next remediation slot is the ten candidates listed in next_slot_candidates."
+      "note": "Fresh primary-source identity/abstract rechecks were recorded for all ten slot-4 candidates. No candidate cleared the full release gate; full supplements/protocols, exposure/safety/PRO extraction and browser QA remain outstanding. Backlog pointer unchanged."
     },
-    "status": "30-candidate backlog screened; 8 original-backlog candidates published in PR #7; 22 remain held for remediation",
+    "status": "30-candidate backlog screened; 8 published; 22 held; slot 4 re-audited 2026-12-30 with 0/10 release-ready",
     "candidates_cleared_for_release": 8,
     "candidates_staged_for_release": 0,
-    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies."
+    "next_action": "Complete candidate-specific supplement/protocol and registry amendment extraction; reconcile all denominators, endpoint horizons, safety and PRO; complete duplicate sweep and page/browser QA before any release."
   },
   "items": [
     {
@@ -698,13 +698,29 @@
         "nnt": "NNT4 for grade ≥2 combined acute toxicity, ceil(1/0.296)=4; NNT4 for grade ≥3 combined acute toxicity, ceil(1/0.258)=4. Horizon is treatment initiation through 3 months after completion of treatment, matching the acute-toxicity assessment window.",
         "limitations": "Small phase II study at two sister institutions, modest sample, short follow-up, no PRO, no conclusion on oncologic outcomes, no significant reduction in chemotherapy dose reductions; authors call for multicentre phase III validation."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Chlorophyllin for Toxic Effect Prevention During Total Neoadjuvant Therapy in Rectal Cancer: A Randomized Clinical Trial.",
+        "doi": "10.1001/jamaoncol.2026.4843",
+        "pmid": "43084277",
+        "registry_id": "NCT05856305",
+        "identity_status": "primary DOI/title and NCT identity verified on 2026-12-30",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810319/",
+          "https://clinicaltrials.gov/study/NCT05856305"
+        ],
+        "key_verified_data": "73 included (36 placebo, 37 chlorophyllin); 76 randomized per registry; grade >=2 acute toxicity 94% vs 65% (absolute reduction 29.6 pp, 90% CI 15.2-43.9; P=.003); grade >=3 53% vs 27% (absolute reduction 25.8 pp, 90% CI 7.5-44.0; P=.03); all 73 completed RT. Full supplement and full AE/exposure table reconciliation still required.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "immunoprism",
@@ -745,13 +761,28 @@
         "randomized_denominators": "60 randomized (40 teclistamab, 20 Rd); 64 enrolled including six-patient safety run-in; 59 treated (45 teclistamab including run-in, 14 Rd); randomized treated efficacy set 39 versus 14.",
         "discontinuation": "Teclistamab: 8 ongoing, 30 completed planned cycles, 7 early discontinuations (PD2, AE3, patient/physician2). Rd: 4 ongoing, 4 completed, 6 discontinuations (CRAB progression3, AE2, joint decision1)."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Teclistamab versus lenalidomide-dexamethasone in high-risk smoldering multiple myeloma: a randomized phase 2 trial",
+        "doi": "10.1038/s41591-026-04642-w",
+        "pmid": null,
+        "registry_id": null,
+        "identity_status": "primary DOI/title verified; registry identity remains unresolved",
+        "verified_sources": [
+          "https://www.nature.com/articles/s41591-026-04642-w",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/"
+        ],
+        "key_verified_data": "Randomized phase II after six-patient safety run-in; 59 treated (45 teclistamab, 14 Rd); CR 77.8% vs 0%; protocol amended from 24 to max 12 teclistamab cycles. Supplementary protocol/amendments and full safety tables not reconciled.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "nivolumab-btmb-basket",
@@ -791,13 +822,28 @@
         "follow_up": "Data cutoff 2024-06-30; median follow-up 7.5 months (range 0.9–63.2).",
         "eligibility": "Age ≥20, ECOG 0–1, measurable unresectable advanced/recurrent solid tumour, refractory/intolerant to standard therapy, no prior PD-1/PD-L1/PD-L2/CTLA-4/CD137 therapy."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Nivolumab in patients with advanced solid tumors with ctDNA-defined high blood tumor mutational burden: a phase II trial.",
+        "doi": "10.1016/j.esmoop.2026.108578",
+        "pmid": "42854587",
+        "registry_id": "UMIN000033182",
+        "identity_status": "primary DOI/title/PMID and UMIN registry identifier carried forward; identity rechecked against current PubMed record",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/"
+        ],
+        "key_verified_data": "70 treated across four cohorts (28, 4, 19, 19); ORR 14.3%, 0%, 21.1%, 21.1%; treatment-related grade >=3 AEs 8.6%; single-arm phase II, no comparative NNT. Supplement/registry amendments and cohort-level exposure/discontinuation tables remain.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "sunmo",
@@ -833,13 +879,28 @@
         "qol": "2026 PRO publication: median time to deterioration in physical functioning 17.4 versus 5.3 months (HR 0.70); lymphoma symptoms 7.2 versus 4.6 months (HR 0.82); neuropathy 4.4 versus 2.0 months (HR 0.71).",
         "nnt": "Landmark NNT 4 for PFS at 12 months: 48% vs18%, absolute benefit 30 pp, ceil(1/0.30)=4; based on Kaplan–Meier landmark rates."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening-follow-up",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Mosunetuzumab Plus Polatuzumab Vedotin in Transplant-Ineligible Refractory/Relapsed Large B-Cell Lymphoma: Primary Results of the Phase III SUNMO Trial",
+        "doi": "10.1200/JCO-25-01957",
+        "pmid": null,
+        "registry_id": "NCT05171647",
+        "identity_status": "primary DOI/title and NCT identity verified from publisher abstract and carried-forward registry review",
+        "verified_sources": [
+          "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+          "https://clinicaltrials.gov/study/NCT05171647"
+        ],
+        "key_verified_data": "208 randomized (138 Mosun-Pola, 70 R-GemOx); median PFS 11.5 vs 3.8 months; HR 0.41 (95% CI 0.30-0.60), P<.0001. Full paper supplement/PRO and treatment exposure tables remain to reconcile.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "rosewood",
@@ -875,13 +936,29 @@
         "qol": "No dedicated validated PRO paper identified in this pass; do not infer absence without a full bibliography check.",
         "nnt": "Not calculated from ORR without a fixed assessment horizon or from median survival."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Zanubrutinib Plus Obinutuzumab Versus Obinutuzumab Monotherapy in Patients with Relapsed or Refractory Follicular Lymphoma: Final Analysis of the Phase 2 ROSEWOOD Study",
+        "doi": "10.1007/s11523-026-01268-3",
+        "pmid": "42975620",
+        "registry_id": "NCT03332017",
+        "identity_status": "2026 final-analysis DOI/title/PMID and NCT identity verified; follow-up is same underlying trial, not a new trial",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844747/",
+          "https://pubmed.ncbi.nlm.nih.gov/37506346/"
+        ],
+        "key_verified_data": "Final analysis at median 34.6 months; ORR 70.3% vs 44.4% (risk difference 25.5 pp, P=.0003); PFS HR 0.54 (95% CI 0.37-0.79); OS HR 0.66 (95% CI 0.43-1.04), not statistically significant; grade >=3 TEAEs 72.0% vs 47.9%, discontinuation 21.7% vs 12.7%. Original JCO supplement still required for complete exposure/safety reconciliation.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "panova-3",
@@ -918,13 +995,29 @@
         "nnt": "Descriptive landmark survival NNT: 12-month OS absolute benefit 7.9 percentage points; ceil(1/0.079)=13. Label as one additional patient alive at 12 months; not derived from median OS or HR.",
         "discrepancy": "A registry-results mirror appears to label the PFS HR 0.85/p=0.137 as OS; the peer-reviewed JCO article separates OS HR 0.82/p=0.039 from PFS HR 0.85/p=0.137. Retain the peer-reviewed primary results."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Tumor Treating Fields With Gemcitabine and Nab-Paclitaxel for Locally Advanced Pancreatic Adenocarcinoma: Randomized, Open-Label, Pivotal Phase III PANOVA-3 Study",
+        "doi": "10.1200/JCO-25-00746",
+        "pmid": null,
+        "registry_id": "NCT03377491",
+        "identity_status": "primary DOI/title and NCT identity verified; full article and protocol link accessible",
+        "verified_sources": [
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/",
+          "https://clinicaltrials.gov/study/NCT03377491"
+        ],
+        "key_verified_data": "571 randomized; median OS 16.2 vs 14.2 months, HR 0.82 (95% CI 0.68-0.99), P=.039; pain-free survival 15.2 vs 9.1 months, HR 0.74; device-related skin AEs 76.3%, grade 3 7.7%. Full device/safety/discontinuation supplement and 2026 PRO integration remain.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "paradigm",
@@ -960,13 +1053,28 @@
         "qol": "No validated PRO paper identified in this pass; confirm against the complete supplement before stating not reported.",
         "nnt": "Not calculated from median OS or HR."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Panitumumab vs Bevacizumab Added to Standard First-line Chemotherapy and Overall Survival Among Patients With RAS Wild-type, Left-Sided Metastatic Colorectal Cancer: A Randomized Clinical Trial",
+        "doi": "10.1001/jama.2023.4428",
+        "pmid": null,
+        "registry_id": "NCT02394795",
+        "identity_status": "exact DOI-to-primary-title and NCT identity verified against JAMA full text",
+        "verified_sources": [
+          "https://doi.org/10.1001/jama.2023.4428",
+          "https://clinicaltrials.gov/study/NCT02394795"
+        ],
+        "key_verified_data": "823 randomized; 802 as-treated; left-sided OS 37.9 vs 34.3 months, HR 0.82 (95.798% CI 0.68-0.99), P=.03; overall OS 36.2 vs 31.3 months, HR 0.84 (95% CI 0.72-0.98), P=.03. JAMA identifies protocol Supplement 1 and SAP Supplement 2; complete safety and PRO reconciliation/page QA remain.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "gog-240",
@@ -1003,13 +1111,28 @@
         "nnt": "Not calculated from median survival/HR.",
         "guideline": "NCCN Guidelines Insights: Cervical Cancer v1.2024, complete Insights reference list, ref 50 (Tewari et al., final GOG-240 OS/AE analysis), first-line systemic therapy discussion. ESMO Cervical Cancer CPG, last update July 2026, ref 68, section treatment of distant recurrence/metastatic disease; first-line bevacizumab-containing chemotherapy context."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Improved Survival with Bevacizumab in Advanced Cervical Cancer",
+        "doi": "10.1056/NEJMoa1309748",
+        "pmid": null,
+        "registry_id": "NCT00803062",
+        "identity_status": "primary DOI/title and NCT identity verified against NEJM source",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
+          "https://clinicaltrials.gov/study/NCT00803062"
+        ],
+        "key_verified_data": "NEJM primary source confirms randomized four-regimen trial; pooled bevacizumab-containing chemotherapy OS 17.0 vs 13.3 months, HR 0.71 (98% CI 0.54-0.95), P=.004. Final Lancet analysis and QoL publication already identified; full supplement and arm-level grade 3-5/exposure/discontinuation extraction remain.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "empower-cervical1",
@@ -1046,13 +1169,30 @@
         "nnt": "Not calculated from median survival/HR.",
         "guideline": "NCCN Insights v1.2024: ref 65 primary NEJM survival publication, ref 64 PRO publication, ref 66 long-term survival abstract; preferred second-line/subsequent therapy context. ESMO Cervical Cancer CPG, last update July 2026, ref 72; second-line after platinum in ICI-naive patients, cemiplimab [I,A], ESMO-MCBS 5; EMA approved, not FDA approved."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Survival with Cemiplimab in Recurrent Cervical Cancer",
+        "doi": "10.1056/NEJMoa2112187",
+        "pmid": "35139273",
+        "registry_id": "NCT03257267",
+        "identity_status": "primary DOI/title/PMID and NCT identity verified; final OS publication identified",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187",
+          "https://pubmed.ncbi.nlm.nih.gov/35139273/",
+          "https://pubmed.ncbi.nlm.nih.gov/39798514/",
+          "https://clinicaltrials.gov/study/NCT03257267"
+        ],
+        "key_verified_data": "Primary phase III trial randomized 304 vs 304; final OS analysis at median 47.3 months reported OS 11.7 vs 8.5 months, HR 0.67 (95% CI 0.56-0.80), P<.00001. Supplement safety/PRO denominators and full QoL domain tables remain to reconcile.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "innovatv-301",
@@ -1089,13 +1229,29 @@
         "nnt": "Descriptive landmark survival NNT: 12-month OS benefit 13.4 percentage points; ceil(1/0.134)=8, i.e. one additional patient alive at 12 months. Source: ESMO 2026 guideline ref 73 citing the primary NEJM trial; point estimate only.",
         "guideline": "NCCN Insights v1.2024 ref 63 (2023 Ann Oncol conference abstract LBA9); preferred second-line/subsequent option after chemotherapy. ESMO Cervical Cancer CPG, last update July 2026, ref 73; second-line after platinum, tisotumab vedotin [I,B], ESMO-MCBS 3, including patients with prior ICI."
       },
-      "last_reviewed_on": "2026-12-02",
+      "last_reviewed_on": "2026-12-30",
       "last_reviewed_cycle": "evening",
       "main_roster_match": false,
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "fresh primary-source identity and abstract/full-text recheck; not a complete supplement-level release audit",
+        "verified_primary_title": "Tisotumab Vedotin as Second- or Third-Line Therapy for Recurrent Cervical Cancer",
+        "doi": "10.1056/NEJMoa2313811",
+        "pmid": "38959480",
+        "registry_id": "NCT04697628",
+        "identity_status": "primary DOI/title/PMID and NCT identity verified; full NEJM source accessible",
+        "verified_sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
+          "https://pubmed.ncbi.nlm.nih.gov/38959480/",
+          "https://clinicaltrials.gov/study/NCT04697628"
+        ],
+        "key_verified_data": "502 randomized (253 vs 249); OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54-0.89), P=.004; PFS HR 0.67; ORR 17.8% vs 5.2%; grade >=3 AEs 52.0% vs 62.3%; ocular events 52.8% vs 6.3%, neuropathy 38.4% vs 4.2%, bleeding 42.0% vs 14.2%. Full supplement/protocol, PRO domain/denominator review and browser QA remain.",
+        "release_gate": "HELD — supplement/protocol and/or full exposure/safety/PRO reconciliation and browser QA remain outstanding"
+      }
     },
     {
       "trial_id": "nrg-gy018",
