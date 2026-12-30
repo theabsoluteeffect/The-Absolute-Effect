@@ -10,7 +10,8 @@
     "working_branch": "atlas-batch/2026-12-30-am",
     "branch_head_before_report": "f1d8269709f35ad8290013e21175965039f5b742",
     "production_publication_claimed": false,
-    "pull_request_opened": false
+    "pull_request_opened": false,
+    "report_commit_before_readback_status_update": "52d8edf88f538f18b9dfb53b3469ca7de4e8a748"
   },
   "preflight": {
     "master_roster": "data/master-trial-roster.json",
@@ -263,10 +264,10 @@
   "tests": {
     "review_queue_json_parse": "PASS",
     "review_queue_branch_write": "PASS",
-    "review_queue_readback": "PENDING",
+    "review_queue_readback": "PASS — parsed successfully; 10 candidate records retained and remediation count is 0/10 release-ready",
     "report_json_serialization": "PASS",
-    "report_commit": "PENDING",
-    "report_readback": "PENDING",
+    "report_commit": "PASS — committed as 52d8edf88f538f18b9dfb53b3469ca7de4e8a748",
+    "report_readback": "PASS — parsed successfully from the working branch",
     "canonical_duplicate_sweep": "NOT COMPLETE — exact-ID roster scan only",
     "doi_title": "PARTIAL — nine exact DOI/title pairs verified; SUNMO publisher DOI/title checked",
     "registry_identity": "PARTIAL — ImmunoPRISM unresolved; registry history/amendment checks pending",
@@ -280,7 +281,8 @@
     "build_local_tests": "NOT RUN — executable repository/test environment unavailable",
     "browser_visual_audit": "NOT RUN — no trial page changed or preview deployment created",
     "PR_checks": "NOT RUN — no PR opened",
-    "production_deployment": "NOT APPLICABLE — no merge"
+    "production_deployment": "NOT APPLICABLE — no merge",
+    "branch_integrity": "PASS — branch compares 2 commits ahead and 0 behind main; only review queue and daily report changed"
   },
   "blockers": [
     "All ten candidates remain held; 0/10 release-ready.",
