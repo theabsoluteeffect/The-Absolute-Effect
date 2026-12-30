@@ -1,0 +1,302 @@
+{
+  "run_date": "2026-12-30",
+  "cycle": "morning",
+  "timestamp": "2026-12-30T06:30:00+05:30",
+  "status": "INCOMPLETE — 0/10 release-ready; primary publication identity checks advanced, but full clinical extraction, duplicate reconciliation, page authoring and release QA are incomplete.",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-30-am",
+    "branch_head_before_report": "f1d8269709f35ad8290013e21175965039f5b742",
+    "production_publication_claimed": false,
+    "pull_request_opened": false
+  },
+  "preflight": {
+    "master_roster": "data/master-trial-roster.json",
+    "master_roster_blob": "69cf3c2cb0cc6da93c3c1b7d9cfddf0558a1f4ec",
+    "roster_records": 486,
+    "prior_2026_12_29_morning_report": "data/daily-reports/2026-12-29-morning.json",
+    "prior_report_structural_snapshot": {
+      "recursive_tree_files": 728,
+      "canonical_trial_page_index_files": 480,
+      "roster_records": 486,
+      "archive_records": 17,
+      "unique_roster_page_paths": 479,
+      "evidence_index_unique_trial_links": 479,
+      "missing_roster_index_links": 0,
+      "extra_index_links": 0
+    },
+    "current_run_limitations": "Full recursive tree, all roster/index/archive/ToD/history and daily-evidence files were not independently re-read in this run. The 29 Dec structural snapshot is historical context, not a fresh audit."
+  },
+  "backlog": {
+    "source": "data/review-queue.json",
+    "slot": 4,
+    "candidates": 10,
+    "reaudited": 10,
+    "release_ready": 0,
+    "held": 10,
+    "published": 0,
+    "duplicates_confirmed": 0,
+    "uniqueness": "provisional: exact IDs not found in the 486-entry roster; full alias/tree/index/archive/ToD/daily-evidence duplicate sweep not rerun",
+    "pointer_changed": false,
+    "candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "chlorophyllin-tnt",
+      "primary_title": "Chlorophyllin for Toxic Effect Prevention During Total Neoadjuvant Therapy in Rectal Cancer: A Randomized Clinical Trial",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "pmid": "43084277",
+      "registry": [
+        "NCT05856305",
+        "CTRI/2023/04/051458"
+      ],
+      "identity": "verified from PubMed primary record and registry metadata",
+      "verified_data": "73 included (36 placebo, 37 chlorophyllin), 76 randomized in registry; grade >=2 acute toxicity 94% vs 65%, absolute reduction 29.6 pp (90% CI 15.2–43.9), P=.003; grade >=3 53% vs 27%, reduction 25.8 pp (90% CI 7.5–44.0), P=.03; all 73 completed RT.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect protocol and eTables; reconcile randomized vs included populations and full AE denominators",
+        "Extract exposure, dose reduction, discontinuation, late toxicity and PRO status",
+        "Complete duplicate sweep, page authoring, visualization and browser QA"
+      ]
+    },
+    {
+      "id": "immunoprism",
+      "primary_title": "Teclistamab versus lenalidomide-dexamethasone in high-risk smoldering multiple myeloma: a randomized phase 2 trial",
+      "doi": "10.1038/s41591-026-04642-w",
+      "registry": [],
+      "identity": "exact primary title/DOI verified; registry identity unresolved",
+      "verified_data": "59 treated after six-patient run-in (45 teclistamab, 14 Rd); CR 77.8% vs 0%; teclistamab duration amended from 24 to maximum 12 cycles.",
+      "disposition": "HELD",
+      "blockers": [
+        "Resolve exact registry identity and protocol amendment history",
+        "Inspect supplementary protocol and complete safety/PRO tables; reconcile run-in, randomized and treated denominators",
+        "Complete duplicate sweep, page authoring and QA"
+      ]
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "primary_title": "Nivolumab in patients with advanced solid tumors with ctDNA-defined high blood tumor mutational burden: a phase II trial.",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "pmid": "42854587",
+      "registry": [
+        "UMIN000033182"
+      ],
+      "identity": "exact DOI/title/PMID verified; UMIN identifier carried from queue, direct registry history recheck pending",
+      "verified_data": "70 treated across four cohorts (28, 4, 19, 19); ORR 14.3%, 0%, 21.1%, 21.1%; treatment-related grade >=3 AEs 8.6%; non-comparative phase II, no NNT.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect supplement and UMIN protocol/amendment history",
+        "Reconcile cohort/assay-version denominators, exposure and discontinuation",
+        "Complete duplicate sweep, page authoring and QA"
+      ]
+    },
+    {
+      "id": "sunmo",
+      "primary_title": "Mosunetuzumab Plus Polatuzumab Vedotin in Transplant-Ineligible Refractory/Relapsed Large B-Cell Lymphoma: Primary Results of the Phase III SUNMO Trial",
+      "doi": "10.1200/JCO-25-01957",
+      "registry": [
+        "NCT05171647"
+      ],
+      "identity": "publisher DOI/title checked; registry ID carried forward, direct registry-history check pending",
+      "verified_data": "208 randomized (138 vs 70); median PFS 11.5 vs 3.8 months, HR 0.41 (95% CI 0.30–0.60), P<.0001.",
+      "disposition": "HELD",
+      "blockers": [
+        "Retrieve/inspect full supplement, protocol and registry history",
+        "Reconcile grade 3–5 safety, exposure, dose modification, discontinuation and PRO",
+        "Correct existing page and validate any fixed-time NNT only from source-reported landmark rates; browser QA"
+      ]
+    },
+    {
+      "id": "rosewood",
+      "primary_title": "Zanubrutinib Plus Obinutuzumab Versus Obinutuzumab Monotherapy in Patients with Relapsed or Refractory Follicular Lymphoma: Final Analysis of the Phase 2 ROSEWOOD Study",
+      "doi": "10.1007/s11523-026-01268-3",
+      "pmid": "42975620",
+      "registry": [
+        "NCT03332017"
+      ],
+      "identity": "2026 final-analysis DOI/title/PMID and registry identity verified; same underlying trial, not a new study",
+      "verified_data": "Median follow-up 34.6 months; ORR 70.3% vs 44.4%, risk difference 25.5 pp, P=.0003; PFS HR 0.54; OS HR 0.66 (95% CI 0.43–1.04), not significant; grade >=3 TEAEs 72.0% vs 47.9%; discontinuation 21.7% vs 12.7%.",
+      "disposition": "HELD — do not count as a new trial/page",
+      "blockers": [
+        "Attach final analysis to canonical page and inspect original JCO supplement for complete safety/exposure",
+        "Reconcile final-analysis denominators and PRO status",
+        "Browser QA existing page; complete alias duplicate reconciliation"
+      ]
+    },
+    {
+      "id": "panova-3",
+      "primary_title": "Tumor Treating Fields With Gemcitabine and Nab-Paclitaxel for Locally Advanced Pancreatic Adenocarcinoma: Randomized, Open-Label, Pivotal Phase III PANOVA-3 Study",
+      "doi": "10.1200/JCO-25-00746",
+      "registry": [
+        "NCT03377491"
+      ],
+      "identity": "exact DOI/title and NCT identity verified; full JCO article and protocol link accessible",
+      "verified_data": "571 randomized; median OS 16.2 vs 14.2 months, HR 0.82 (95% CI 0.68–0.99), P=.039; pain-free survival 15.2 vs 9.1 months, HR 0.74; device-related skin AEs 76.3%, grade 3 7.7%.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect complete device AE, exposure, discontinuation and protocol tables",
+        "Integrate 2026 PRO analysis and separate primary OS from secondary/post-hoc outcomes",
+        "Update structured absolute effect only if fixed-time source landmark supports it; browser QA"
+      ]
+    },
+    {
+      "id": "paradigm",
+      "primary_title": "Panitumumab vs Bevacizumab Added to Standard First-line Chemotherapy and Overall Survival Among Patients With RAS Wild-type, Left-Sided Metastatic Colorectal Cancer: A Randomized Clinical Trial",
+      "doi": "10.1001/jama.2023.4428",
+      "registry": [
+        "NCT02394795"
+      ],
+      "identity": "exact DOI-to-primary-title and NCT identity verified against JAMA full text",
+      "verified_data": "823 randomized; 802 as-treated; left-sided OS 37.9 vs 34.3 months, HR 0.82 (95.798% CI 0.68–0.99), P=.03; overall OS 36.2 vs 31.3 months, HR 0.84 (95% CI 0.72–0.98), P=.03. Protocol Supplement 1 and SAP Supplement 2 identified.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect protocol/SAP supplements; reconcile safety, exposure, dose modification and discontinuation",
+        "Document PRO/QoL status from complete article/supplements",
+        "Complete duplicate sweep and page/browser QA"
+      ]
+    },
+    {
+      "id": "gog-240",
+      "primary_title": "Improved Survival with Bevacizumab in Advanced Cervical Cancer",
+      "doi": "10.1056/NEJMoa1309748",
+      "registry": [
+        "NCT00803062"
+      ],
+      "identity": "exact DOI/title and NCT identity verified from NEJM primary record",
+      "verified_data": "Pooled bevacizumab-containing chemotherapy OS 17.0 vs 13.3 months, HR 0.71 (98% CI 0.54–0.95), P=.004; four regimen arms.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and extract four-arm grade 3–5 toxicity, exposure and discontinuation",
+        "Integrate final Lancet OS and QoL publications with endpoint/timepoint definitions",
+        "Update page and browser QA"
+      ]
+    },
+    {
+      "id": "empower-cervical1",
+      "primary_title": "Survival with Cemiplimab in Recurrent Cervical Cancer",
+      "doi": "10.1056/NEJMoa2112187",
+      "pmid": "35139273",
+      "registry": [
+        "NCT03257267"
+      ],
+      "identity": "primary DOI/title/PMID and NCT identity verified; final OS follow-up identified",
+      "verified_data": "Primary phase III randomized 304 vs 304; final OS analysis median follow-up 47.3 months: 11.7 vs 8.5 months, HR 0.67 (95% CI 0.56–0.80), P<.00001.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and reconcile grade 3–5 AEs, exposure and discontinuation",
+        "Integrate final OS and PRO papers with domain/timepoint denominators",
+        "Correct page and browser QA"
+      ]
+    },
+    {
+      "id": "innovatv-301",
+      "primary_title": "Tisotumab Vedotin as Second- or Third-Line Therapy for Recurrent Cervical Cancer",
+      "doi": "10.1056/NEJMoa2313811",
+      "pmid": "38959480",
+      "registry": [
+        "NCT04697628"
+      ],
+      "identity": "primary DOI/title/PMID and NCT identity verified; full NEJM source accessible",
+      "verified_data": "502 randomized (253 vs 249); OS 11.5 vs 9.5 months, HR 0.70 (95% CI 0.54–0.89), P=.004; PFS HR 0.67; ORR 17.8% vs 5.2%; grade >=3 AEs 52.0% vs 62.3%; ocular events 52.8% vs 6.3%, neuropathy 38.4% vs 4.2%, bleeding 42.0% vs 14.2%.",
+      "disposition": "HELD",
+      "blockers": [
+        "Inspect full NEJM supplement/protocol and reconcile ocular, neuropathy, bleeding, AE, exposure and discontinuation tables",
+        "Integrate PRO domain/timepoint denominators and current-practice context",
+        "Correct page, visualization audit and browser QA"
+      ]
+    }
+  ],
+  "source_review": {
+    "current_public_sources_checked": true,
+    "exact_title_doi": "verified for Chlorophyllin, ImmunoPRISM, nivolumab bTMB, ROSEWOOD final analysis, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301; SUNMO publisher DOI/title checked, PMID not captured",
+    "registry": "direct NCT/UMIN history/amendment checks incomplete for multiple candidates; ImmunoPRISM registry unresolved",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/43084277/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810319/",
+      "https://www.nature.com/articles/s41591-026-04642-w",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668702/",
+      "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/",
+      "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+      "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844747/",
+      "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+      "https://doi.org/10.1001/jama.2023.4428",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa1309748",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2112187",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811"
+    ]
+  },
+  "repairs": {
+    "repair_queue_last_known_updated": "2026-12-02",
+    "last_known_open": 164,
+    "last_known_resolved": 80,
+    "items_closed_this_run": 0,
+    "status": "Repair queue not modified; no existing canonical page was edited or visually re-audited. Existing open repair work remains open."
+  },
+  "repository_changes": {
+    "review_queue_updated": true,
+    "review_queue_commit": "f1d8269709f35ad8290013e21175965039f5b742",
+    "report_created": true,
+    "roster_changed": false,
+    "evidence_index_changed": false,
+    "archive_changed": false,
+    "tod_history_changed": false,
+    "trial_pages_created": 0,
+    "page_repairs": 0,
+    "branch_only": true,
+    "main_unchanged": true
+  },
+  "tests": {
+    "review_queue_json_parse": "PASS",
+    "review_queue_branch_write": "PASS",
+    "review_queue_readback": "PENDING",
+    "report_json_serialization": "PASS",
+    "report_commit": "PENDING",
+    "report_readback": "PENDING",
+    "canonical_duplicate_sweep": "NOT COMPLETE — exact-ID roster scan only",
+    "doi_title": "PARTIAL — nine exact DOI/title pairs verified; SUNMO publisher DOI/title checked",
+    "registry_identity": "PARTIAL — ImmunoPRISM unresolved; registry history/amendment checks pending",
+    "endpoint_denominator_timepoint_extraction": "PARTIAL — abstract/full-text excerpts only; complete tables not reconciled",
+    "absolute_risk_NNT_NNH": "NOT RUN as full candidate audit; no new NNT/NNH claims authored",
+    "page_authoring": "NOT RUN — no candidate met complete evidence gate",
+    "chart_visualization_QA": "NOT RUN",
+    "reference_internal_external_link_checks": "NOT RUN",
+    "schema_required_fields": "NOT RUN",
+    "strict_release_validator": "NOT RUN",
+    "build_local_tests": "NOT RUN — executable repository/test environment unavailable",
+    "browser_visual_audit": "NOT RUN — no trial page changed or preview deployment created",
+    "PR_checks": "NOT RUN — no PR opened",
+    "production_deployment": "NOT APPLICABLE — no merge"
+  },
+  "blockers": [
+    "All ten candidates remain held; 0/10 release-ready.",
+    "Full supplements/protocols and complete safety/exposure/discontinuation/PRO extraction remain outstanding.",
+    "ImmunoPRISM registry identity unresolved.",
+    "Candidate-level alias/duplicate reconciliation across tree, index, archive, ToD history and daily evidence incomplete.",
+    "No trial page authored; page schema/link/chart/browser/release-validator checks not run.",
+    "Repair queue and NCCN coverage ledger remain stale and require separate audited work."
+  ],
+  "next_actions": [
+    "Retrieve/inspect all primary supplements, protocols and registry amendment histories.",
+    "Complete DOI-title and registry identity crosswalk, especially ImmunoPRISM and SUNMO.",
+    "Run complete duplicate reconciliation across roster, recursive tree, evidence index, archive, current/previous ToD, ToD history and all daily-evidence JSON.",
+    "Complete arm-specific endpoint, denominator, landmark, HR/CI/p, grade 3–5 safety, exposure, dose modification, discontinuation and PRO/QoL extraction.",
+    "Only then author/repair pages and fixed-time absolute effects; do not derive NNT from HR or median survival.",
+    "Run schema/required-field checks, strict release validator, build/local tests, desktop/mobile browser QA and outcome-visualization audit.",
+    "Reconcile roster/index/archive/ledger and hand off only if all ten studies independently pass."
+  ]
+}
