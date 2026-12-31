@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-31-am-slot4-preparation",
+  "run_timestamp": "2026-12-31T06:30:00+05:30",
+  "status": "INCOMPLETE — 0/10 release-ready; no trial pages authored; no PR opened; no merge or production publication claimed.",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-31-am",
+    "working_commit": "fd1b1fde271758d00a5d4aaa1006116949c52ca5",
+    "production_publication_claimed": false,
+    "pull_request_opened": false,
+    "merge_attempted": false
+  },
+  "preflight": {
+    "main_recursive_tree_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "master_roster_version": 19,
+    "roster_records": 486,
+    "roster_unique_trials": 469,
+    "archive_records": 17,
+    "trial_page_files": 462,
+    "repair_queue_open_items": 175,
+    "repair_queue_resolved_items": 80,
+    "full_clinical_freshness_audit_complete": false,
+    "current_trial_of_day": "lidERA",
+    "current_trial_of_day_date": "2026-12-02",
+    "previous_trial_of_day_file_present": true,
+    "review_queue_slot": 4,
+    "branch_created_from_latest_verified_main": true
+  },
+  "backlog": {
+    "slot": 4,
+    "candidate_count": 10,
+    "release_ready": 0,
+    "held": 10,
+    "published": 0,
+    "ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "uniqueness": "PARTIAL — exact IDs/page paths were not found in the current roster/page tree; full alias reconciliation across every daily-evidence file, Trial-of-the-Day history and archive was not completed. Do not claim ten unique candidates."
+  },
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "status": "HELD",
+      "primary": "JAMA Oncology; DOI 10.1001/jamaoncol.2026.4843; PMID 43084277; NCT05856305; CTRI/2023/04/051458",
+      "verified": "73 analyzed (36 placebo, 37 chlorophyllin); 76 registry-enrolled; grade ≥2 toxicity 94% vs 65%; grade ≥3 53% vs 27%; all 73 completed RT; chemo dose reductions 10/36 vs 4/37.",
+      "blockers": [
+        "Inspect protocol and Supplement 1/2 eTables",
+        "Reconcile 76 randomized vs 73 analyzed, toxicity window, deaths/discontinuations and late toxicity",
+        "Correct ToD metadata; page authoring/browser QA"
+      ]
+    },
+    {
+      "id": "immunoprism",
+      "status": "HELD",
+      "primary": "Nature Medicine; DOI 10.1038/s41591-026-04642-w; NCT05469893",
+      "verified": "64 enrolled; 59 treated; 6-person safety run-in; 45 teclistamab and 14 Rd; 2-y PFS 92% vs 49%; amended treatment duration.",
+      "blockers": [
+        "Extract supplementary protocol, amendments, tables and CONSORT",
+        "Separate randomized cohort from safety run-in for all endpoint denominators; no randomized NNT from mixed population",
+        "Complete AE/exposure/dose-change/discontinuation/PRO extraction"
+      ]
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "status": "HELD",
+      "primary": "ESMO Open DOI/title/PMID and UMIN000033182 recorded in prior handoff; not directly reverified this morning",
+      "verified": "Prior extraction: 70 treated across four cohorts; ORR 14.3%, 0%, 21.1%, 21.1%; treatment-related grade ≥3 AEs 8.6%.",
+      "blockers": [
+        "Inspect supplement and UMIN protocol/amendment history",
+        "Direct DOI-title-registry identity check and cohort/assay denominator reconciliation",
+        "No NNT; complete exposure/discontinuation and page QA"
+      ]
+    },
+    {
+      "id": "sunmo",
+      "status": "HELD",
+      "primary": "DOI/title and NCT05171647 recorded in prior handoff; not directly reverified this morning",
+      "verified": "Prior extraction: 208 randomized (138 vs 70); median PFS 11.5 vs 3.8 months; HR 0.41.",
+      "blockers": [
+        "Full supplement/protocol and registry history",
+        "Complete grade 3–5 safety, exposure, dose modification, discontinuation and PRO",
+        "No NNT from median PFS/HR; page QA"
+      ]
+    },
+    {
+      "id": "rosewood",
+      "status": "HELD — final analysis of existing study, not a new underlying trial",
+      "primary": "Final-analysis DOI/title/PMID and NCT03332017 recorded in prior handoff",
+      "verified": "Prior extraction: ORR 70.3% vs 44.4%; PFS 22.1 vs 10.3 months; OS HR 0.66 (95% CI 0.43–1.04); grade ≥3 TEAEs 72.0% vs 47.9%.",
+      "blockers": [
+        "Original JCO supplement for event-level safety/dose modifications and denominators",
+        "Confirm PRO status; resolve canonical existing page identity; browser QA"
+      ]
+    },
+    {
+      "id": "panova-3",
+      "status": "HELD",
+      "primary": "JCO; DOI 10.1200/JCO-25-00746; NCT03377491",
+      "verified": "571 randomized; OS 16.2 vs 14.2 months HR 0.82; pain-free survival 15.2 vs 9.1 months HR 0.74; PFS/local PFS/ORR not improved; device skin AEs 76.3%, grade 3 7.7%.",
+      "blockers": [
+        "Full data supplement/protocol and device AE/exposure/discontinuation/PRO extraction",
+        "Revalidate fixed-time OS rates before any NNT",
+        "Correct existing staged page and browser QA"
+      ]
+    },
+    {
+      "id": "paradigm",
+      "status": "HELD",
+      "primary": "DOI/title and NCT02394795 recorded in prior handoff",
+      "verified": "Prior extraction: 823 randomized; overall OS 36.2 vs 31.3 months; HR 0.84.",
+      "blockers": [
+        "JAMA protocol/SAP supplements; safety/exposure/dose changes/discontinuation",
+        "PRO/QoL status and duplicate reconciliation"
+      ]
+    },
+    {
+      "id": "gog-240",
+      "status": "HELD",
+      "primary": "DOI/title and NCT00803062 recorded in prior handoff",
+      "verified": "Prior extraction: pooled bevacizumab-containing chemotherapy OS 17.0 vs 13.3 months; HR 0.71; four regimen arms.",
+      "blockers": [
+        "NEJM supplement/protocol and four-arm grade 3–5 safety/exposure/discontinuation",
+        "Final Lancet OS and FACT-Cx QoL endpoint/timepoint denominators; current-practice context"
+      ]
+    },
+    {
+      "id": "empower-cervical1",
+      "status": "HELD",
+      "primary": "DOI/title/PMID and NCT03257267 recorded in prior handoff",
+      "verified": "Prior extraction: 304 vs 304 randomized; final OS 11.7 vs 8.5 months; HR 0.67 at 47.3-month median follow-up.",
+      "blockers": [
+        "NEJM supplement/protocol; complete safety/exposure/discontinuation",
+        "Final OS and PRO papers with domain/timepoint denominators; page correction"
+      ]
+    },
+    {
+      "id": "innovatv-301",
+      "status": "HELD",
+      "primary": "DOI/title/PMID and NCT04697628 recorded in prior handoff",
+      "verified": "Prior extraction: 502 randomized; OS 11.5 vs 9.5 months HR 0.70; ORR 17.8% vs 5.2%; grade ≥3 AEs 52.0% vs 62.3%.",
+      "blockers": [
+        "NEJM supplement/protocol; ocular/neuropathy/bleeding and all AE/exposure/discontinuation tables",
+        "PRO domain/timepoint denominators and dated current-practice context; page correction"
+      ]
+    }
+  ],
+  "qa": {
+    "branch_creation": "PASS — new branch from main SHA f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "review_queue_handoff": "PASS — corrected canonical IDs and morning review state persisted",
+    "live_repository_preflight": "PASS — main recursive tree, master roster, archive, ToD files and queues retrieved",
+    "primary_source_recheck": "PARTIAL — chlorophyllin, ImmunoPRISM and PANOVA-3 directly rechecked; remaining seven rely on prior recorded source review pending direct repeat",
+    "full_alias_duplicate_reconciliation": "NOT PASSED — daily evidence and complete ToD history sweep incomplete",
+    "clinical_extraction": "NOT PASSED — supplements/protocols, complete safety/exposure/PRO denominators outstanding",
+    "page_authoring": "NOT RUN — no candidate cleared evidence gate",
+    "chart_visualization": "NOT RUN — no changed pages",
+    "schema_json_release_validator": "NOT RUN",
+    "build_local_tests": "NOT RUN — no local checkout/runner available in this execution; no CI run initiated",
+    "browser_visual_audit": "NOT RUN — no page changes or preview deployment",
+    "roster_index_archive_ledger_reconciliation": "NOT RUN — no candidate promotion"
+  },
+  "blockers": [
+    "0/10 release-ready; all candidates held.",
+    "Full supplement/protocol/registry amendment extraction incomplete.",
+    "Full duplicate sweep across all daily evidence and ToD history incomplete.",
+    "No page authoring, chart QA, validator, build/test, browser visual audit or PR checks completed.",
+    "Repair queue remains open: 175 open / 80 resolved; full clinical freshness audit incomplete."
+  ],
+  "next_actions": [
+    "Inspect candidate-specific supplements/protocols and registry histories.",
+    "Complete full alias reconciliation against all roster/index/archive/ToD/daily evidence sources.",
+    "Resolve canonical page identities; classify ROSEWOOD as a follow-up of existing study.",
+    "Author only candidates passing all evidence and uniqueness gates.",
+    "Run schema/release validator, build/local tests, preview browser audit and per-page visual QA before READY."
+  ]
+}
