@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2026-12-31T06:30:00+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -19,8 +19,8 @@
       "panova-3",
       "paradigm",
       "gog-240",
-      "empower-cervical-1",
-      "innovativ-301"
+      "empower-cervical1",
+      "innovatv-301"
     ],
     "remediation": {
       "date": "2026-12-02",
@@ -33,7 +33,24 @@
     "status": "30-candidate backlog screened; 8 original-backlog candidates published in PR #7; 22 remain held for remediation",
     "candidates_cleared_for_release": 8,
     "candidates_staged_for_release": 0,
-    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies."
+    "next_action": "Continue remediation with the next ten held candidates; do not re-screen the eight promoted studies.",
+    "pointer_reconciliation": {
+      "checked_on": "2026-12-30",
+      "exact_item_ids_verified": true,
+      "corrected_alias_pointer_mismatches": [
+        {
+          "from": "empower-cervical-1",
+          "to": "empower-cervical1",
+          "reason": "matches the canonical trial_id in the held queue item and handoff"
+        },
+        {
+          "from": "innovativ-301",
+          "to": "innovatv-301",
+          "reason": "matches the canonical trial_id in the held queue item and handoff; display name remains innovaTV 301"
+        }
+      ],
+      "candidate_status": "all ten remain held; no evidence gate cleared and no page authoring started"
+    }
   },
   "items": [
     {
@@ -751,7 +768,22 @@
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "primary full-text re-audit with explicit registry, CONSORT, endpoint and safety denominator reconciliation",
+        "primary_publication": "exact Nature Medicine title/DOI verified",
+        "doi_title": "verified — Nature Medicine full text",
+        "registry": "verified — NCT05469893 explicitly identified in primary article",
+        "findings": "The primary full text explicitly identifies NCT05469893 and the Supplementary Information as including the protocol, protocol-amendment summary, Supplementary Tables 1–2 and CONSORT checklist. Sixty-four patients enrolled; 59 treated/primary analysis population: six teclistamab safety-run-in, 39 randomized teclistamab, 14 randomized Rd. Primary randomized CR endpoint: 29/39 (74%) vs 0/14; the 35/45 (77.8%) figure includes the six run-in patients and must not be presented as the randomized comparison. Secondary descriptive PFS includes the safety-run-in cohort: 2-year KM PFS 92% (95% CI 84–100) vs 49% (26–91), HR 0.15 (0.04–0.59), P=.007; do not derive a randomized NNT from this mixed-population comparison. Teclistamab: 7 early discontinuations (2 progression, 3 AEs, 2 patient/physician); 8 ongoing and 30 completed assigned protocol duration. Rd: 6 discontinuations (3 CRAB progression, 2 AEs, 1 joint decision); four extra lenalidomide dose reductions. Grade 3 infections 9/45 (20%) vs 3/14 (21%); no grade 4 infections, grade ≥3 CRS or ICANS; no deaths. Full event-level safety table and protocol supplement identified in primary article, but supplement PDF not yet independently inspected.",
+        "unresolved_gaps": [
+          "download and inspect full supplementary protocol/amendment summary and Supplementary Tables 1–2",
+          "reconcile complete all-grade and grade 3–4 AE tables, exposure and dose modifications from supplement",
+          "confirm full endpoint-specific risk-set denominators for PFS figure and PRO/QoL status",
+          "complete duplicate sweep, page authoring, structured visualization and browser QA"
+        ],
+        "release_status": "held — primary full text/registry identity now verified; supplement-level and page QA gates remain"
+      }
     },
     {
       "trial_id": "nivolumab-btmb-basket",
@@ -881,7 +913,22 @@
       "main_canonical_page_match": false,
       "main_archive_match": false,
       "main_trial_of_day_match": false,
-      "disposition": "new unique underlying study in existing backlog; held; not uploaded"
+      "disposition": "new unique underlying study in existing backlog; held; not uploaded",
+      "source_review_progress": {
+        "reviewed_on": "2026-12-30",
+        "review_type": "2026 final-analysis full-text/abstract re-audit",
+        "primary_publication": "2026 final-analysis DOI/title/PMID verified",
+        "doi_title": "verified — Springer/PMC final analysis",
+        "registry": "verified — NCT03332017",
+        "findings": "The 3 November 2026 final analysis is the same underlying ROSEWOOD phase II trial, not a new study/page. At median follow-up 34.6 months, investigator-assessed ORR 68.3% vs 43.1% (risk difference 24.9 pp, P=.0004); independent review ORR 70.3% vs 44.4% (risk difference 25.5 pp, 95% CI 11.8–39.3, P=.0003); ICR PFS 22.1 vs 10.3 months, HR 0.54 (0.37–0.79), nominal P=.0012; 36-month OS 66.7% vs 56.3%, OS HR 0.66 (0.43–1.04), nominal P=.0698 and not significant. Exposure 12.4 vs 6.5 months; grade ≥3 TEAEs 72.0% vs 47.9%; serious TEAEs 52.4% vs 31.0%; discontinuation 21.7% vs 12.7%; TEAEs leading to death 10.5% vs 9.9%. The final-analysis full text is accessible through Springer/PMC search results; original JCO supplement still needs extraction.",
+        "unresolved_gaps": [
+          "integrate final-analysis results into canonical ROSEWOOD page if/when a canonical page exists; preserve as same study",
+          "inspect original JCO supplement for full event-level safety and dose modification tables",
+          "confirm final analysis PRO status and exact denominators",
+          "complete duplicate sweep and browser QA"
+        ],
+        "release_status": "held — final analysis extracted; original supplement/page and visual QA remain outstanding"
+      }
     },
     {
       "trial_id": "panova-3",
@@ -1825,5 +1872,52 @@
     "page_files_modified": 0,
     "next_backlog_candidates": 21
   },
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-02",
+  "latest": {
+    "date": "2026-12-30",
+    "cycle": "evening",
+    "branch": "atlas-batch/2026-12-30-pm",
+    "backlog_slot": 4,
+    "candidates_reaudited": 10,
+    "source_rechecks_advanced": 2,
+    "new_candidates_screened": 0,
+    "new_unique_candidates": 0,
+    "duplicates_confirmed": 0,
+    "held": 10,
+    "release_ready": 0,
+    "published": 0,
+    "notes": "Supplement-level and full release QA still incomplete; branch-only work."
+  },
+  "last_batch_preparation": {
+    "run_date": "2026-12-31",
+    "cycle": "morning",
+    "branch": "atlas-batch/2026-12-31-am",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "status": "INCOMPLETE — 0/10 release-ready; all ten slot-4 candidates remain held",
+    "next_slot": 4,
+    "candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "progress": [
+      "Re-read 30 December evening handoff and retained all ten candidate-specific holds.",
+      "Preserved corrected canonical IDs empower-cervical1 and innovatv-301.",
+      "Rechecked primary source identity/publication and key denominators for chlorophyllin, ImmunoPRISM and PANOVA-3.",
+      "No candidate passed complete supplement/protocol, safety/exposure/PRO, duplicate and page QA gates."
+    ],
+    "primary_source_checks": {
+      "chlorophyllin": "JAMA Oncology DOI 10.1001/jamaoncol.2026.4843; PMID 43084277; NCT05856305/CTRI/2023/04/051458; 73 analyzed (36 placebo, 37 chlorophyllin), 76 registry-enrolled; supplements still require extraction.",
+      "immunoprism": "Nature Medicine DOI 10.1038/s41591-026-04642-w; NCT05469893; 64 enrolled, 59 treated; 6-person safety run-in, 45 teclistamab/14 Rd; protocol amendment and supplementary protocol link confirmed; detailed supplement tables remain unextracted.",
+      "panova3": "JCO DOI 10.1200/JCO-25-00746; NCT03377491; 571 randomized; OS 16.2 vs 14.2 months HR 0.82; pain-free survival 15.2 vs 9.1 months HR 0.74; PFS/ORR not improved; device skin AEs 76.3%, grade 3 7.7%; full supplement/protocol extraction outstanding."
+    },
+    "disposition": "All ten remain held; do not author or release pages until all evidence gates pass. Keep backlog pointer unchanged."
+  }
 }
