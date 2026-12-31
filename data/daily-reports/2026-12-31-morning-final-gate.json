@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-31-am-final-gate",
+  "run_timestamp": "2026-12-31T08:01:21+05:30",
+  "status": "INCOMPLETE — 0/10 release-ready; no trial pages published; no PR opened; no merge or deployment claimed.",
+  "repository": {
+    "name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2026-12-31-am",
+    "working_commit_verified": "fd1b1fde271758d00a5d4aaa1006116949c52ca5",
+    "working_commit_parent": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "main_modified": false,
+    "pull_request_opened_for_this_run": false,
+    "production_publication_claimed": false
+  },
+  "preflight_handoff": {
+    "report_path": "data/daily-reports/2026-12-31-morning.json",
+    "handoff_commit": "fd1b1fde271758d00a5d4aaa1006116949c52ca5",
+    "slot": 4,
+    "candidates": 10,
+    "release_ready": 0,
+    "held": 10,
+    "published": 0,
+    "source_level_gaps": [
+      "Supplement/protocol/registry amendment reconciliation incomplete across the ten candidates.",
+      "Complete safety, exposure, discontinuation and PRO/QoL denominators incomplete.",
+      "Full alias sweep across all daily evidence and Trial-of-the-Day history not completed.",
+      "Page authoring, rendered visual inspection, browser QA, local release validator and full test suite not completed."
+    ]
+  },
+  "repository_snapshot": {
+    "main_recursive_tree_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "recursive_tree_entries": 1228,
+    "trial_page_html_files": 615,
+    "roster_version": 19,
+    "roster_audit_unique_trials": 469,
+    "roster_audit_permanent_trial_pages": 462,
+    "roster_last_quality_check": "2026-11-14",
+    "repair_queue_open_items": 175,
+    "repair_queue_resolved_items": 80,
+    "clinical_freshness_audit_complete": false,
+    "note": "Roster audit metadata is stale and the full clinical freshness audit remains incomplete. Do not use these audit counters as independently reconciled live unique-study totals."
+  },
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "status": "HELD",
+      "reason": "Protocol and supplement tables, randomized-versus-analyzed denominators, toxicity windows and late toxicity require reconciliation."
+    },
+    {
+      "id": "immunoprism",
+      "status": "HELD",
+      "reason": "Supplement/protocol amendments and separation of randomized cohort from safety run-in required for endpoint and safety denominators."
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "status": "HELD",
+      "reason": "Direct DOI-title-registry re-verification and supplement/UMIN protocol cohort and assay denominator reconciliation outstanding."
+    },
+    {
+      "id": "sunmo",
+      "status": "HELD",
+      "reason": "Supplement/protocol and complete grade 3–5 safety, treatment exposure, discontinuation and PRO reconciliation outstanding."
+    },
+    {
+      "id": "rosewood",
+      "status": "HELD",
+      "reason": "Final analysis is a follow-up of an existing underlying study; canonical page identity and supplement safety/PRO reconciliation outstanding."
+    },
+    {
+      "id": "panova-3",
+      "status": "HELD",
+      "reason": "Device AE/exposure/discontinuation/PRO supplement extraction and fixed-time absolute outcome verification outstanding."
+    },
+    {
+      "id": "paradigm",
+      "status": "HELD",
+      "reason": "Protocol/SAP supplements, safety/exposure/discontinuation, PRO and complete duplicate reconciliation outstanding."
+    },
+    {
+      "id": "gog-240",
+      "status": "HELD",
+      "reason": "Four-arm safety/exposure/discontinuation tables and final QoL endpoint denominators/current-practice context outstanding."
+    },
+    {
+      "id": "empower-cervical1",
+      "status": "HELD",
+      "reason": "Final OS/PRO supplement and domain/timepoint denominators plus complete safety/exposure/discontinuation reconciliation outstanding."
+    },
+    {
+      "id": "innovatv-301",
+      "status": "HELD",
+      "reason": "Supplement ocular/neuropathy/bleeding safety, exposure/discontinuation, PRO denominators and page correction outstanding."
+    }
+  ],
+  "fresh_public_discovery_pass": {
+    "checked_on": "2026-12-31",
+    "source_searches": [
+      "December 2026 oncology phase III primary publications",
+      "December 2026 oncology trial results and conference reports",
+      "NCCN December 2026 guideline publication/update"
+    ],
+    "leads_for_future_screening_not_counted_as_unique_or_verified": [
+      {
+        "study": "REVOL858R",
+        "doi": "10.1016/S2213-2600(26)00321-8",
+        "pmid": "43126165",
+        "publication_date": "2026-12-02",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43126165/"
+      },
+      {
+        "study": "SYNSTAR01",
+        "doi": "10.1016/S0140-6736(26)02337-8",
+        "pmid": "43139048",
+        "publication_date": "2026-12-04",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+      },
+      {
+        "study": "EXCALIBER-RRMM",
+        "doi": "10.1016/S0140-6736(26)02411-6",
+        "pmid": "43179928",
+        "publication_date": "2026-12-12",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43179928/"
+      },
+      {
+        "study": "CELESTIMO",
+        "doi": "10.1016/S0140-6736(26)02364-0",
+        "pmid": "43192597",
+        "publication_date": "2026-12-15",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43192597/"
+      },
+      {
+        "study": "HERTHENA-Lung02",
+        "doi": "10.1016/j.annonc.2026.12.005",
+        "pmid": "43211985",
+        "publication_date": "2026-12-18",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43211985/"
+      },
+      {
+        "study": "OptiTROP-Breast03",
+        "doi": "10.1056/NEJMoa2611997",
+        "pmid": "43158512",
+        "publication_date": "2026-12-09",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43158512/"
+      },
+      {
+        "study": "LAGOON",
+        "doi": "10.1016/j.jtho.2026.106248",
+        "pmid": "43143305",
+        "publication_date": "2026-12-05",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43143305/"
+      },
+      {
+        "study": "TroFuse-005",
+        "source": "https://ascopost.com/articles/2026/12-december/trofuse-005-sacituzumab-tirumotecan-improves-overall-survival-in-previously-treated-endometrial-cancer/",
+        "publication_date": "2026-12-10",
+        "note": "Conference report located; primary publication and registry identity not yet reconciled."
+      },
+      {
+        "study": "EPCORE DLBCL-4",
+        "source": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+        "publication_date": "2026-12-12",
+        "note": "Sponsor announcement/ASH abstract lead; peer-reviewed primary publication and registry identity not yet verified."
+      },
+      {
+        "study": "R-ALPS",
+        "doi": "10.1001/jamaoncol.2026.3918",
+        "pmid": "42955021",
+        "publication_date": "2026-12-01",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42955021/"
+      }
+    ],
+    "disposition": "Discovery leads only. Not counted as screened unique trials because full duplicate reconciliation against roster, recursive page tree, archive, ToD and all daily-evidence files was not completed."
+  },
+  "guideline_freshness": {
+    "latest_public_item_found": {
+      "title": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology",
+      "doi": "10.6004/jnccn.2026.0055",
+      "pmid": "43165961",
+      "publication_date": "2026-12",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43165961/"
+    },
+    "full_guideline_and_reference_mapping": "not verified",
+    "next_action": "Obtain latest official full NCCN guideline and exact references before adding citation provenance; do not infer recommendation categories."
+  },
+  "qa": {
+    "live_main_tree_and_core_sources": "PASS — retrieved current main tree, roster, archive, repair queue, coverage ledger and evidence index.",
+    "branch_commit_identity": "PASS — preflight commit exists and parent is current main.",
+    "json_schema_and_full_repository_validation": "NOT RUN",
+    "candidate_identity_and_exact_doi_title": "PARTIAL — handoff-level data only; full per-candidate verification outstanding.",
+    "full_duplicate_reconciliation": "NOT PASSED",
+    "clinical_completeness_and_denominators": "NOT PASSED",
+    "nnt_nnh_and_visualization": "NOT RUN — no page changes.",
+    "links_and_references": "NOT RUN",
+    "browser_visual_accessibility": "NOT RUN",
+    "release_validator_build_full_tests": "NOT RUN",
+    "pr_checks": "NOT RUN — no PR for this batch.",
+    "post_merge_main_and_deployment": "NOT APPLICABLE — no merge."
+  },
+  "totals": {
+    "backlog_candidates": 10,
+    "backlog_candidates_held": 10,
+    "new_unique_candidates_fully_screened_this_final_gate": 0,
+    "verified_for_release": 0,
+    "published": 0,
+    "duplicate_exclusions_confirmed": 0,
+    "cumulative_unique_study_count": "unverified"
+  },
+  "next_actions": [
+    "Complete each candidate supplement/protocol and registry amendment extraction.",
+    "Complete all-source alias/DOI/PMID/registry reconciliation against every main-branch evidence source.",
+    "Resolve the stale roster audit metadata and update the coverage/repair ledger only with verified facts.",
+    "Author and inspect all ten pages only after evidence gates pass; run every local validator and browser visual QA.",
+    "Open PR only if exactly ten unique studies pass; merge only after all required PR checks pass."
+  ]
+}
