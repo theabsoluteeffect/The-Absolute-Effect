@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.1",
+  "handoff_id": "atlas-2027-01-01-am-slot4",
+  "created_at": "2027-01-01T06:25:00+05:30",
+  "status": "BLOCKED_INCOMPLETE",
+  "release_gate": {
+    "target": 10,
+    "verified_unique_ready": 0,
+    "deficit": 10,
+    "do_not_mark_ready": true
+  },
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2027-01-01-am",
+    "branch_created_from_exact_main_sha": true,
+    "main_modified": false,
+    "pr_created": false,
+    "merge": false,
+    "production_deploy": false
+  },
+  "persisted_prior_run": {
+    "branch": "atlas-batch/2026-12-31-pm",
+    "handoff": "data/handoffs/2026-12-31-pm.json",
+    "handoff_blob_sha": "6f29f160100c9f6dbeec89f0b744185fe25ac48c",
+    "prior_status": "INCOMPLETE",
+    "prior_ready": 0,
+    "prior_deficit": 10,
+    "prior_candidate_slot": 4,
+    "prior_candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ]
+  },
+  "live_main_inventory": {
+    "main_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "roster_path": "data/master-trial-roster.json",
+    "roster_blob_sha": "69cf3c2cb0cc6da93c3c1b7d9cfddf0558a1f4ec",
+    "roster_records": 486,
+    "archive_path": "data/trial-archive.json",
+    "archive_blob_sha": "a3b866c31618bf7d7a942a611b06d14af4a5e0c9",
+    "archive_records": 17,
+    "trial_of_day_path": "data/trial-of-the-day.json",
+    "trial_of_day_blob_sha": "f79744c29d42a3395afa41e511a2da597f03461c",
+    "previous_trial_of_day_path": "data/previous-trial-of-the-day.json",
+    "previous_trial_of_day_blob_sha": "d20ec91838c7a0a0e21dd0d575ca37b810917bd7",
+    "review_queue_path": "data/review-queue.json",
+    "review_queue_blob_sha": "ec89f85a3e55fc506c0562256895396df7906739",
+    "review_queue_updated_at": "2026-12-04T08:01:00+05:30",
+    "repair_queue_path": "data/repair-queue.json",
+    "repair_queue_blob_sha": "27a8b75862267e40fd0ae922f4c64ae2daf84564",
+    "repair_open": 175,
+    "repair_resolved": 80,
+    "negative_evidence_path": "data/deferred-negative-evidence.json",
+    "negative_evidence_blob_sha": "97b9b49df0cc416203754f4caf0f2153bd0a997d",
+    "negative_evidence_items": 21,
+    "coverage_ledger_path": "data/nccn-coverage-ledger.json",
+    "coverage_ledger_blob_sha": "56367a6a1f401ef114e0cdef71a4787921224aea",
+    "coverage_guidelines": 21,
+    "pending_trial_mappings": 1
+  },
+  "candidate_slot": {
+    "slot": 4,
+    "source": "main:data/review-queue.json active_backlog.next_slot_candidates",
+    "candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "prior_handoff_alias_mismatch": [
+      "empower-cervical-1 vs empower-cervical1",
+      "innovativ-301 vs innovatv-301"
+    ],
+    "disposition": "ALL HELD pending alias reconciliation and completion of primary evidence extraction",
+    "ready": 0,
+    "deficit": 10
+  },
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "disposition": "HELD",
+      "blocker": "Protocol/supplement, 76 vs 73 population flow, toxicity windows and PRO search; prior handoff identity cross-check only."
+    },
+    {
+      "id": "immunoprism",
+      "disposition": "HELD",
+      "blocker": "Protocol amendment/run-in vs randomized population; full safety, exposure, dose modification, discontinuation and PRO denominators."
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "disposition": "HELD",
+      "blocker": "Direct DOI-primary-title and UMIN000033182 identity verification; supplement/cohort denominator extraction."
+    },
+    {
+      "id": "sunmo",
+      "disposition": "HELD",
+      "blocker": "Supplement safety/exposure, validated 12-month PFS absolute effect and PRO extraction."
+    },
+    {
+      "id": "rosewood",
+      "disposition": "FOLLOW-UP_NOT_NEW_STUDY",
+      "blocker": "Attach final analysis to canonical page; reconcile supplement, crossover, exposure, safety and PRO."
+    },
+    {
+      "id": "panova-3",
+      "disposition": "HELD",
+      "blocker": "2026 PRO analysis, supplement safety/device AE/exposure, endpoint-specific 12-month OS landmark presentation."
+    },
+    {
+      "id": "paradigm",
+      "disposition": "HELD",
+      "blocker": "JAMA Supplement 3/protocol/SAP; safety denominator, dose intensity/modification/discontinuation and PRO review."
+    },
+    {
+      "id": "gog-240",
+      "disposition": "HELD",
+      "blocker": "NEJM supplement/protocol; four-arm vs pooled safety denominator; final OS and FACT-Cx QoL integration."
+    },
+    {
+      "id": "empower-cervical-1",
+      "disposition": "HELD_ALIAS_RECONCILIATION",
+      "blocker": "Main queue ID differs from prior handoff alias; supplement safety and PRO denominator extraction."
+    },
+    {
+      "id": "innovativ-301",
+      "disposition": "HELD_ALIAS_RECONCILIATION",
+      "blocker": "Main queue ID differs from prior handoff alias; supplement ocular/neuropathy/bleeding, exposure, discontinuation and PRO."
+    }
+  ],
+  "qa": {
+    "live_main_sha": "PASS",
+    "new_batch_branch_created": "PASS",
+    "persisted_handoff_read": "PASS",
+    "main_roster_archive_tod_review_repair_negative_coverage_files_read": "PASS",
+    "full_alias_duplicate_reconciliation": "FAIL_NOT_COMPLETED",
+    "primary_source_protocol_supplement_registry_reverification": "NOT_COMPLETED_THIS_RUN",
+    "clinical_data_extraction": "NOT_COMPLETED_THIS_RUN",
+    "absolute_risk_nnt_nnh": "NOT_RECALCULATED_THIS_RUN",
+    "page_authoring": "NOT_RUN",
+    "chart_visualisation_qa": "NOT_RUN",
+    "reference_link_audit": "NOT_RUN",
+    "schema_required_field_release_validator": "NOT_RUN",
+    "build_and_local_tests": "NOT_RUN_NO_LOCAL_CHECKOUT_OR_EXECUTION_RUNNER",
+    "browser_visual_audit": "NOT_RUN_NO_PAGE_CHANGES_OR_PREVIEW",
+    "roster_index_archive_ledger_reconciliation": "NOT_RUN_NO_CANDIDATE_PROMOTIONS"
+  },
+  "blockers": [
+    "Main review queue is dated 2026-12-04 and still identifies slot 4; persisted 2026-12-31 PM handoff is newer but not merged into main. Treat as authoritative continuation context only after candidate aliases are reconciled.",
+    "Two candidate ID discrepancies between main review queue and previous PM handoff: empower-cervical-1 vs empower-cervical1; innovativ-301 vs innovatv-301.",
+    "Prior PM handoff says 9/10 DOI-title-registry checks had passed, but nivolumab bTMB/UMIN check remains unverified; those checks were not independently repeated in this run.",
+    "No full supplement/protocol extraction or complete safety/exposure/PRO denominators; no candidates pass release gate.",
+    "No local checkout/browser/preview or test runner available through connected GitHub actions in this run; build, repository validator, tests and visual audit cannot be represented as passed.",
+    "No roster/index/archive/ledger updates made; no candidate promoted."
+  ],
+  "next_actions": [
+    "Resolve candidate ID aliases against canonical page paths, registry IDs and DOI/title cache; confirm the main queue and prior handoff refer to the same ten studies.",
+    "Complete direct primary publication/protocol/supplement/registry identity and data extraction for all ten; prioritize nivolumab basket DOI/title/UMIN identity.",
+    "Recalculate fixed-time absolute risks and endpoint-specific NNT/NNH only where defensible; retain non-quantifiable labels otherwise.",
+    "Author/repair pages only after evidence and uniqueness gates pass; run local validator/build/tests and browser visual audit on every changed page.",
+    "Reconcile roster, index, archive, ToD history, repair/coverage/negative queues and ledger; persist candidate-level evidence provenance.",
+    "Only declare READY when exactly ten unique studies pass every pre-PR gate."
+  ]
+}
