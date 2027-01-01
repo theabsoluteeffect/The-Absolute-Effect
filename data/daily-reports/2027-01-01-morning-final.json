@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "run_id": "atlas-2027-01-01-am-final",
+  "run_timestamp": "2027-01-01T07:55:36+05:30",
+  "cycle": "morning",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "base_branch": "main",
+  "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "working_branch": "atlas-batch/2027-01-01-am",
+  "working_branch_commit": "01d57b9a13a3b15e1dd0125b5a2663e502f1133b",
+  "preflight_handoff": "data/daily-reports/2027-01-01-morning-preparation.json",
+  "status": "INCOMPLETE — 0/10 release-ready; no PR; no upload",
+  "repository_inventory": {
+    "recursive_tree_paths": 1228,
+    "recursive_tree_truncated": false,
+    "trial_page_index_files": 480,
+    "roster_records": 486,
+    "archive_records": 17,
+    "repair_queue_open": 175,
+    "repair_queue_resolved": 80,
+    "nccn_coverage_guideline_records": 21,
+    "nccn_pending_trial_mappings": 1,
+    "negative_evidence_items": 21
+  },
+  "candidates": {
+    "screened_from_persisted_slot": 10,
+    "primary_identity_reverified_this_run": 0,
+    "duplicates_confirmed": 0,
+    "unique_confirmed_this_run": 0,
+    "held": 8,
+    "follow_up_not_new_study": 1,
+    "alias_reconciliation_hold": 2,
+    "release_ready": 0,
+    "uploaded": 0,
+    "dispositions": [
+      {
+        "id": "chlorophyllin-tnt",
+        "status": "held",
+        "reason": "Protocol/supplement and population flow, toxicity windows and PRO search incomplete."
+      },
+      {
+        "id": "immunoprism",
+        "status": "held",
+        "reason": "Protocol amendments/run-in versus randomized population; complete safety, exposure, dose modification, discontinuation and PRO denominators incomplete."
+      },
+      {
+        "id": "nivolumab-btmb-basket",
+        "status": "held",
+        "reason": "Direct DOI-to-primary-title and UMIN000033182 identity verification; supplement/cohort denominator extraction incomplete."
+      },
+      {
+        "id": "sunmo",
+        "status": "held",
+        "reason": "Supplement safety/exposure, validated 12-month PFS absolute effect and PRO extraction incomplete."
+      },
+      {
+        "id": "rosewood",
+        "status": "follow-up-not-new-study",
+        "reason": "Final analysis to attach to canonical page; supplement, crossover, exposure, safety and PRO reconciliation incomplete."
+      },
+      {
+        "id": "panova-3",
+        "status": "held",
+        "reason": "2026 PRO analysis, supplement safety/device AE/exposure and endpoint-specific 12-month OS landmark presentation incomplete."
+      },
+      {
+        "id": "paradigm",
+        "status": "held",
+        "reason": "Supplement/protocol/SAP, safety denominator, dose intensity/modification/discontinuation and PRO review incomplete."
+      },
+      {
+        "id": "gog-240",
+        "status": "held",
+        "reason": "Supplement/protocol, four-arm versus pooled safety denominator, final OS and FACT-Cx QoL integration incomplete."
+      },
+      {
+        "id": "empower-cervical-1",
+        "status": "held-alias-reconciliation",
+        "reason": "Candidate ID discrepancy versus prior handoff; supplement safety and PRO denominator extraction incomplete."
+      },
+      {
+        "id": "innovativ-301",
+        "status": "held-alias-reconciliation",
+        "reason": "Candidate ID discrepancy versus prior handoff; supplement ocular/neuropathy/bleeding, exposure, discontinuation and PRO incomplete."
+      }
+    ]
+  },
+  "repair_audit": {
+    "canonical_pages_structurally_counted": 480,
+    "full_page_primary_source_manual_audit": "not completed",
+    "repairs_made": 0,
+    "repair_items_closed": 0,
+    "repair_items_open": 175,
+    "guideline_freshness": "open — no current NCCN version/subset independently mined in this final gate"
+  },
+  "duplicate_check": {
+    "full_alias_reconciliation": "FAIL_NOT_COMPLETED",
+    "candidate_level_confirmed_duplicates": 0,
+    "note": "Zero is not a finding of no duplicates; no full current alias/DOI/registry reconciliation was completed in this final gate."
+  },
+  "validation": {
+    "live_main_sha": "PASS",
+    "preflight_branch_from_exact_main": "PASS",
+    "persisted_handoff_read": "PASS",
+    "core_repository_files_read": "PASS",
+    "PR12_state": "OPEN; mergeable=false; head 99d0f199c682c69829b02a7c71350ac3ea9284c8",
+    "PR12_commit_status": "no statuses reported",
+    "PR12_pull_request_workflow_runs": "none returned",
+    "full_identity_duplicate_audit": "FAIL_NOT_COMPLETED",
+    "primary_protocol_supplement_registry_reverification": "NOT_COMPLETED",
+    "efficacy_safety_qol_calculation": "NOT_COMPLETED",
+    "local_release_validator": "NOT_RUN",
+    "build_and_test_suite": "NOT_RUN — no local checkout/test runner",
+    "browser_visual_audit": "NOT_RUN",
+    "PR_checks": "NOT_AVAILABLE",
+    "merge": "NOT_PERFORMED",
+    "production_deployment": "NOT_VERIFIED"
+  },
+  "nnt_nnh_visualization_qa": "not run; no new/changed trial pages",
+  "roster_index_archive_coverage_changes": "none",
+  "next_actions": [
+    "Resolve empower-cervical-1/empower-cervical1 and innovativ-301/innovatv-301 aliases against canonical paths, DOI and registry identifiers.",
+    "Complete source/protocol/supplement and registry verification for all ten slot candidates, beginning with nivolumab basket DOI/title/UMIN identity.",
+    "Extract exact efficacy, toxicity, exposure, discontinuation and PRO denominators and timepoints; calculate NNT/NNH only where valid.",
+    "Complete page authoring/repair and visual/browser QA for every candidate.",
+    "Run schema, release validator, build and full tests; open a PR only after exactly ten unique studies pass all pre-PR gates."
+  ],
+  "deployment_status": "not applicable — no PR/merge",
+  "publication_count": 0
+}
