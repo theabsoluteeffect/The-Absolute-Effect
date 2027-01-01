@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.2",
+  "run_id": "atlas-2027-01-01-pm-slot4-preparation",
+  "run_timestamp": "2027-01-01T17:25:15+05:30",
+  "status": "INCOMPLETE — 0/10 release-ready; do not upload.",
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2027-01-01-pm",
+    "branch_created_from_exact_main_sha": true,
+    "branch_head_before_handoff": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "main_modified": false,
+    "trial_content_written": false,
+    "pr_created": false,
+    "merge": false,
+    "production_deploy": false
+  },
+  "inventory": {
+    "main_last_commit_date": "2026-12-11T14:43:34Z",
+    "roster_records": 486,
+    "archive_records": 17,
+    "repair_open": 175,
+    "repair_resolved": 80,
+    "negative_evidence_items": 21,
+    "coverage_guidelines": 21,
+    "coverage_pending_trial_mappings": 1,
+    "review_queue_updated_at": "2026-12-04T08:01:00+05:30",
+    "review_queue_slot": 4
+  },
+  "actions_completed": [
+    "Verified live repository and main SHA; fetched full recursive tree.",
+    "Read live master roster, review queue, repair queue, archive, current/previous Trial-of-the-Day, negative-evidence queue, NCCN coverage ledger, DOI verification cache, evidence index and prior daily reports/handoffs.",
+    "Recovered morning and 31 December evening handoffs and reconciled canonical slot IDs.",
+    "Confirmed candidate pages exist on the 27 November staging branch but are absent from main.",
+    "Created isolated 1 January evening branch from exact main SHA.",
+    "Reverified Chlorophyllin primary DOI/title/registry and core efficacy data against JAMA primary article."
+  ],
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "canonical_id": "chlorophyllin-tnt",
+      "trial": "Chlorophyllin TNT toxicity prevention",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "registry": "NCT05856305",
+      "status": "HELD",
+      "identity": "REVERIFIED_THIS_RUN",
+      "blockers": [
+        "JAMA Supplement 1 protocol and Supplement 2 eTables 1–2 not independently inspected",
+        "76 randomized/enrolled versus 73 primary-analysis denominator and CONSORT flow need supplement/registry reconciliation",
+        "No PRO claim requires full supplement/protocol review",
+        "Existing staged page has false Trial-of-the-Day label and incomplete citation metadata",
+        "Browser visual audit and full tests not run"
+      ]
+    },
+    {
+      "id": "immunoprism",
+      "canonical_id": "immunoprism",
+      "trial": "ImmunoPRISM",
+      "doi": "10.1038/s41591-026-04642-w",
+      "registry": "NCT05469893",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "Protocol/amendment chronology and run-in versus randomized denominators require supplement extraction",
+        "Complete grade 3–5, exposure, dose modification, discontinuation and PRO tables not reconciled",
+        "Citation metadata and browser QA outstanding"
+      ]
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "canonical_id": "nivolumab-btmb-basket",
+      "trial": "Nivolumab ctDNA/bTMB basket study",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "registry": "UMIN000033182",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "Supplement/protocol history and cohort-specific event/discontinuation tables not inspected",
+        "Assay/cohort denominator and treatment exposure extraction incomplete",
+        "Citation metadata and browser QA outstanding"
+      ]
+    },
+    {
+      "id": "sunmo",
+      "canonical_id": "sunmo",
+      "trial": "SUNMO",
+      "doi": "10.1200/JCO-25-01957",
+      "registry": "NCT05171647",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "Full supplement safety/exposure/dose modification/discontinuation extraction incomplete",
+        "12-month PFS landmark and NNT=4 need primary-source revalidation before use",
+        "2026 PRO analysis not attached to canonical page",
+        "Browser QA outstanding"
+      ]
+    },
+    {
+      "id": "rosewood",
+      "canonical_id": "rosewood",
+      "trial": "ROSEWOOD",
+      "doi": "10.1200/JCO.23.00775",
+      "registry": "NCT03332017",
+      "status": "FOLLOW_UP_NOT_NEW_STUDY",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "2026 final analysis is follow-up of same underlying trial; do not create duplicate page",
+        "Original JCO supplement grade 3–5, dose modification, discontinuation and crossover/exposure data not fully extracted",
+        "PRO search not complete; browser QA outstanding"
+      ]
+    },
+    {
+      "id": "panova-3",
+      "canonical_id": "panova-3",
+      "trial": "PANOVA-3",
+      "doi": "10.1200/JCO-25-00746",
+      "registry": "NCT03377491",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "Device/safety supplement and discontinuation/exposure tables not fully inspected",
+        "2026 PRO analysis not attached to canonical page",
+        "12-month OS landmark 68.1% versus 60.2%, 7.9 pp, descriptive NNT 13 needs source audit and structured record",
+        "Keep OS HR 0.82/p=.039 separate from PFS HR 0.85/p=.137",
+        "Browser QA outstanding"
+      ]
+    },
+    {
+      "id": "paradigm",
+      "canonical_id": "paradigm",
+      "trial": "PARADIGM",
+      "doi": "10.1001/jama.2023.4428",
+      "registry": "NCT02394795",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "JAMA Supplement 3 and protocol/SAP not fully extracted",
+        "All-cause versus treatment-related AE denominators, dose intensity/modifications and discontinuations incomplete",
+        "PRO absence not established",
+        "Browser QA outstanding"
+      ]
+    },
+    {
+      "id": "gog-240",
+      "canonical_id": "gog-240",
+      "trial": "GOG-240",
+      "doi": "10.1056/NEJMoa1309748",
+      "registry": "NCT00803062",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "NEJM supplement/protocol four-arm safety/exposure/discontinuation tables incomplete",
+        "Final OS analysis and FACT-Cx PRO need integration with endpoint-specific denominators",
+        "NCCN/ESMO context needs canonical page update",
+        "Browser QA outstanding"
+      ]
+    },
+    {
+      "id": "empower-cervical-1",
+      "canonical_id": "empower-cervical1",
+      "trial": "EMPOWER-Cervical 1",
+      "doi": "10.1056/NEJMoa2112187",
+      "registry": "NCT03257267",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "Canonical queue ID is empower-cervical1; prior handoff alias empower-cervical-1 is noncanonical",
+        "NEJM supplement and PRO domain/denominator tables incomplete",
+        "Final 2025 OS analysis and NCCN/ESMO ICI-naive context need page update",
+        "Browser QA outstanding"
+      ]
+    },
+    {
+      "id": "innovativ-301",
+      "canonical_id": "innovatv-301",
+      "trial": "innovaTV 301",
+      "doi": "10.1056/NEJMoa2313811",
+      "registry": "NCT04697628",
+      "status": "HELD",
+      "identity": "INHERITED_VERIFICATION_NOT_RECHECKED_THIS_RUN",
+      "blockers": [
+        "Canonical queue ID is innovatv-301; prior handoff innovativ-301 is noncanonical",
+        "NEJM supplement safety/eye-care/discontinuation tables incomplete",
+        "2026 PRO analysis and 12-month OS landmark 48.7% versus 35.3%, 13.4 pp, descriptive NNT 8 require primary-source audit and page update",
+        "NCCN/ESMO provenance needs page update",
+        "Browser QA outstanding"
+      ]
+    }
+  ],
+  "tests": {
+    "passed": [
+      "GitHub repository identity and default branch verified",
+      "Live main branch SHA verified",
+      "Main commit signature reported valid by GitHub",
+      "Complete recursive main tree retrieved (1228 entries; not truncated)",
+      "Roster, review queue, repair queue, archive, Trial-of-the-Day, previous Trial-of-the-Day, negative-evidence ledger, NCCN coverage ledger and DOI cache fetched",
+      "Slot 4 candidate list reconciled against queue items",
+      "Two noncanonical candidate aliases reconciled to canonical queue IDs",
+      "All 10 candidate staging page paths found on atlas-batch/2026-11-27-am; none found on main",
+      "New evening branch created from exact main SHA"
+    ],
+    "not_run": [
+      "Complete fresh DOI-to-primary-title and registry identity verification for nine remaining candidates",
+      "All protocols/supplements inspected",
+      "Complete endpoint/denominator/timepoint extraction and safety exposure audit",
+      "All absolute-risk calculations independently recomputed",
+      "NNT/NNH validity audit across all candidates",
+      "Page authoring or modifications",
+      "Chart data and visualization QA",
+      "Reference/internal/external-link checks",
+      "Schema/required-field validation of trial pages",
+      "Repository release validator",
+      "Build and local automated tests",
+      "Browser inspection and visual outcome audit",
+      "Roster/index/archive/ledger reconciliation after candidate promotion"
+    ]
+  },
+  "release_gate": {
+    "target": 10,
+    "verified_unique_ready": 0,
+    "deficit": 10,
+    "do_not_mark_ready": true
+  },
+  "blockers": [
+    "Inspect all ten source pages on atlas-batch/2026-11-27-am and diff against main; do not copy unverified pages into the release branch.",
+    "Retrieve and inspect each outstanding primary protocol/supplement, starting chlorophyllin Supplements 1–2, ImmunoPRISM protocol/amendments, nivolumab bTMB supplement, SUNMO supplement, ROSEWOOD JCO supplement, PANOVA-3 device/safety supplement, PARADIGM Supplement 3, GOG-240 NEJM supplement, EMPOWER-Cervical 1 supplement and innovaTV 301 supplement.",
+    "Reconcile randomized, treated, safety and PRO denominators separately; retain timepoint and endpoint-specific denominators.",
+    "Recalculate absolute effects only from comparable fixed-time event/survival estimates; label landmark NNT as descriptive and never derive NNT from median survival/HR.",
+    "Update canonical trial pages and index/roster/archive/ledger only after each candidate meets source and visual QA gates.",
+    "Run repository release validator, build, all available tests and browser visual audit; persist exact logs and candidate-level outcomes.",
+    "If fewer than ten pass, keep the deficit and do not pad the batch."
+  ],
+  "release_decision": "NOT READY FOR UPLOAD; no PR, merge or production deployment."
+}
