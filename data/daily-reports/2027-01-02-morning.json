@@ -3,7 +3,17 @@
   "run_id": "2027-01-02-morning",
   "run_timestamp": "2027-01-02T07:57:00+05:30",
   "cycle": "morning",
-  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "branch": "atlas-batch/2027-01-02-am",
+    "branch_ahead_of_main": 5,
+    "branch_behind_main": 0,
+    "main_modified": false,
+    "pr_created": false,
+    "merge": false,
+    "production_deploy": false
+  },
   "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
   "branch": "atlas-batch/2027-01-02-am",
   "status": "INCOMPLETE_NOT_READY",
@@ -156,5 +166,57 @@
   },
   "page_audit": "No complete page-by-page clinical audit performed. Structural and clinical freshness audits remain open.",
   "nccn_review": "No new exact guideline subset/reference mapping completed; coverage ledger left unchanged.",
-  "release_gate": "NOT READY — no ten-study page set authored or validated; no PR opened; no merge/deployment."
+  "release_gate": "NOT READY — 0/10 new unique studies complete; no publication PR.",
+  "backlog_slot4": {
+    "source": "main:data/review-queue.json active_backlog.next_slot_candidates; preflight handoff data/handoffs/2027-01-02-am.json",
+    "candidate_count": 10,
+    "canonical_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "alias_reconciliation": [
+      "empower-cervical-1 -> empower-cervical1",
+      "innovativ-301 -> innovatv-301"
+    ],
+    "disposition": "9 new underlying-study candidates held; ROSEWOOD is a follow-up to an existing underlying study and must attach to its existing page, not count as a new study.",
+    "ready": 0,
+    "blockers": "All 9 new candidates retain protocol/supplement, safety/discontinuation, QoL, citation metadata or browser QA blockers listed in the preflight handoff; ROSEWOOD requires existing-page follow-up integration and safety/PRO review. No fully verified replacement candidate available."
+  },
+  "audit": {
+    "main_tree_paths": 1228,
+    "tree_truncated": false,
+    "roster_records": 486,
+    "archive_records": 17,
+    "repair_queue_open_items": 185,
+    "repair_queue_new_candidate_reviews": 10,
+    "repair_queue_resolved_this_run": 0,
+    "canonical_pages_individually_clinically_audited": 0,
+    "staged_slot4_page_files_retrieved": 10,
+    "visual_rendered_qa": "not performed"
+  },
+  "candidate_screening": {
+    "fresh_candidates_screened": 12,
+    "duplicate_exclusions": 2,
+    "new_unique_candidates": 10,
+    "held": 10,
+    "verified_for_publication": 0,
+    "published": 0,
+    "scope_note": "Separate exploratory discovery pool; not substituted into active backlog slot because none passed complete primary-source/protocol/registry and QA requirements."
+  },
+  "pr12": {
+    "url": "https://github.com/theabsoluteeffect/The-Absolute-Effect/pull/12",
+    "state": "open",
+    "mergeable": false,
+    "head_sha": "99d0f199c682c69829b02a7c71350ac3ea9284c8",
+    "combined_statuses": [],
+    "workflow_runs": []
+  }
 }
