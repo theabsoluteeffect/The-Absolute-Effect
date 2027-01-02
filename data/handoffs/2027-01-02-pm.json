@@ -190,5 +190,28 @@
     "Complete supplement-level safety, exposure, discontinuation and PRO checks for ImmunoPRISM, nivolumab bTMB, SUNMO, ROSEWOOD, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301.",
     "Resolve PARADIGM archive match against exact registry and publication identity.",
     "Update canonical pages only after source reconciliation; run strict schema, link, release validator, build, automated tests, preview and visual audit."
-  ]
+  ],
+  "final_gate": {
+    "checked_at": "2027-01-02T18:58:00+05:30",
+    "status": "BLOCKED_NOT_READY_FOR_UPLOAD",
+    "additional_candidate": {
+      "id": "fortitude-101",
+      "doi": "10.1016/S1470-2045(26)00452-3",
+      "pmid": "43258580",
+      "registry_id": "NCT05052801",
+      "disposition": "held",
+      "review_queue_path": "data/review-queue.json"
+    },
+    "release": {
+      "target": 10,
+      "ready": 0,
+      "uploaded": 0,
+      "deficit": 10
+    },
+    "no_main_writes": true,
+    "pr_created": false,
+    "merged": false,
+    "production_deployment": false,
+    "reason": "Full publication/supplement, complete safety/discontinuation/QoL extraction, full recursive alias reconciliation and browser QA remain incomplete. Ten-candidate backlog slot 4 remains held; ROSEWOOD is a follow-up and not a new underlying study."
+  }
 }
