@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.3",
+  "handoff_id": "atlas-2027-01-02-am-slot4",
+  "created_at": "2027-01-02T06:30:50+05:30",
+  "status": "BLOCKED_INCOMPLETE",
+  "release_gate": {
+    "target": 10,
+    "verified_unique_ready": 0,
+    "deficit": 10,
+    "do_not_mark_ready": true
+  },
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "base_branch": "main",
+    "base_sha": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "working_branch": "atlas-batch/2027-01-02-am",
+    "branch_created_from_exact_main_sha": true,
+    "report_commit_sha": "438186ca086d2c9ffe2667b8c344cd1bef37ccae",
+    "main_modified": false,
+    "trial_content_written": false,
+    "pr_created": false,
+    "merge": false,
+    "production_deploy": false
+  },
+  "candidate_slot": {
+    "slot": 4,
+    "source": "main:data/review-queue.json active_backlog.next_slot_candidates",
+    "candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "alias_reconciliation": [
+      {
+        "queue_alias": "empower-cervical-1",
+        "canonical_id": "empower-cervical1"
+      },
+      {
+        "queue_alias": "innovativ-301",
+        "canonical_id": "innovatv-301"
+      }
+    ],
+    "candidate_dispositions": [
+      {
+        "id": "chlorophyllin-tnt",
+        "canonical_id": "chlorophyllin-tnt",
+        "status": "HELD",
+        "identity": "DOI/title/registry independently confirmed this run",
+        "doi": "10.1001/jamaoncol.2026.4843",
+        "registry": [
+          "NCT05856305",
+          "CTRI/2023/04/051458"
+        ],
+        "verified_data": {
+          "randomized": 76,
+          "primary_analysis": 73,
+          "placebo_n": 36,
+          "chlorophyllin_n": 37,
+          "grade_ge2_placebo_pct": 94,
+          "grade_ge2_chlorophyllin_pct": 65,
+          "absolute_reduction_pp": 29.6,
+          "nnt_acute_toxicity_prevented": 4,
+          "grade_ge3_placebo_pct": 53,
+          "grade_ge3_chlorophyllin_pct": 27,
+          "grade_ge3_absolute_reduction_pp": 25.8,
+          "ci_level_pct": 90,
+          "followup_window": "acute toxicity during TNT through 3 months after TNT"
+        },
+        "blockers": [
+          "Inspect JAMA Supplement 1 protocol and Supplement 2 eTables 1–2 independently",
+          "Reconcile 76 randomized vs 73 treated/primary-analysis flow, 3 non-treatment-related discontinuations and 2 deaths",
+          "Audit exploratory 1-year DFS/OS, safety tables and false Trial-of-the-Day label on staged page",
+          "Page metadata, citation metadata and browser QA outstanding"
+        ],
+        "sources": [
+          "https://jamanetwork.com/journals/jamaoncology/fullarticle/2857370",
+          "https://cdn.jamanetwork.com/article-minimal/2857374",
+          "https://clinicaltrials.gov/study/NCT05856305"
+        ]
+      },
+      {
+        "id": "immunoprism",
+        "canonical_id": "immunoprism",
+        "status": "HELD",
+        "identity": "Main queue says DOI/title/NCT verified; primary article rechecked this run",
+        "doi": "10.1038/s41591-026-04642-w",
+        "registry": "NCT05469893",
+        "verified_data": {
+          "treated_n": 59,
+          "design": "phase II randomized teclistamab versus lenalidomide-dexamethasone in high-risk smouldering multiple myeloma",
+          "protocol_note": "six-patient safety run-in; protocol amended to cap teclistamab at 12 cycles/15 months rather than 24 cycles"
+        },
+        "blockers": [
+          "Inspect supplementary protocol and amendment chronology and separate safety run-in from randomized cohort denominators",
+          "Extract full grade 3–5 adverse event, exposure, dose modification and discontinuation tables",
+          "Correct exact citation title and og:url metadata; browser QA"
+        ],
+        "sources": [
+          "https://www.nature.com/articles/s41591-026-04642-w",
+          "https://clinicaltrials.gov/study/NCT05469893"
+        ]
+      },
+      {
+        "id": "nivolumab-btmb-basket",
+        "canonical_id": "nivolumab-btmb-basket",
+        "status": "HELD",
+        "identity": "DOI/title/UMIN identity independently confirmed this run",
+        "doi": "10.1016/j.esmoop.2026.108578",
+        "registry": "UMIN000033182",
+        "verified_data": {
+          "design": "multicentre, open-label, nonrandomized multibasket phase II",
+          "protocol_evolution": "initial GI cohorts 1 and 2 using Guardant360 bTMB-G; subsequent all-solid-tumour bTMB-high cohort using FoundationOne Liquid CDx; earlier cohorts terminated and descriptive only; final protocol inferential cohort is bTMB-high"
+        },
+        "blockers": [
+          "Inspect linked supplement and protocol history in full",
+          "Extract cohort-specific efficacy/event and discontinuation denominators; do not pool exploratory cohorts as confirmatory",
+          "Correct citation metadata and browser QA"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42854587/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677574/",
+          "https://doi.org/10.1016/j.esmoop.2026.108578"
+        ]
+      },
+      {
+        "id": "sunmo",
+        "canonical_id": "sunmo",
+        "status": "HELD",
+        "identity": "Main queue primary DOI/title/NCT and PRO reconciliation; current primary abstract rechecked",
+        "doi": "10.1200/JCO-25-01957",
+        "registry": "NCT05171647",
+        "verified_data": {
+          "randomized": 208,
+          "mosun_pola_n": 138,
+          "rgemox_n": 70,
+          "median_followup_months": 23.2,
+          "pfs_median_months": "11.5 vs 3.8",
+          "pfs_hr": 0.41,
+          "orr_pct": "70 vs 40",
+          "cr_pct": "51 vs 24"
+        },
+        "blockers": [
+          "Correct page safety values and attach PRO analysis; complete supplement safety/exposure/dose modification/discontinuation extraction",
+          "Do not label NNT=4 as a 12-month PFS landmark: current abstract supports 70% vs 40% ORR, giving descriptive response NNT 4; no fixed 12-month PFS rates were verified in this run",
+          "Structured endpoint-specific absolute_effect object and browser QA outstanding"
+        ],
+        "sources": [
+          "https://ascopubs.org/doi/10.1200/JCO-25-01957",
+          "https://pubmed.ncbi.nlm.nih.gov/41037766/"
+        ]
+      },
+      {
+        "id": "rosewood",
+        "canonical_id": "rosewood",
+        "status": "FOLLOW_UP_NOT_NEW_STUDY",
+        "identity": "Final analysis DOI/title/registry identity confirmed; same underlying NCT03332017",
+        "doi": "10.1200/JCO.23.00775",
+        "registry": "NCT03332017",
+        "verified_data": {
+          "final_analysis_median_followup_months": 34.6,
+          "orr_pct": "70.3 vs 44.4",
+          "risk_difference_pp": 25.5,
+          "complete_response_pct": "42.1 vs 19.4",
+          "pfs_median_months": "22.1 vs 10.3",
+          "os_hr": 0.66,
+          "os_hr_ci": "0.43–1.04",
+          "os_significant": false,
+          "orr_descriptive_nnt": 4
+        },
+        "blockers": [
+          "Attach final analysis to existing canonical ROSEWOOD page, not a new study page",
+          "Inspect original JCO supplement for complete grade 3–5, dose-modification and discontinuation denominators",
+          "Document PRO search status and browser QA"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42975620/",
+          "https://clinicaltrials.gov/study/NCT03332017"
+        ]
+      },
+      {
+        "id": "panova-3",
+        "canonical_id": "panova-3",
+        "status": "HELD",
+        "identity": "Main queue DOI/title/NCT and PRO source reconciliation; primary JCO article rechecked",
+        "doi": "10.1200/JCO-25-00746",
+        "registry": "NCT03377491",
+        "verified_data": {
+          "randomized": 571,
+          "ttfields_n": 285,
+          "control_n": 286,
+          "itt_os_12m_pct": "68.1 vs 60.2",
+          "os_12m_absolute_difference_pp": 7.9,
+          "descriptive_landmark_nnt": 13,
+          "pfs_hr": 0.85,
+          "pfs_p": 0.137,
+          "pfs_12m_pct": "43.9 vs 34.1",
+          "pain_free_survival_median_months": "15.2 vs 9.1",
+          "device_skin_ae_pct": 76.3,
+          "device_skin_grade3_pct": 7.7
+        },
+        "blockers": [
+          "Attach 2026 PRO analysis and structured 12-month OS absolute-effect object",
+          "Keep OS HR 0.82/P=.039 distinct from PFS HR 0.85/P=.137; 12-month KM landmark NNT is descriptive, not trial-reported",
+          "Inspect full device AE/exposure/discontinuation supplement and browser QA"
+        ],
+        "sources": [
+          "https://ascopubs.org/doi/full/10.1200/JCO-25-00746",
+          "https://clinicaltrials.gov/study/NCT03377491"
+        ]
+      },
+      {
+        "id": "paradigm",
+        "canonical_id": "paradigm",
+        "status": "HELD",
+        "identity": "Main queue says primary JAMA DOI/title and NCT verified; not independently rechecked this run",
+        "doi": "10.1001/jama.2023.4428",
+        "registry": "NCT02394795",
+        "blockers": [
+          "Retrieve JAMA Supplement 3 and protocol/SAP",
+          "Reconcile all-cause versus treatment-related AE denominators, dose intensity, modifications and discontinuations",
+          "Complete PRO search and browser QA"
+        ],
+        "sources": [
+          "https://doi.org/10.1001/jama.2023.4428",
+          "https://clinicaltrials.gov/study/NCT02394795"
+        ]
+      },
+      {
+        "id": "gog-240",
+        "canonical_id": "gog-240",
+        "status": "HELD",
+        "identity": "Main queue says primary NEJM, final Lancet and QoL evidence plus NCT verified; primary historical results rechecked this run",
+        "doi": "10.1056/NEJMoa1309748",
+        "registry": "NCT00803062",
+        "verified_data": {
+          "randomized": 452,
+          "pooled_bevacizumab_vs_no_bevacizumab_os_median_months": "16.8 vs 13.3",
+          "os_hr": 0.77,
+          "grade3_fistula_pct": "6 vs <1",
+          "fistula_any_grade_pct": "15 vs 1",
+          "safety_denominator": "treated patients with AE information; pooled factorial arms"
+        },
+        "blockers": [
+          "Inspect full NEJM supplement/protocol for four-arm grade 3–5 and discontinuation tables",
+          "Update page with final OS, FACT-Cx PRO and exact guideline provenance",
+          "Do not derive NNT from median OS; browser QA"
+        ],
+        "sources": [
+          "https://www.nejm.org/doi/full/10.1056/nejmoa1309748",
+          "https://pubmed.ncbi.nlm.nih.gov/28756902/",
+          "https://clinicaltrials.gov/study/NCT00803062"
+        ]
+      },
+      {
+        "id": "empower-cervical1",
+        "canonical_id": "empower-cervical1",
+        "aliases": [
+          "empower-cervical-1"
+        ],
+        "status": "HELD",
+        "identity": "Main queue canonical ID is empower-cervical1; DOI/title/NCT and final 2025 OS verified in queue; primary abstract rechecked this run",
+        "doi": "10.1056/NEJMoa2112187",
+        "registry": "NCT03257267",
+        "verified_data": {
+          "randomized": 608,
+          "median_followup_months": 47.3,
+          "median_os_months": "11.7 vs 8.5",
+          "os_hr": 0.67,
+          "os_ci": "0.56–0.80",
+          "p": "<0.00001"
+        },
+        "blockers": [
+          "Attach final OS and PRO paper, inspect NEJM supplement for safety/discontinuation denominators and PRO domain denominators",
+          "Keep current guideline context scoped to ICI-naive/previous-treatment population",
+          "Browser QA"
+        ],
+        "sources": [
+          "https://www.nejm.org/doi/10.1056/NEJMoa2112187",
+          "https://pubmed.ncbi.nlm.nih.gov/39798514/",
+          "https://clinicaltrials.gov/study/NCT03257267"
+        ]
+      },
+      {
+        "id": "innovatv-301",
+        "canonical_id": "innovatv-301",
+        "aliases": [
+          "innovativ-301"
+        ],
+        "status": "HELD",
+        "identity": "Main queue canonical ID is innovatv-301; DOI/title/NCT and 2026 PRO publication verified in queue; primary NEJM and registry rechecked this run",
+        "doi": "10.1056/NEJMoa2313811",
+        "registry": "NCT04697628",
+        "verified_data": {
+          "randomized": 502,
+          "tisotumab_n": 253,
+          "chemotherapy_n": 249,
+          "pro_full_analysis_n": 434,
+          "pro_tisotumab_n": 231,
+          "pro_control_n": 203,
+          "pro_mean_compliance_pct": ">82%",
+          "pro_summary": "HRQoL/function/symptoms maintained; no between-arm difference in repeated-measures mean changes; more clinically meaningful improvement and slower deterioration on most subscales"
+        },
+        "blockers": [
+          "Attach 2026 PRO paper and reconcile instrument-specific denominators and time-to-deterioration results",
+          "Verify fixed 12-month OS landmark values before using queued descriptive NNT=8",
+          "Inspect NEJM supplement for complete safety, ocular, neuropathy, bleeding, exposure and discontinuation tables",
+          "Update current guideline context and browser QA"
+        ],
+        "sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2313811",
+          "https://clinicaltrials.gov/study/NCT04697628",
+          "https://pubmed.ncbi.nlm.nih.gov/42680635/"
+        ]
+      }
+    ]
+  },
+  "inventory": {
+    "main_tree_entries": 1228,
+    "roster_records": 486,
+    "archive_records": 17,
+    "review_queue_updated_at": "2026-12-04T08:01:00+05:30",
+    "review_queue_slot": 4,
+    "review_queue_candidate_ids": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical-1",
+      "innovativ-301"
+    ],
+    "repair_queue_updated_at": "2026-12-02T19:31:04+05:30",
+    "repair_open": 175,
+    "repair_resolved": 80,
+    "negative_evidence_items": 21,
+    "nccn_guideline_records": 21,
+    "pending_trial_mappings": 1
+  },
+  "findings": [
+    "ROSEWOOD final analysis (NCT03332017) is follow-up of the same study; do not count as a new unique study.",
+    "Nivolumab bTMB DOI 10.1016/j.esmoop.2026.108578 exact title and UMIN000033182 registration are confirmed by primary full-text search result; protocol evolved across distinct biomarker assays/cohorts, so cohort pooling must be avoided.",
+    "SUNMO current primary abstract supports ORR 70% vs 40%, making descriptive response NNT 4; it does not support the review-queue label '12-month PFS NNT=4'. Do not use that label without fixed-time PFS values from primary source.",
+    "PANOVA-3 12-month OS 68.1% vs 60.2% gives 7.9 pp difference and descriptive landmark NNT 13; median OS HR 0.82/P=.039 and PFS HR 0.85/P=.137 must remain separate.",
+    "Chlorophyllin primary publication reports 76 randomized and 73 included in analysis (36 placebo, 37 chlorophyllin); grade ≥2 toxicity 94% vs 65% and grade ≥3 53% vs 27%, with 90% CIs. Acute toxicity period is treatment initiation through 3 months after TNT; NNT to prevent grade ≥2 toxicity from 29.6 pp is 4, but protocol/supplements remain outstanding.",
+    "innovaTV 301 PRO report is distinct follow-up publication, not a new trial; ITT randomized population n=502 and PRO full analysis set n=434 (231 vs 203)."
+  ],
+  "tests": {
+    "passed": [
+      "GitHub repository identity/default branch and latest main SHA fetched",
+      "Complete recursive main tree fetched (1228 entries)",
+      "Required main rosters, index, archive, Trial-of-the-Day history, review/repair/coverage/negative queues and prior reports fetched",
+      "Slot 4 recovered and ten candidate IDs reconciled to canonical aliases",
+      "All ten staging page files found on 2026-11-27 staging branch; all ten absent from main",
+      "New isolated 2027-01-02-am branch created from exact main SHA",
+      "JSON payloads assembled and parsed with JSON.parse before persistence"
+    ],
+    "not_run": [
+      "Complete primary protocol/supplement extraction for all ten",
+      "Complete endpoint/denominator/timepoint and all safety/exposure/PRO extraction",
+      "Full NNT/NNH audit across all candidates",
+      "Page authoring/repair and chart visualisation QA",
+      "Reference/internal/external-link checks",
+      "Repository release validator and required-field/schema suite",
+      "Build and local automated tests: no repository checkout/local execution runner available through connected GitHub tools",
+      "Browser inspection of every changed page: no page changes or preview/browser runner available",
+      "Roster/index/archive/ledger reconciliation after candidate promotion: no promotion performed"
+    ]
+  },
+  "blockers": [
+    "0 of 10 studies currently satisfy every release gate; deficit 10.",
+    "All ten candidate canonical pages are absent from main; candidate pages exist only on 2026-11-27 staging branch.",
+    "Supplement/protocol-level safety, treatment exposure, dose modification, discontinuation and PRO denominators remain incomplete across candidates.",
+    "SUNMO review-queue NNT=4 endpoint label appears misassigned: source-verified ORR difference supports response NNT=4, not a verified 12-month PFS NNT.",
+    "ROSEWOOD is a follow-up and cannot fill a unique-study slot.",
+    "No local build/test/browser environment available through connected GitHub tools in this run; these gates remain unrun."
+  ],
+  "next_actions": [
+    "Complete protocol and supplement extraction for each candidate; prioritize Chlorophyllin, ImmunoPRISM and nivolumab cohort/protocol histories.",
+    "Correct SUNMO endpoint labelling and independently validate every fixed-time survival/response absolute effect and NNT.",
+    "Attach verified follow-up/PRO publications to canonical pages; keep ROSEWOOD as same-study follow-up.",
+    "Author or repair candidate pages only after all clinical data and denominator gates pass.",
+    "Run local validator/build/tests and browser visual audit on every changed page; do not claim success without execution.",
+    "Only mark READY if exactly ten unique studies satisfy every pre-PR gate; otherwise carry precise deficit forward."
+  ],
+  "persistence": {
+    "report_path": "data/daily-reports/2027-01-02-morning-preparation.json",
+    "report_commit_sha": "438186ca086d2c9ffe2667b8c344cd1bef37ccae"
+  }
+}
