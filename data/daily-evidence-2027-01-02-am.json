@@ -142,9 +142,44 @@
     "browser_visual": "NOT RUN",
     "local_validator_build": "NOT RUN; no local checkout/test runner in this execution",
     "pr_ci": "NOT RUN",
-    "deployment": "NOT VERIFIED"
+    "deployment": "NOT VERIFIED",
+    "repository_tree": "PASS: 1,228 paths, recursive response not truncated",
+    "backlog_slot4": "0/10 release-ready; nine new underlying studies held and one follow-up not counted as new",
+    "repair_queue": "10 fresh discovery candidates added as separate review items; no existing item closed"
   },
   "uploaded_cases": [],
   "repair_queue_added": 10,
-  "repair_queue_open_after": 174
+  "repair_queue_open_after": 174,
+  "backlog_slot4": {
+    "source": "main:data/review-queue.json active_backlog.next_slot_candidates; preflight handoff data/handoffs/2027-01-02-am.json",
+    "candidate_count": 10,
+    "canonical_candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "alias_reconciliation": [
+      "empower-cervical-1 -> empower-cervical1",
+      "innovativ-301 -> innovatv-301"
+    ],
+    "disposition": "9 new underlying-study candidates held; ROSEWOOD is a follow-up to an existing underlying study and must attach to its existing page, not count as a new study.",
+    "ready": 0,
+    "blockers": "All 9 new candidates retain protocol/supplement, safety/discontinuation, QoL, citation metadata or browser QA blockers listed in the preflight handoff; ROSEWOOD requires existing-page follow-up integration and safety/PRO review. No fully verified replacement candidate available."
+  },
+  "candidate_screening": {
+    "fresh_candidates_screened": 12,
+    "duplicate_exclusions": 2,
+    "new_unique_candidates": 10,
+    "held": 10,
+    "verified_for_publication": 0,
+    "published": 0,
+    "scope_note": "Separate exploratory discovery pool; not substituted into active backlog slot because none passed complete primary-source/protocol/registry and QA requirements."
+  }
 }
