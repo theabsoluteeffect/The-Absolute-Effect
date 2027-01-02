@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2027-01-02-pm-preparation",
+  "run_timestamp": "2027-01-02T17:30:17+05:30",
+  "status": "BLOCKED_NOT_READY_FOR_UPLOAD",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "base_branch": "main",
+  "base_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "working_branch": "atlas-batch/2027-01-02-pm",
+  "policy": {
+    "main_untouched": true,
+    "no_merge": true,
+    "no_pr_created": true,
+    "no_production_claim": true,
+    "ten_unique_study_threshold": 10
+  },
+  "source_state": {
+    "main_tree_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "roster_version": 19,
+    "roster_entries": 486,
+    "archive_entries": 17,
+    "review_queue_updated_at": "2026-12-04T08:01:00+05:30",
+    "review_queue_next_slot": 4,
+    "review_queue_items": 32,
+    "repair_queue_open_items": 167,
+    "repair_queue_resolved_items": 80,
+    "repair_queue_last_reconciled": "2026-12-11",
+    "negative_evidence_queue": "data/deferred-negative-evidence.json",
+    "coverage_ledger": "data/nccn-coverage-ledger.json",
+    "evidence_index": "evidence/index.html",
+    "previous_daily_report": "data/daily-reports/2026-12-11-immunotherapy.json"
+  },
+  "candidate_dispositions": [
+    {
+      "id": "chlorophyllin-tnt",
+      "status": "held",
+      "doi": "10.1001/jamaoncol.2026.4843",
+      "registry": "NCT05856305",
+      "finding": "Primary JAMA Oncology article and PubMed identity confirmed; 76 randomized vs 73 analysed; grade ≥2 toxicity 94% vs 65%, absolute reduction 29.6 pp, grade ≥3 53% vs 27%, absolute reduction 25.8 pp; 90% CIs. Supplement 1/2 not independently inspected; NNT not encoded pending full denominators/protocol audit."
+    },
+    {
+      "id": "immunoprism",
+      "status": "held",
+      "doi": "10.1038/s41591-026-04642-w",
+      "registry": "NCT05469893",
+      "finding": "DOI/title and registry identity present in main review queue; supplement/amendments and complete grade 3–5 tables outstanding."
+    },
+    {
+      "id": "nivolumab-btmb-basket",
+      "status": "held",
+      "doi": "10.1016/j.esmoop.2026.108578",
+      "registry": "UMIN000033182",
+      "finding": "DOI/title and UMIN identity present in main review queue; supplement discontinuation/event tables outstanding."
+    },
+    {
+      "id": "sunmo",
+      "status": "held",
+      "doi": "10.1200/JCO-25-01957",
+      "registry": "NCT05171647",
+      "finding": "Efficacy/safety and 2026 PRO described as reconciled in queue; page correction and supplement review remain. 12-month PFS NNT=4 is queued, but no independent full-source recalculation in this run."
+    },
+    {
+      "id": "rosewood",
+      "status": "held-followup-not-new-study",
+      "doi": "10.1200/JCO.23.00775",
+      "registry": "NCT03332017",
+      "finding": "2026 final analysis is follow-up of same underlying study; do not count as new unique candidate. Original supplement safety/dose modification/discontinuation tables outstanding."
+    },
+    {
+      "id": "panova-3",
+      "status": "held",
+      "doi": "10.1200/JCO-25-00746",
+      "registry": "NCT03377491",
+      "finding": "12-month OS 68.1% vs 60.2%, difference 7.9 pp; descriptive landmark NNT=13; 2026 PRO source identified. Device/safety supplement and page update outstanding."
+    },
+    {
+      "id": "paradigm",
+      "status": "held-archive-duplicate-review",
+      "doi": "10.1001/jama.2023.4428",
+      "registry": "NCT02394795",
+      "finding": "Primary identity and headline results in queue; full supplementary safety, dose intensity and discontinuation tables outstanding. Archive text contains a PARADIGM mention; verify exact underlying-study identity before any promotion."
+    },
+    {
+      "id": "gog-240",
+      "status": "held",
+      "doi": "10.1056/NEJMoa1309748",
+      "registry": "NCT00803062",
+      "finding": "Primary, final OS and QoL sources listed; full supplement and four-arm grade 3–5/discontinuation denominators outstanding."
+    },
+    {
+      "id": "empower-cervical1",
+      "status": "held",
+      "doi": "10.1056/NEJMoa2112187",
+      "registry": "NCT03257267",
+      "finding": "Canonical ID in queue is empower-cervical1 (not empower-cervical-1); final OS/PRO sources listed; full supplement and PRO denominators outstanding."
+    },
+    {
+      "id": "innovatv-301",
+      "status": "held",
+      "doi": "10.1056/NEJMoa2313811",
+      "registry": "NCT04697628",
+      "finding": "Canonical ID is innovatv-301 (not innovativ-301); 12-month OS 48.7% vs 35.3%, difference 13.4 pp, descriptive landmark NNT=8; PRO source identified; full safety/eye-care/discontinuation supplement outstanding."
+    }
+  ],
+  "readiness": {
+    "fully_verified_unique_studies": 0,
+    "required": 10,
+    "deficit": 10,
+    "staged_trial_pages": 0,
+    "reason": "No candidate met all supplement/protocol, full denominator, page update, and browser QA requirements in this run. Existing main review queue remains authoritative; prior assistant-stated 2027-01-02-am branch was not present in the live GitHub branch listing and could not be used as a persisted Git branch."
+  },
+  "checks": [
+    {
+      "name": "Live repository metadata",
+      "result": "PASS",
+      "detail": "Repository exists, public, default branch main."
+    },
+    {
+      "name": "Main ref verification",
+      "result": "PASS",
+      "detail": "main resolves to f79e2e53ac26af03c722a9a7366c9fb19d38366b."
+    },
+    {
+      "name": "Repository tree retrieval",
+      "result": "PASS",
+      "detail": "Recursive main tree retrieved; canonical evidence index is evidence/index.html; no target candidate trial-page paths found in main tree."
+    },
+    {
+      "name": "Roster/queue/archive/coverage/negative-evidence/report retrieval",
+      "result": "PASS",
+      "detail": "All named source files retrieved and JSON parsed where JSON."
+    },
+    {
+      "name": "Backlog recovery",
+      "result": "PASS",
+      "detail": "Review queue next_slot=4 and ten IDs recovered; canonical queue IDs empower-cervical1 and innovatv-301."
+    },
+    {
+      "name": "Candidate unique-study reconciliation",
+      "result": "PARTIAL",
+      "detail": "ROSEWOOD is follow-up of existing trial; PARADIGM archive mention requires exact identity reconciliation; no ten-candidate clearance."
+    },
+    {
+      "name": "Primary DOI/title/registry",
+      "result": "PARTIAL",
+      "detail": "Queue metadata retained for all ten; Chlorophyllin DOI/title and NCT identity independently rechecked against PubMed and JAMA. Others not independently re-opened in this run."
+    },
+    {
+      "name": "Supplement/protocol/safety denominator extraction",
+      "result": "BLOCKED",
+      "detail": "Outstanding per candidate as specified."
+    },
+    {
+      "name": "NNT/NNH audit",
+      "result": "PARTIAL",
+      "detail": "Existing queued landmark values preserved as descriptive only; not independently revalidated across all candidates."
+    },
+    {
+      "name": "Page authoring/chart/link checks",
+      "result": "NOT_RUN",
+      "detail": "No trial pages changed; target page paths absent from live main tree."
+    },
+    {
+      "name": "JSON syntax",
+      "result": "PASS",
+      "detail": "Handoff and report are JSON serialized before GitHub write."
+    },
+    {
+      "name": "Repository release validator/build/local tests",
+      "result": "NOT_RUN",
+      "detail": "GitHub connector provides repository reads/writes but no local checkout or execution runtime."
+    },
+    {
+      "name": "Browser page inspection/visual audit",
+      "result": "NOT_RUN",
+      "detail": "No browser preview environment available through connected GitHub actions in this run."
+    }
+  ],
+  "blockers": [
+    "No 10/10 candidate clearance; deficit 10.",
+    "Main branch review queue is stale (2026-12-04) relative to repair queue (2026-12-11).",
+    "The previous claimed 2027-01-02-am preparation branch was not found in the live branch listing; prior claim cannot be verified as persisted.",
+    "No candidate supplement/protocol full extraction completed in this run.",
+    "No target canonical trial page paths found in main recursive tree.",
+    "No local validator/build/test/browser environment invoked."
+  ],
+  "next_actions": [
+    "Refresh review queue and roster governance from current main before advancing slot.",
+    "Inspect Chlorophyllin Supplement 1 protocol and Supplement 2 eTables; reconcile randomized/treated/analysed denominators and discontinuations/deaths.",
+    "Complete supplement-level safety, exposure, discontinuation and PRO checks for ImmunoPRISM, nivolumab bTMB, SUNMO, ROSEWOOD, PANOVA-3, PARADIGM, GOG-240, EMPOWER-Cervical 1 and innovaTV 301.",
+    "Resolve PARADIGM archive match against exact registry and publication identity.",
+    "Update canonical pages only after source reconciliation; run strict schema, link, release validator, build, automated tests, preview and visual audit."
+  ]
+}
