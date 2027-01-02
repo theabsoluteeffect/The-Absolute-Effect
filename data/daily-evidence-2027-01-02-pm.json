@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2027-01-02-evening",
+  "run_timestamp": "2027-01-02T18:58:00+05:30",
+  "cycle": "evening",
+  "repository": "theabsoluteeffect/The-Absolute-Effect",
+  "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+  "branch": "atlas-batch/2027-01-02-pm",
+  "discovery_passes": [
+    "Live GitHub source reconciliation: master roster, evidence index, archive, review queue, repair queue, NCCN ledger and deferred-negative queue",
+    "Current literature pass: gastric/GEJ phase III FORTITUDE-101 full publication record",
+    "Breast pass: HELEN-Trio 011 DOI/PMID/registry reconciliation against roster",
+    "Cross-check of current and prior candidate ledger and backlog slot 4"
+  ],
+  "backlog_slot4": {
+    "screened": 10,
+    "follow_up_not_new": 1,
+    "held": 9,
+    "release_ready": 0,
+    "published": 0,
+    "candidates": [
+      "chlorophyllin-tnt",
+      "immunoprism",
+      "nivolumab-btmb-basket",
+      "sunmo",
+      "rosewood",
+      "panova-3",
+      "paradigm",
+      "gog-240",
+      "empower-cervical1",
+      "innovatv-301"
+    ],
+    "blockers": "Supplement/protocol-level safety, discontinuation, exposure and QoL reconciliation; canonical page corrections; visual/browser QA; strict validator."
+  },
+  "candidates_screened_this_evening": 1,
+  "candidate_dispositions": [
+    {
+      "candidate": "FORTITUDE-101",
+      "doi": "10.1016/S1470-2045(26)00452-3",
+      "pmid": "43258580",
+      "registry_id": "NCT05052801",
+      "matched_existing_roster": "No exact trial, alias, DOI, PMID or registry match in fetched master roster",
+      "matched_page_archive_tod": "Full recursive page-path/alias reconciliation not complete; no exact roster/archive/ToD match found in retrieved records",
+      "underlying_study": "New candidate; not yet fully reconciled against all page paths",
+      "disposition": "held",
+      "reason": "Full article/supplement, DOI-title publisher metadata, complete safety/discontinuation/QoL and browser QA not independently completed."
+    }
+  ],
+  "prior_discovery_reconciliation": {
+    "morning_candidate_set": 12,
+    "duplicate_exclusions": [
+      "I-SPY2.2 — PMID 42911610; DOI 10.1001/jamaoncol.2026.4258",
+      "R-ALPS — PMID 42955021; DOI 10.1001/jamaoncol.2026.3918"
+    ],
+    "ten_morning_unique_candidates_held": [
+      "ZELDA",
+      "OptiTROP-Breast03",
+      "RIBOLARIS",
+      "SYNSTAR01",
+      "Cord-blood NK/ctDNA CRC MRD",
+      "MASTERPLAN",
+      "CELESTIMO",
+      "SunRISe-2",
+      "EXCALIBER-RRMM",
+      "EPCORE DLBCL-4"
+    ],
+    "correction": "HELEN-Trio 011 is already present in the main master roster (id helen-trio-011; DOI 10.1016/j.annonc.2026.10.102); it is not a new Atlas study."
+  },
+  "source_findings": {
+    "fortitude101": {
+      "design": "Randomized, double-blind phase III",
+      "randomized": 547,
+      "arms": {
+        "bemarituzumab": 274,
+        "placebo": 273
+      },
+      "primary_analysis_population": {
+        "bemarituzumab": 159,
+        "placebo": 165
+      },
+      "primary_endpoint": "OS in FGFR2b ≥10% tumour-cell staining",
+      "primary_analysis_followup_months": 11.8,
+      "primary_os_median_months": "17.9 vs 12.5",
+      "primary_os_hr": 0.61,
+      "primary_os_ci": "0.43–0.86",
+      "primary_os_p": 0.0047,
+      "descriptive_followup_months": 19.4,
+      "followup_os_median_months": "14.5 vs 13.2",
+      "followup_os_hr": 0.82,
+      "followup_os_ci": "0.62–1.08",
+      "grade3plus_teae": "246/275 (89%) vs 210/267 (79%)",
+      "grade3plus_trae": "165/275 (60.0%) vs 49/267 (18.4%)",
+      "nnt_nnh": "Not calculated: no verified common fixed-time absolute OS rates; HR/median OS cannot be used to derive NNT.",
+      "interpretation": "Initial statistically significant OS analysis attenuated at longer descriptive follow-up; publication conclusion says findings do not currently warrant a change in practice."
+    },
+    "helen_trio_011": {
+      "status": "already rostered",
+      "canonical_id": "helen-trio-011",
+      "doi": "10.1016/j.annonc.2026.10.102",
+      "pmid": "42887596",
+      "registry_id": "NCT05475678"
+    }
+  },
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/43258580/",
+    "https://clinicaltrials.gov/study/NCT05052801",
+    "https://doi.org/10.1016/S1470-2045(26)00452-3",
+    "https://pubmed.ncbi.nlm.nih.gov/42887596/",
+    "https://clinicaltrials.gov/study/NCT05475678"
+  ],
+  "release": {
+    "target": 10,
+    "verified_unique_ready": 0,
+    "uploaded": 0,
+    "deficit": 10,
+    "pr_created": false,
+    "merged": false,
+    "production_deployment": false
+  },
+  "checks": [
+    {
+      "name": "Core repository files retrieved",
+      "status": "PASS"
+    },
+    {
+      "name": "Main roster exact name/DOI/PMID/registry match for FORTITUDE-101",
+      "status": "PASS"
+    },
+    {
+      "name": "Complete recursive page-tree and alias reconciliation for FORTITUDE-101",
+      "status": "BLOCKED_NOT_INDEPENDENTLY_RETRIEVED"
+    },
+    {
+      "name": "Full publication and supplement extraction",
+      "status": "BLOCKED"
+    },
+    {
+      "name": "Complete grade 3-5 safety/discontinuation/QoL reconciliation",
+      "status": "BLOCKED"
+    },
+    {
+      "name": "Browser-rendered QA",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "Local strict validator/build/full tests",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "PR checks",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "Merge and production deployment",
+      "status": "NOT_PERFORMED"
+    }
+  ]
+}
