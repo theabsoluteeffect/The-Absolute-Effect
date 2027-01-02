@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2027-01-02-evening",
+  "run_timestamp": "2027-01-02T18:58:00+05:30",
+  "cycle": "evening",
+  "status": "INCOMPLETE_NOT_READY",
+  "repository": {
+    "full_name": "theabsoluteeffect/The-Absolute-Effect",
+    "main_commit": "f79e2e53ac26af03c722a9a7366c9fb19d38366b",
+    "branch": "atlas-batch/2027-01-02-pm",
+    "main_modified": false,
+    "trial_pages_added": 0,
+    "pr_created": false,
+    "merged": false,
+    "production_deployment": false
+  },
+  "inventory": {
+    "master_roster_records": 486,
+    "archive_records": 17,
+    "repair_queue_open": 167,
+    "repair_queue_resolved": 80,
+    "nccn_guideline_records": 21,
+    "full_manual_page_audit_complete": false
+  },
+  "backlog": {
+    "slot": 4,
+    "candidates_screened": 10,
+    "new_unique_candidates": 9,
+    "follow_up_not_new": 1,
+    "held": 9,
+    "ready": 0,
+    "published": 0
+  },
+  "additional_discovery": {
+    "candidates_screened": 13,
+    "duplicates_excluded": 3,
+    "unique_candidates_held": 10,
+    "one_new_candidate_held": "FORTITUDE-101",
+    "correction": "HELEN-Trio 011 already rostered; prior morning discovery had correctly excluded it from the ten held candidates."
+  },
+  "uploaded_cases": [],
+  "duplicate_decisions": [
+    {
+      "candidate": "I-SPY2.2",
+      "doi": "10.1001/jamaoncol.2026.4258",
+      "pmid": "42911610",
+      "registry_id": null,
+      "matched": "trial-pages/i-spy2-2 and roster",
+      "disposition": "duplicate excluded"
+    },
+    {
+      "candidate": "R-ALPS",
+      "doi": "10.1001/jamaoncol.2026.3918",
+      "pmid": "42955021",
+      "registry_id": null,
+      "matched": "trial-pages/r-alps and roster",
+      "disposition": "duplicate excluded"
+    },
+    {
+      "candidate": "HELEN-Trio 011",
+      "doi": "10.1016/j.annonc.2026.10.102",
+      "pmid": "42887596",
+      "registry_id": "NCT05475678",
+      "matched": "main roster id helen-trio-011",
+      "disposition": "duplicate excluded — already listed"
+    }
+  ],
+  "held_candidates": [
+    "ZELDA",
+    "OptiTROP-Breast03",
+    "RIBOLARIS",
+    "SYNSTAR01",
+    "Cord-blood NK/ctDNA CRC MRD",
+    "MASTERPLAN",
+    "CELESTIMO",
+    "SunRISe-2",
+    "EXCALIBER-RRMM",
+    "EPCORE DLBCL-4",
+    "FORTITUDE-101"
+  ],
+  "nccn": {
+    "guideline_subsets_newly_verified": 0,
+    "source_freshness": "not independently checked this evening; existing mapping/freshness tasks remain open"
+  },
+  "repair_queue": {
+    "open_before": 167,
+    "resolved_before": 80,
+    "items_closed": 0,
+    "full_page_clinical_audit_complete": false
+  },
+  "changes": {
+    "review_queue_item_added": "fortitude-101",
+    "trial_pages_added": 0,
+    "roster_changes": 0,
+    "index_changes": 0,
+    "archive_changes": 0,
+    "coverage_ledger_changes": 0,
+    "deferred_negative_queue_changes": 0
+  },
+  "validation": {
+    "schema_parse_of_updated_review_queue": "PASS",
+    "local_release_validator": "NOT_RUN",
+    "build": "NOT_RUN",
+    "full_test_suite": "NOT_RUN",
+    "visual_browser_qa": "NOT_RUN",
+    "PR_checks": "NOT_RUN",
+    "deployment": "NOT_PERFORMED"
+  },
+  "release": {
+    "target": 10,
+    "ready": 0,
+    "uploaded": 0,
+    "not_uploaded": 10
+  },
+  "next_actions": [
+    "Retrieve and independently inspect FORTITUDE-101 full article/supplement and exact DOI-title metadata; complete all clinical tables before authoring.",
+    "Complete slot-4 candidate supplements/protocols and correct staged pages; ROSEWOOD is follow-up, not a new study.",
+    "Resolve the PR #12 status/check blocker; no checks currently reported for head 99d0f199c682c69829b02a7c71350ac3ea9284c8.",
+    "Run full release validator, browser QA and PR checks before any merge."
+  ]
+}
