@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:01:00+05:30",
+  "updated_at": "2027-01-02T18:58:00+05:30",
   "source_of_truth_main_commit": "27f0cd29c6a6e7e2a6298b735bc4d2e46091c3f3",
   "active_backlog": {
     "source_branch": "atlas-batch/2026-11-27-am",
@@ -1609,6 +1609,54 @@
       "hold_reason": null,
       "release_batch": "atlas-batch/2026-12-02-pm",
       "release_status": "staged_unmerged"
+    },
+    {
+      "trial_id": "fortitude-101",
+      "trial": "FORTITUDE-101",
+      "tumour_site": "Gastric / gastro-oesophageal junction adenocarcinoma",
+      "setting": "First-line; unresectable locally advanced or metastatic; FGFR2b-overexpressing, non-HER2-positive",
+      "primary_publication": {
+        "title": "First-line bemarituzumab plus mFOLFOX6 versus placebo plus mFOLFOX6 for FGFR2b-overexpressing, advanced gastric or gastro-oesophageal junction cancer (FORTITUDE-101): a randomised, double-blind, phase 3 study.",
+        "doi": "10.1016/S1470-2045(26)00452-3",
+        "pmid": "43258580",
+        "publication_date": "2027-01-01"
+      },
+      "registry_id": "NCT05052801",
+      "status": "held",
+      "hold_reason": "New underlying phase III study absent from the live master roster by trial name, aliases, DOI, PMID and NCT ID. PubMed-imported bibliographic record and trial registry identity match. Primary abstract reports initial OS boundary crossing but attenuation at descriptive longer follow-up; full Lancet Oncology article/supplement, full safety/discontinuation tables, any QoL data and DOI-to-primary-title metadata need independent retrieval/reconciliation before page authoring.",
+      "next_action": "Retrieve full Lancet Oncology article and supplement; independently verify Crossref/PubMed exact DOI-title and registry; extract complete efficacy, subgroup, safety, treatment exposure, discontinuation and QoL data; establish whether fixed-time absolute survival estimates support any NNT/NNH; then create one canonical page only if all release QA passes.",
+      "source_urls": [
+        "https://doi.org/10.1016/S1470-2045(26)00452-3",
+        "https://pubmed.ncbi.nlm.nih.gov/43258580/",
+        "https://clinicaltrials.gov/study/NCT05052801",
+        "https://www.annalsofoncology.org/article/S0923-7534(25)04862-8/abstract"
+      ],
+      "duplicate_check": {
+        "main_roster_exact_match": [],
+        "main_page_path_match": "not confirmed by full recursive page-path enumeration",
+        "archive_match": [],
+        "current_or_previous_tod_match": [],
+        "same_underlying_study_as_existing": false,
+        "note": "Exact trial name, generic drug name, DOI and NCT ID absent from retrieved master roster; complete recursive page-tree alias search still required.",
+        "disposition": "new candidate — held pending full page-tree reconciliation"
+      },
+      "source_review_progress": {
+        "reviewed_on": "2027-01-02",
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43258580/",
+          "https://clinicaltrials.gov/study/NCT05052801",
+          "https://www.annalsofoncology.org/article/S0923-7534(25)04862-8/abstract"
+        ],
+        "findings": "Randomized double-blind phase III; 547 randomized (274 bemarituzumab, 273 placebo) plus mFOLFOX6. Primary analysis subset FGFR2b ≥10%: 159/274 vs 165/273. At median follow-up 11.8 months, OS 17.9 vs 12.5 months, HR 0.61 (95% CI 0.43–0.86), p=0.0047. At descriptive follow-up median 19.4 months, OS 14.5 vs 13.2 months, HR 0.82 (95% CI 0.62–1.08). Grade ≥3 TEAEs 246/275 (89%) vs 210/267 (79%); grade ≥3 TRAEs 165/275 (60.0%) vs 49/267 (18.4%).",
+        "unresolved_gaps": [
+          "Full article and supplement not independently inspected",
+          "Full efficacy and safety tables, denominators, treatment exposure, discontinuation and QoL not reconciled",
+          "Exact DOI-title verification through primary publisher/Crossref still required",
+          "Complete page-tree duplicate/alias search and browser QA outstanding"
+        ],
+        "nnt_nnh": "Not calculated: no verified common fixed-time absolute OS rates; do not derive from median OS or HR.",
+        "release_status": "held — not release-ready"
+      }
     }
   ],
   "backlog": [
